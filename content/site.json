@@ -1,0 +1,59 @@
+{
+  "name": "Bashar Salman",
+  "email": "bashar.a.salman@outlook.com",
+  "github": "https://github.com/bashar-salman",
+  "donate": {
+    "bmc": "https://buymeacoffee.com/bashar.a.salman",
+    "paypal": "https://paypal.me/bashar8507"
+  },
+  "tagline": {
+    "en": "Linux · Open source · AI",
+    "ar": "لينكس · مفتوح المصدر · ذكاء اصطناعي"
+  },
+  "hero": {
+    "en": "I'm a technology enthusiast passionate about Linux, open-source software, and AI. Building, exploring, and sharing what I learn in these spaces is what drives me. If my work helps you, your support keeps me moving.",
+    "ar": "مهتم بالتقنية وشغوف بلينكس والبرمجيات مفتوحة المصدر والذكاء الاصطناعي. أبني وأستكشف وأشارك ما أتعلّمه في هذه المجالات، وهذا ما يحرّكني. وإن كان في عملي فائدة لك، فدعمك يُبقي العجلة تدور."
+  },
+  "principles": [
+    {
+      "en": "Open by default — code, data and decisions are public.",
+      "ar": "مفتوح افتراضيًا — الكود والبيانات والقرارات علنية."
+    },
+    {
+      "en": "No telemetry, no accounts, no tracking.",
+      "ar": "بلا تتبّع، بلا حسابات، بلا جمع بيانات."
+    },
+    {
+      "en": "Bilingual by design — Arabic is a first-class language, not a translation.",
+      "ar": "ثنائي اللغة منذ التصميم — العربية لغة أولى لا ترجمة لاحقة."
+    }
+  ],
+  "strings": {
+    "en": {
+      "projects": "Projects",
+      "pulse": "Open-source pulse",
+      "about": "How I work",
+      "support": "Support",
+      "supportNote": "Voluntary donations — not payment for technical support.",
+      "live": "Live demo",
+      "source": "Source",
+      "updated": "Last refreshed",
+      "langSwitch": "العربية",
+      "footer": "Plain HTML, CSS and Node. No trackers.",
+      "description": "Bashar Salman — technology enthusiast working on Linux, open-source software and AI. Independent projects, bilingual by design."
+    },
+    "ar": {
+      "projects": "المشاريع",
+      "pulse": "نبض المصادر المفتوحة",
+      "about": "كيف أعمل",
+      "support": "الدعم",
+      "supportNote": "تبرعات تطوعية — وليست مقابل دعم تقني.",
+      "live": "تجربة حية",
+      "source": "الكود",
+      "updated": "آخر تحديث",
+      "langSwitch": "English",
+      "footer": "HTML وCSS وNode فقط. بلا أي تتبّع.",
+      "description": "بشار سلمان — مهتم بالتقنية، أعمل على لينكس والبرمجيات مفتوحة المصدر والذكاء الاصطناعي. مشاريع مستقلة، ثنائية اللغة منذ التصميم."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="alternate" hreflang="en" href="{{base}}/">
+<link rel="alternate" hreflang="ar" href="{{base}}/ar/">
+<link rel="alternate" hreflang="x-default" href="{{base}}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><text x='16' y='22' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>BS</text></svg>">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+<header class="site">
+  <div class="wrap head-row">
+    <div>
+      <h1><span class="mark" aria-hidden="true">BS</span>{{name}}</h1>
+      <p class="tagline">{{tagline}}</p>
+    </div>
+    <a class="lang" href="{{lang_href}}" hreflang="{{lang_other}}" lang="{{lang_other}}">{{lang_text}}</a>
+  </div>
+</header>
+{{ticker}}
+<main id="main">
+  <section class="wrap" aria-labelledby="h-projects">
+    <h2 id="h-projects">{{projects}}</h2>
+    <div class="grid">{{cards}}</div>
+  </section>
+  <section class="wrap" aria-labelledby="h-about">
+    <h2 id="h-about">{{about}}</h2>
+    <p class="hero">{{hero}}</p>
+    <ul class="principles">{{principles}}</ul>
+    <div class="actions">
+      <a class="btn" href="{{github}}">GitHub ↗</a>
+      <a class="btn ghost" href="mailto:{{email}}">{{email}}</a>
+    </div>
+  </section>
+  <section class="wrap support" aria-labelledby="h-support">
+    <h2 id="h-support">{{support}}</h2>
+    <div class="actions">
+      <a class="btn" href="{{bmc}}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
+      <a class="btn ghost" href="{{paypal}}" target="_blank" rel="noopener noreferrer">PayPal</a>
+    </div>
+    <p class="note">{{support_note}}</p>
+  </section>
+</main>
+<footer class="wrap">
+  <span dir="ltr">© {{year}} {{name}}</span>
+  <span>{{footer}}</span>
+  <span>{{updated}}: {{updated_at}}</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "aiwatch",
+    "url": "/aiwatch/",
+    "repo": "https://github.com/bashar-salman/aiwatch",
+    "status": "active",
+    "tags": ["LLM", "PWA", "Tauri", "MCP", "TypeScript"],
+    "name": { "en": "AIWatch", "ar": "AIWatch" },
+    "tagline": {
+      "en": "Bilingual change-intelligence and local-AI hardware fit. Know what changed, know what fits your machine.",
+      "ar": "ذكاء التغيير وملاءمة الذكاء الاصطناعي المحلي مع عتادك. اعرف ما تغيّر، واعرف ما يناسب جهازك."
+    }
+  }
+]

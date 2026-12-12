@@ -1,0 +1,126 @@
+{
+  "generated_at": "2026-12-12T17:35:00.463Z",
+  "items": [
+    {
+      "title": "Open-Source AI's Growing Safety Problem [video]",
+      "url": "https://www.youtube.com/watch?v=Ynm3mlzV-u0",
+      "source": "Hacker News",
+      "kind": "story",
+      "published_at": "2026-12-12T17:20:55Z"
+    },
+    {
+      "title": "Open source SEO AEO data mining and report",
+      "url": "https://github.com/mangollc/claude-seo-skill",
+      "source": "Hacker News",
+      "kind": "story",
+      "published_at": "2026-12-12T15:34:33Z"
+    },
+    {
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "source": "Hacker News",
+      "kind": "story",
+      "published_at": "2026-12-12T14:06:24Z"
+    },
+    {
+      "title": "Ruqola 2.9 is out, and Ruqola turns ten",
+      "url": "https://famillemontel.org/ruqola-2-9-is-out-and-ruqola-turns-ten/",
+      "source": "KDE",
+      "kind": "post",
+      "published_at": "2026-12-12T12:03:00.000Z"
+    },
+    {
+      "title": "This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map",
+      "url": "https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/",
+      "source": "KDE",
+      "kind": "post",
+      "published_at": "2026-12-12T00:00:01.000Z"
+    },
+    {
+      "title": "Beginning of Season of KDE 2027!",
+      "url": "https://mentorship.kde.org/blog/2026-12-12-sok-2027/",
+      "source": "KDE",
+      "kind": "post",
+      "published_at": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "title": "llama.cpp b13171",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "source": "llama.cpp",
+      "kind": "release",
+      "published_at": "2026-12-11T06:49:18Z"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "kind": "post",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "kind": "post",
+      "published_at": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub",
+      "kind": "post",
+      "published_at": "2026-12-10T22:01:44.000Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "kind": "post",
+      "published_at": "2026-12-10T19:15:09.000Z"
+    },
+    {
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub",
+      "kind": "post",
+      "published_at": "2026-12-10T01:36:41.000Z"
+    }
+  ],
+  "sources": [
+    {
+      "id": "llama.cpp",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "id": "Ollama",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "id": "vLLM",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "id": "Hugging Face",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "id": "GitHub",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "id": "KDE",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "id": "Hacker News",
+      "ok": true,
+      "count": 5
+    }
+  ]
+}
