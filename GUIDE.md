@@ -31,9 +31,26 @@ node --version
 
 ## 3. التشغيل
 
-من مجلد المشروع:
+**أولًا انتقل إلى مجلد المشروع.** المسار يحتوي مسافة، لذلك يجب وضع علامات تنصيص:
 
 ```bash
+cd ~/Documents/"Default Project"/bashar-salman.github.io
+npm run dev
+```
+
+> إن ظهر الخطأ `npm error ENOENT ... package.json` فأنت في مجلد آخر (غالبًا `~`).
+> تحقّق بـ `pwd` ثم انتقل إلى المسار أعلاه.
+
+**اختصار اختياري** (مرة واحدة فقط) لتوفير الكتابة:
+
+```bash
+echo 'alias site="cd ~/Documents/\"Default Project\"/bashar-salman.github.io"' >> ~/.bashrc
+```
+
+بعد إعادة فتح الطرفية أو `source ~/.bashrc`، يكفي:
+
+```bash
+site
 npm run dev
 ```
 
@@ -159,6 +176,7 @@ git revert <commit>               # عكس commit منشور
 
 | المشكلة | الحل |
 |---|---|
+| `npm error ENOENT ... package.json` | أنت خارج مجلد المشروع — `cd ~/Documents/"Default Project"/bashar-salman.github.io` |
 | `EADDRINUSE` (المنفذ مشغول) | `PORT=5181 npm run dev` |
 | البناء فشل | الرسالة تظهر في الطرفية؛ غالبًا فاصلة JSON ناقصة. الموقع المحلي يحتفظ بآخر بناء ناجح |
 | الصفحة لا تتحدّث | الخادم يرسل `no-store`؛ تحقّق أنك على المنفذ الصحيح |
