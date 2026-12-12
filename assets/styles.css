@@ -4,8 +4,8 @@
   --bg: #050706;
   --panel: #080d0a;
   --panel-2: #0b110d;
-  --fg: #dff5e7;
-  --muted: #7d9288;
+  --fg: #27b36a;
+  --muted: #1f8a58;
   --line: color-mix(in oklab, var(--neon) 14%, transparent);
   --line-strong: color-mix(in oklab, var(--neon) 32%, transparent);
   --neon-soft: color-mix(in oklab, var(--neon) 13%, transparent);
@@ -514,7 +514,7 @@ h2 {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--fg);
+  color: var(--neon);
 }
 h2::before {
   content: "";
