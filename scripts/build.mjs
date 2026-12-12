@@ -104,7 +104,7 @@ const heroHtml = (lang, s) => {
   const stat = (value, label) => `<div class="stat"><span class="n">${value}</span><span class="l">${esc(label)}</span></div>`;
   return `<section class="hero" id="top">
   <div class="wrap hero-grid">
-    <div class="hero-main reveal">
+    <div class="hero-main">
       <p class="prompt"><span class="user">${esc(display.prompt)}</span><span>::</span><span class="path">${esc(display.path)}</span></p>
       <h1 class="display"><span class="l1">${esc(display.first)}</span><span class="l2">${esc(display.second)}</span></h1>
       <p class="hero-bio">${esc(pick(site.hero, lang))}</p>
@@ -113,7 +113,7 @@ const heroHtml = (lang, s) => {
         <a class="btn ghost" href="mailto:${esc(site.email)}">${esc(s("emailMe"))}</a>
       </div>
     </div>
-    <div class="hero-side reveal">${terminalHtml()}</div>
+    <div class="hero-side">${terminalHtml()}</div>
   </div>
   <div class="wrap stats">
     ${stat(String(projectsData.length).padStart(2, "0"), s("statProjects"))}
