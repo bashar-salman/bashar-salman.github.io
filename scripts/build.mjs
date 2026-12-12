@@ -18,13 +18,19 @@ const SKIP = { en: "Skip to content", ar: "تخطَّ إلى المحتوى" };
 const itemHtml = (it, duplicate) => `<span class="ticker-item"><span class="src">${esc(it.source)}</span><a href="${esc(it.url)}"${duplicate ? ' tabindex="-1"' : ""} target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></span>`;
 const itemsHtml = (duplicate) => (news.items ?? []).map((it) => itemHtml(it, duplicate)).join("");
 
-const ticker = (label) => {
+const ticker = (label, s) => {
   const items = itemsHtml(false);
   if (!items) return "";
-  return `<div class="ticker" aria-label="${esc(label)}"><div class="ticker-track"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(true)}</div></div></div>`;
+  return `<div class="ticker-bar" aria-label="${esc(label)}">
+  <div class="ticker"><div class="ticker-track"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(true)}</div></div></div>
+  <button class="ticker-btn" id="ticker-toggle" type="button" aria-pressed="false" aria-label="${esc(s("pause"))}" data-pause="${esc(s("pause"))}" data-play="${esc(s("play"))}">
+    <svg class="pause-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/><rect x="13" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/></svg>
+    <svg class="play-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.4v11.2L18 12z" fill="currentColor" stroke="none"/></svg>
+  </button>
+</div>`;
 };
 
-const card = (p, lang, s) => `<article class="card">
+const card = (p, lang, s) => `<article class="card reveal">
         <div class="card-top"><h3><a href="${esc(p.url)}">${esc(pick(p.name, lang))}</a></h3>${p.status ? `<span class="badge">${esc(p.status)}</span>` : ""}</div>
         <p>${esc(pick(p.tagline, lang))}</p>
         <div class="tags">${(p.tags ?? []).map((t) => `<span>${esc(t)}</span>`).join("")}</div>
@@ -55,15 +61,21 @@ for (const page of pages) {
     lang_href: other.path,
     lang_other: other.lang,
     lang_text: s("langSwitch"),
+    pause: s("pause"),
+    play: s("play"),
+    copyEmail: s("copyEmail"),
+    copied: s("copied"),
+    themeDark: s("themeDark"),
+    themeLight: s("themeLight"),
     skip: SKIP[page.lang],
     name: site.name,
     tagline: pick(site.tagline, page.lang),
-    ticker: ticker(s("pulse")),
+    ticker: ticker(s("pulse"), s),
     projects: s("projects"),
     cards: projectsData.map((p) => card(p, page.lang, s)).join("\n      "),
     about: s("about"),
     hero: pick(site.hero, page.lang),
-    principles: site.principles.map((p) => `<li>${esc(pick(p, page.lang))}</li>`).join(""),
+    principles: site.principles.map((p) => `<li class="reveal">${esc(pick(p, page.lang))}</li>`).join(""),
     github: site.github,
     email: site.email,
     bmc: site.donate.bmc,

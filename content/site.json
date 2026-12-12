@@ -39,6 +39,12 @@
       "source": "Source",
       "updated": "Last refreshed",
       "langSwitch": "العربية",
+      "pause": "Pause ticker",
+      "play": "Play ticker",
+      "copyEmail": "Copy email address",
+      "copied": "Copied",
+      "themeDark": "Switch to dark theme",
+      "themeLight": "Switch to light theme",
       "footer": "Plain HTML, CSS and Node. No trackers.",
       "description": "Bashar Salman — technology enthusiast working on Linux, open-source software and AI. Independent projects, bilingual by design."
     },
@@ -52,6 +58,12 @@
       "source": "الكود",
       "updated": "آخر تحديث",
       "langSwitch": "English",
+      "pause": "إيقاف الشريط",
+      "play": "تشغيل الشريط",
+      "copyEmail": "نسخ البريد الإلكتروني",
+      "copied": "تم النسخ",
+      "themeDark": "التبديل إلى المظهر الداكن",
+      "themeLight": "التبديل إلى المظهر الفاتح",
       "footer": "HTML وCSS وNode فقط. بلا أي تتبّع.",
       "description": "بشار سلمان — مهتم بالتقنية، أعمل على لينكس والبرمجيات مفتوحة المصدر والذكاء الاصطناعي. مشاريع مستقلة، ثنائية اللغة منذ التصميم."
     }

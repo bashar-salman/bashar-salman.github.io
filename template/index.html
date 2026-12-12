@@ -14,18 +14,38 @@
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="{{canonical}}">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4f46e5">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><text x='16' y='22' font-family='sans-serif' font-size='13' font-weight='700' fill='white' text-anchor='middle'>BS</text></svg>">
+<script>(d=>{try{d.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch{}})(document.documentElement)</script>
 <link rel="stylesheet" href="/assets/styles.css">
+<script src="/assets/app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">{{skip}}</a>
 <header class="site">
+  <div class="aurora" aria-hidden="true"></div>
   <div class="wrap head-row">
-    <div>
+    <div class="identity">
       <h1><span class="mark" aria-hidden="true">BS</span>{{name}}</h1>
       <p class="tagline">{{tagline}}</p>
     </div>
-    <a class="lang" href="{{lang_href}}" hreflang="{{lang_other}}" lang="{{lang_other}}">{{lang_text}}</a>
+    <div class="tools">
+      <a class="chip" href="{{lang_href}}" hreflang="{{lang_other}}" lang="{{lang_other}}">{{lang_text}}</a>
+      <button class="chip icon" id="theme-toggle" type="button" aria-label="{{themeDark}}" data-label-dark="{{themeDark}}" data-label-light="{{themeLight}}">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="wrap hero-block reveal">
+    <p class="hero">{{hero}}</p>
+    <div class="actions">
+      <a class="btn" href="{{github}}">GitHub ↗</a>
+      <a class="btn ghost" href="mailto:{{email}}">{{email}}</a>
+      <button class="btn ghost icon" id="copy-email" type="button" data-email="{{email}}" data-copied="{{copied}}" aria-label="{{copyEmail}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11.5" height="11.5" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 {{ticker}}
@@ -34,16 +54,11 @@
     <h2 id="h-projects">{{projects}}</h2>
     <div class="grid">{{cards}}</div>
   </section>
-  <section class="wrap" aria-labelledby="h-about">
-    <h2 id="h-about">{{about}}</h2>
-    <p class="hero">{{hero}}</p>
+  <section class="wrap" aria-labelledby="h-principles">
+    <h2 id="h-principles">{{about}}</h2>
     <ul class="principles">{{principles}}</ul>
-    <div class="actions">
-      <a class="btn" href="{{github}}">GitHub ↗</a>
-      <a class="btn ghost" href="mailto:{{email}}">{{email}}</a>
-    </div>
   </section>
-  <section class="wrap support" aria-labelledby="h-support">
+  <section class="wrap support reveal" aria-labelledby="h-support">
     <h2 id="h-support">{{support}}</h2>
     <div class="actions">
       <a class="btn" href="{{bmc}}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
