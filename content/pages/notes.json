@@ -1,0 +1,20 @@
+{
+  "id": "notes",
+  "order": 20,
+  "nav": { "en": "Notes", "ar": "ملاحظات" },
+  "requires": "notes",
+  "title": {
+    "en": "Notes — Bashar Salman",
+    "ar": "ملاحظات — بشار سلمان"
+  },
+  "heading": {
+    "en": "Notes",
+    "ar": "ملاحظات"
+  },
+  "description": {
+    "en": "Short notes on Linux, open-source software, AI tooling and the trade-offs behind the projects.",
+    "ar": "ملاحظات قصيرة عن لينكس والبرمجيات مفتوحة المصدر وأدوات الذكاء الاصطناعي والمقايضات خلف المشاريع."
+  },
+  "hero": false,
+  "blocks": ["notes"]
+}

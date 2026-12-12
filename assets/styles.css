@@ -532,6 +532,93 @@ h2::before {
 }
 .prose p:last-child { margin-bottom: 0; }
 
+/* ---------- notes ---------- */
+.note-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+.note-list li {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--elev) 65%, transparent);
+}
+.note-list time {
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.note-list h2 {
+  display: block;
+  margin: 0.2rem 0 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--fg);
+}
+.note-list h2::before { content: none; }
+.note-list h2 a { text-decoration: none; }
+.note-list h2 a:hover { color: var(--brand); }
+.note-list p { margin: 0; color: var(--muted); font-size: 0.9rem; text-wrap: pretty; }
+
+.note { padding-block: 2rem 3rem; }
+.note-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.3rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.note-body { max-width: 66ch; }
+.note-body h2,
+.note-body h3,
+.note-body h4 {
+  display: block;
+  margin: 2rem 0 0.6rem;
+  color: var(--fg);
+  text-transform: none;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.note-body h2 { font-size: 1.25rem; }
+.note-body h3 { font-size: 1.08rem; }
+.note-body h4 { font-size: 0.98rem; }
+.note-body h2::before,
+.note-body h3::before { content: none; }
+.note-body p { margin: 0 0 1rem; line-height: 1.75; text-wrap: pretty; }
+.note-body a { color: var(--brand); text-underline-offset: 2px; }
+.note-body ul,
+.note-body ol { margin: 0 0 1rem; padding-inline-start: 1.35rem; }
+.note-body li { margin-bottom: 0.35rem; }
+.note-body code {
+  font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, monospace;
+  font-size: 0.88em;
+  background: color-mix(in oklab, var(--fg) 8%, transparent);
+  padding: 0.12em 0.35em;
+  border-radius: 6px;
+}
+.note-body pre {
+  margin: 0 0 1.2rem;
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  background: color-mix(in oklab, var(--fg) 7%, transparent);
+  overflow-x: auto;
+}
+.note-body pre code { background: none; padding: 0; font-size: 0.84rem; line-height: 1.6; }
+.note-body blockquote {
+  margin: 0 0 1rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--brand);
+  color: var(--muted);
+}
+
 /* ---------- support ---------- */
 .support {
   margin-block: 1.5rem 3.5rem;

@@ -62,3 +62,27 @@ adds the page to the nav, the sitemap and the `hreflang` links automatically.
 Available blocks: `ticker`, `projects`, `principles`, `prose`, `support`.
 Omit `nav` to keep a page out of the menu; add `"noindex": true` to keep it
 out of the sitemap; set `"hero": true` to show the personal statement.
+
+## Adding a note
+
+Create `content/notes/<slug>.<lang>.md` — one file per language:
+
+```md
+---
+title: How AIWatch estimates memory fit
+date: 2026-12-12
+summary: One sentence used in the list and in the RSS feed.
+tags: AIWatch, LLM
+---
+
+Body in Markdown: `#`–`####` headings, lists, quotes, fenced code,
+**bold**, *italic*, `inline code` and [links](https://example.com).
+```
+
+The build creates `/notes/<slug>/` and, when an Arabic twin exists,
+`/ar/notes/<slug>/`. Each note is added to the notes list, the sitemap and
+`/feeds/notes.xml`. A note without a translation points its language switch
+to the other language's notes index.
+
+The Notes entry appears in the nav only once a note exists, and empty note
+pages are served with `noindex`.
