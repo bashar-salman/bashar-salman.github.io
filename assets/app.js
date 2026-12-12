@@ -72,6 +72,30 @@
     });
   }
 
+  const filterBar = document.querySelector("[data-filters]");
+  if (filterBar) {
+    const status = document.getElementById("filter-status");
+    const cards = [...document.querySelectorAll(".grid .card")];
+    const apply = (value) => {
+      let shown = 0;
+      for (const card of cards) {
+        const match = value === "*" || (card.dataset.tags ?? "").split(" ").includes(value);
+        card.hidden = !match;
+        if (match) shown += 1;
+      }
+      for (const button of filterBar.querySelectorAll(".filter")) {
+        button.setAttribute("aria-pressed", String(button.dataset.filter === value));
+      }
+      if (status) {
+        status.textContent = filterBar.dataset.status.replace("{shown}", shown).replace("{total}", cards.length);
+      }
+    };
+    filterBar.addEventListener("click", (event) => {
+      const button = event.target.closest(".filter");
+      if (button) apply(button.dataset.filter);
+    });
+  }
+
   if (window.matchMedia("(hover: hover)").matches) {
     for (const card of document.querySelectorAll(".card")) {
       card.addEventListener("pointermove", (event) => {

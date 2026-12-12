@@ -47,7 +47,16 @@ const blocks = {
 
   projects(page, lang, s) {
     if (!projectsData.length) return "";
-    const cards = projectsData.map((project) => `<article class="card reveal">
+    const tags = [...new Set(projectsData.flatMap((project) => project.tags ?? []))];
+    const withFilters = projectsData.length >= 2 && tags.length >= 2;
+    const filters = withFilters
+      ? `<div class="filters" role="group" aria-label="${esc(s("filterLabel"))}" data-filters data-status="${esc(s("statusTpl"))}">
+      <button class="filter" type="button" aria-pressed="true" data-filter="*">${esc(s("all"))} <span>${projectsData.length}</span></button>
+      ${tags.map((tag) => `<button class="filter" type="button" aria-pressed="false" data-filter="${esc(tag.toLowerCase())}">${esc(tag)} <span>${projectsData.filter((project) => (project.tags ?? []).includes(tag)).length}</span></button>`).join("")}
+    </div>
+    <p class="sr-only" role="status" id="filter-status"></p>`
+      : "";
+    const cards = projectsData.map((project) => `<article class="card reveal" data-tags="${esc((project.tags ?? []).map((tag) => tag.toLowerCase()).join(" "))}">
         <div class="card-top"><h3><a href="${esc(project.url)}">${esc(pick(project.name, lang))}</a></h3>${project.status ? `<span class="badge">${esc(project.status)}</span>` : ""}</div>
         <p>${esc(pick(project.tagline, lang))}</p>
         <div class="tags">${(project.tags ?? []).map((tag) => `<span>${esc(tag)}</span>`).join("")}</div>
@@ -55,6 +64,7 @@ const blocks = {
       </article>`).join("\n      ");
     return `<section class="wrap" aria-labelledby="h-projects">
     <h2 id="h-projects">${esc(s("projects"))}</h2>
+    ${filters}
     <div class="grid">${cards}</div>
   </section>`;
   },
