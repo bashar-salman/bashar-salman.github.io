@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-12T17:35:00.463Z",
+  "generated_at": "2026-12-12T19:14:53.471Z",
   "items": [
+    {
+      "title": "NASA JPL Open Source Rover",
+      "url": "https://github.com/nasa-jpl/open-source-rover",
+      "source": "Hacker News",
+      "kind": "story",
+      "published_at": "2026-12-12T19:11:47Z"
+    },
     {
       "title": "Open-Source AI's Growing Safety Problem [video]",
       "url": "https://www.youtube.com/watch?v=Ynm3mlzV-u0",
@@ -14,13 +21,6 @@
       "source": "Hacker News",
       "kind": "story",
       "published_at": "2026-12-12T15:34:33Z"
-    },
-    {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "source": "Hacker News",
-      "kind": "story",
-      "published_at": "2026-12-12T14:06:24Z"
     },
     {
       "title": "Ruqola 2.9 is out, and Ruqola turns ten",
@@ -120,7 +120,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ]
 }
