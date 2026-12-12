@@ -51,6 +51,35 @@ Drop images into `assets/gallery/` and list them in `content/gallery.json`:
 Images are lazy-loaded inside a fixed 4:3 frame, so layout never shifts while
 they load. An empty gallery shows a placeholder state.
 
+## Books
+
+`content/books.json`:
+
+```json
+{
+  "items": [
+    {
+      "title": { "en": "Working in the open", "ar": "العمل في العلن" },
+      "year": "2026",
+      "summary": { "en": "One line.", "ar": "سطر واحد." },
+      "cover": "/assets/books/cover.jpg",
+      "pdf": "/assets/books/working-in-the-open.pdf",
+      "read": "https://example.com/book"
+    }
+  ]
+}
+```
+
+Covers and PDFs live in `assets/books/`. `read` and `pdf` are both optional.
+While the list is empty the page shows a short placeholder and is served with
+`noindex`; the menu entry stays visible.
+
+## The marquee strip
+
+`marquee` in `content/site.json` is the slogan in the strip at the very top.
+It is repeated in the markup for a seamless loop, stops on hover and turns
+static under `prefers-reduced-motion`.
+
 ## Adding a project
 
 Append to `content/projects.json`:

@@ -7,8 +7,7 @@
     "paypal": "https://paypal.me/bashar8507"
   },
   "display": {
-    "first": "Bashar",
-    "second": "Salman",
+    "name": "Bashar Salman",
     "prompt": "bashar@github",
     "path": "~ »"
   },
@@ -29,20 +28,59 @@
     "prompt": "bashar@github",
     "command": "whoami --verbose",
     "lines": [
-      { "key": "name", "value": "Bashar Salman" },
-      { "key": "role", "value": "Independent developer" },
-      { "key": "focus", "value": "Linux, open source, AI" },
-      { "key": "stack", "value": "\"TypeScript\", \"Rust\", \"Node\"" },
-      { "key": "editor", "value": "\"Neovim\"" }
+      {
+        "key": "name",
+        "value": "Bashar Salman"
+      },
+      {
+        "key": "role",
+        "value": "Independent developer"
+      },
+      {
+        "key": "focus",
+        "value": "Linux, open source, AI"
+      },
+      {
+        "key": "stack",
+        "value": "\"TypeScript\", \"Rust\", \"Node\""
+      },
+      {
+        "key": "editor",
+        "value": "\"Neovim\""
+      }
     ],
     "status": "available",
     "hint": "[help] [projects] [about] [contact]"
   },
   "sections": [
-    { "id": "projects", "label": { "en": "Projects", "ar": "المشاريع" } },
-    { "id": "about", "label": { "en": "About", "ar": "نبذة" } },
-    { "id": "gallery", "label": { "en": "Gallery", "ar": "صور" } },
-    { "id": "donate", "label": { "en": "Donate", "ar": "الدعم" } }
+    {
+      "id": "projects",
+      "label": {
+        "en": "Projects",
+        "ar": "المشاريع"
+      }
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "About",
+        "ar": "نبذة"
+      }
+    },
+    {
+      "id": "gallery",
+      "label": {
+        "en": "Gallery",
+        "ar": "صور"
+      }
+    },
+    {
+      "id": "donate",
+      "label": {
+        "en": "Donate",
+        "ar": "الدعم"
+      }
+    }
   ],
   "principles": [
     {
@@ -86,7 +124,11 @@
       "footer": "Plain HTML, CSS and Node. No trackers.",
       "statProjects": "projects",
       "statNotes": "notes",
-      "statLangs": "languages"
+      "statLangs": "languages",
+      "books": "Books",
+      "booksEmpty": "My books will appear here once they are published.",
+      "readBook": "Read",
+      "downloadBook": "Download"
     },
     "ar": {
       "projects": "المشاريع",
@@ -115,7 +157,15 @@
       "footer": "HTML وCSS وNode فقط. بلا أي تتبّع.",
       "statProjects": "مشاريع",
       "statNotes": "ملاحظات",
-      "statLangs": "لغات"
+      "statLangs": "لغات",
+      "books": "كتبي",
+      "booksEmpty": "ستجد كتبي هنا عندما أنشرها.",
+      "readBook": "اقرأ",
+      "downloadBook": "حمّل"
     }
+  },
+  "marquee": {
+    "en": "Knowledge is power, ignorance is weakness — and knowledge must be free for everyone.",
+    "ar": "المعرفة قوة، والجهل ضعف — ويجب أن تكون المعرفة مجانية للجميع."
   }
 }

@@ -1,0 +1,20 @@
+{
+  "id": "books",
+  "order": 30,
+  "nav": { "en": "Books", "ar": "كتبي" },
+  "requires": "books",
+  "title": {
+    "en": "Books — Bashar Salman",
+    "ar": "كتبي — بشار سلمان"
+  },
+  "heading": {
+    "en": "Books",
+    "ar": "كتبي"
+  },
+  "description": {
+    "en": "Books and long-form writing on Linux, open source, AI and free knowledge.",
+    "ar": "كتب وكتابات طويلة عن لينكس والمصادر المفتوحة والذكاء الاصطناعي والمعرفة الحرة."
+  },
+  "hero": false,
+  "blocks": ["books"]
+}

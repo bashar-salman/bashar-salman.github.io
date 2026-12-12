@@ -18,6 +18,7 @@ const escXml = (value) => esc(value).replace(/'/g, "&apos;");
 const site = JSON.parse(read("content/site.json"));
 const projectsData = JSON.parse(read("content/projects.json"));
 const gallery = existsSync(join(root, "content/gallery.json")) ? JSON.parse(read("content/gallery.json")) : { items: [] };
+const booksData = existsSync(join(root, "content/books.json")) ? JSON.parse(read("content/books.json")) : { items: [] };
 const news = JSON.parse(read("data/news.json"));
 const tpl = read("template/index.html");
 
@@ -99,6 +100,16 @@ const terminalHtml = () => {
     </div>`;
 };
 
+const stripHtml = (lang) => {
+  const phrase = pick(site.marquee, lang);
+  if (!phrase) return "";
+  const unit = `<span class="strip-item">${esc(phrase)}<span class="sep" aria-hidden="true">✦</span></span>`;
+  const half = unit.repeat(3);
+  return `<div class="strip" role="note" aria-label="${esc(phrase)}">
+  <div class="strip-track" aria-hidden="true"><div class="strip-half">${half}</div><div class="strip-half">${half}</div></div>
+</div>`;
+};
+
 const heroHtml = (lang, s) => {
   const display = site.display;
   const stat = (value, label) => `<div class="stat"><span class="n">${value}</span><span class="l">${esc(label)}</span></div>`;
@@ -106,7 +117,7 @@ const heroHtml = (lang, s) => {
   <div class="wrap hero-grid">
     <div class="hero-main">
       <p class="prompt"><span class="user">${esc(display.prompt)}</span><span>::</span><span class="path">${esc(display.path)}</span></p>
-      <h1 class="display"><span class="l1">${esc(display.first)}</span><span class="l2">${esc(display.second)}</span></h1>
+      <h1 class="display">${esc(display.name)}</h1>
       <p class="hero-bio">${esc(pick(site.hero, lang))}</p>
       <div class="actions">
         <a class="btn" href="#projects">${esc(s("viewProjects"))}</a>
@@ -225,6 +236,33 @@ const blocks = {
   </section>`;
   },
 
+  books(page, lang, s) {
+    const items = booksData.items ?? [];
+    if (!items.length) {
+      return `<section class="wrap prose">
+    <p>${esc(s("booksEmpty"))}</p>
+  </section>`;
+    }
+    return `<section class="wrap">
+    <ul class="book-list">
+      ${items.map((book) => `<li class="book-item reveal">
+        ${book.cover
+          ? `<img src="${esc(book.cover)}" alt="${esc(pick(book.title, lang))}" loading="lazy" decoding="async">`
+          : `<div class="book-cover" aria-hidden="true">[ ]</div>`}
+        <div class="book-body">
+          <h2>${esc(pick(book.title, lang))}</h2>
+          ${book.year ? `<p class="book-meta">${esc(book.year)}</p>` : ""}
+          ${book.summary ? `<p>${esc(pick(book.summary, lang))}</p>` : ""}
+          <div class="actions">
+            ${book.read ? `<a class="btn" href="${esc(book.read)}" target="_blank" rel="noopener noreferrer">${esc(s("readBook"))} ↗</a>` : ""}
+            ${book.pdf ? `<a class="btn ghost" href="${esc(book.pdf)}">${esc(s("downloadBook"))}</a>` : ""}
+          </div>
+        </div>
+      </li>`).join("\n      ")}
+    </ul>
+  </section>`;
+  },
+
   article(page, lang, s) {
     return `<article class="wrap note">
     <div class="note-meta">
@@ -255,10 +293,15 @@ const navFor = (lang, currentId) => {
 const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
   const s = strings(lang);
 
+  const pageHead = page.id === "home" ? "" : `<div class="wrap page-head">
+    <h1>${esc(pick(page.heading ?? page.title, lang))}</h1>
+    ${pick(page.description, lang) ? `<p>${esc(pick(page.description, lang))}</p>` : ""}
+  </div>`;
+
   const map = {
     lang,
     dir: lang === "ar" ? "rtl" : "ltr",
-    title: page.id === "home" ? `${site.display.first} ${site.display.second} — ${pick(site.tagline, lang)}` : pick(page.title, lang),
+    title: page.id === "home" ? `${site.display.name} — ${pick(site.tagline, lang)}` : pick(page.title, lang),
     description: esc(pick(page.description, lang)),
     canonical: BASE + path,
     base: BASE,
@@ -275,6 +318,8 @@ const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
     homeLabel: s("home"),
     accent: s("accent"),
     nav: navFor(lang, page.id),
+    strip: stripHtml(lang),
+    pageHead,
     hero: page.hero ? heroHtml(lang, s) : "",
     main: (page.blocks ?? []).map((name) => blocks[name]?.(page, lang, s) ?? "").filter(Boolean).join("\n  "),
     year: new Date().getFullYear(),
@@ -319,7 +364,8 @@ for (const page of pages) {
     if (!path) continue;
     const other = lang === "en" ? "ar" : "en";
     const isNotes = page.id === "notes";
-    const empty = page.requires === "notes" && notesOf(lang).length === 0;
+    const empty = (page.requires === "notes" && notesOf(lang).length === 0)
+      || (page.requires === "books" && (booksData.items ?? []).length === 0);
     write(path, render({
       page,
       lang,
