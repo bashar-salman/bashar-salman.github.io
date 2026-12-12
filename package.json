@@ -1,0 +1,13 @@
+{
+  "name": "bashar-salman.github.io",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "news": "node scripts/fetch-news.mjs"
+  }
+}

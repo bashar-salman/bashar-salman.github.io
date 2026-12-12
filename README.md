@@ -15,10 +15,13 @@ Bilingual — English at `/`, Arabic at `/ar/`.
 ## Local
 
 ```bash
-node scripts/fetch-news.mjs
-node scripts/build.mjs
-python3 -m http.server 8137 --directory dist
+npm run dev     # build + serve on http://127.0.0.1:5180, rebuilds on every change
 ```
+
+No dependencies, no `node_modules`. The full workflow — safe branches, publishing,
+rollback and troubleshooting — is in [GUIDE.md](GUIDE.md) (Arabic).
+
+Other commands: `npm run build`, `npm run news`.
 
 No dependencies, no build framework, no client-side JavaScript.
 
