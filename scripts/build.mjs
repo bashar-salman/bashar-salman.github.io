@@ -1,4 +1,5 @@
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -48,6 +49,16 @@ rmSync(join(root, "dist"), { recursive: true, force: true });
 mkdirSync(join(root, "dist"), { recursive: true });
 cpSync(join(root, "assets"), join(root, "dist/assets"), { recursive: true });
 
+const fingerprint = (file, ext) => {
+  const bytes = readFileSync(join(root, "assets", file));
+  const name = `${file.replace(`.${ext}`, "")}.${createHash("sha1").update(bytes).digest("hex").slice(0, 10)}.${ext}`;
+  writeFileSync(join(root, "dist/assets", name), bytes);
+  rmSync(join(root, "dist/assets", file));
+  return `/assets/${name}`;
+};
+const cssHref = fingerprint("styles.css", "css");
+const jsSrc = fingerprint("app.js", "js");
+
 for (const page of pages) {
   const s = (k) => site.strings[page.lang]?.[k] ?? site.strings.en[k] ?? "";
   const other = pages.find((p) => p.lang === page.other);
@@ -67,6 +78,8 @@ for (const page of pages) {
     copied: s("copied"),
     themeDark: s("themeDark"),
     themeLight: s("themeLight"),
+    css: cssHref,
+    js: jsSrc,
     skip: SKIP[page.lang],
     name: site.name,
     tagline: pick(site.tagline, page.lang),
