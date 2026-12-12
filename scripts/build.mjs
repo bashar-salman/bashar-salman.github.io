@@ -17,6 +17,7 @@ const escXml = (value) => esc(value).replace(/'/g, "&apos;");
 
 const site = JSON.parse(read("content/site.json"));
 const projectsData = JSON.parse(read("content/projects.json"));
+const gallery = existsSync(join(root, "content/gallery.json")) ? JSON.parse(read("content/gallery.json")) : { items: [] };
 const news = JSON.parse(read("data/news.json"));
 const tpl = read("template/index.html");
 
@@ -75,6 +76,54 @@ const findNote = (slug, lang) => notes.find((note) => note.slug === slug && note
 const itemHtml = (item, duplicate) => `<span class="ticker-item"><span class="src">${esc(item.source)}</span><a href="${esc(item.url)}"${duplicate ? ' tabindex="-1"' : ""} target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></span>`;
 const itemsHtml = (duplicate) => (news.items ?? []).map((item) => itemHtml(item, duplicate)).join("");
 
+/* ---------- hero ---------- */
+const terminalHtml = () => {
+  const term = site.terminal;
+  const lines = term.lines
+    .map((line) => `<div class="tline"><span class="tkey">"${esc(line.key)}"</span><span class="tsep">:</span><span class="tval">${esc(line.value)}</span></div>`)
+    .join("\n      ");
+  return `<div class="term" dir="ltr">
+      <div class="term-bar">
+        <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="term-title">${esc(term.title)}</span>
+      </div>
+      <div class="term-body">
+        <div class="tline"><span class="tprompt">${esc(term.prompt)}:~$</span><span class="tcmd">${esc(term.command)}</span></div>
+        <div class="tjson">{</div>
+        ${lines}
+        <div class="tjson">}</div>
+        <div class="tline tstatus"><span class="tval">${esc(term.status)}</span><span class="pulse-dot" aria-hidden="true"></span></div>
+        <div class="thint">${esc(term.hint)}</div>
+        <div class="tline"><span class="tprompt">${esc(term.prompt)}</span><span class="cursor" aria-hidden="true"></span></div>
+      </div>
+    </div>`;
+};
+
+const heroHtml = (lang, s) => {
+  const display = site.display;
+  const stat = (value, label) => `<div class="stat"><span class="n">${value}</span><span class="l">${esc(label)}</span></div>`;
+  return `<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-main reveal">
+      <p class="prompt"><span class="user">${esc(display.prompt)}</span><span>::</span><span class="path">${esc(display.path)}</span></p>
+      <h1 class="display"><span class="l1">${esc(display.first)}</span><span class="l2">${esc(display.second)}</span></h1>
+      <p class="hero-bio">${esc(pick(site.hero, lang))}</p>
+      <div class="actions">
+        <a class="btn" href="#projects">${esc(s("viewProjects"))}</a>
+        <a class="btn ghost" href="mailto:${esc(site.email)}">${esc(s("emailMe"))}</a>
+      </div>
+    </div>
+    <div class="hero-side reveal">${terminalHtml()}</div>
+  </div>
+  <div class="wrap stats">
+    ${stat(String(projectsData.length).padStart(2, "0"), s("statProjects"))}
+    ${stat(String(notesOf(lang).length).padStart(2, "0"), s("statNotes"))}
+    ${stat(String(LANGS.length).padStart(2, "0"), s("statLangs"))}
+  </div>
+</section>`;
+};
+
+/* ---------- blocks ---------- */
 const blocks = {
   ticker(page, lang, s) {
     const items = itemsHtml(false);
@@ -95,7 +144,7 @@ const blocks = {
     const filters = withFilters
       ? `<div class="filters" role="group" aria-label="${esc(s("filterLabel"))}" data-filters data-status="${esc(s("statusTpl"))}">
       <button class="filter" type="button" aria-pressed="true" data-filter="*">${esc(s("all"))} <span>${projectsData.length}</span></button>
-      ${tags.map((tag) => `<button class="filter" type="button" aria-pressed="false" data-filter="${esc(tag.toLowerCase())}">${esc(tag)} <span>${projectsData.filter((project) => (project.tags ?? []).includes(tag)).length}</span></button>`).join("")}
+      ${tags.map((tag) => `<button class="filter" type="button" aria-pressed="false" data-filter="${esc(tag.toLowerCase())}">${esc(tag)}</button>`).join("")}
     </div>
     <p class="sr-only" role="status" id="filter-status"></p>`
       : "";
@@ -105,18 +154,46 @@ const blocks = {
         <div class="tags">${(project.tags ?? []).map((tag) => `<span>${esc(tag)}</span>`).join("")}</div>
         <div class="actions"><a class="btn" href="${esc(project.url)}">${esc(s("live"))} ↗</a>${project.repo ? `<a class="btn ghost" href="${esc(project.repo)}" target="_blank" rel="noopener noreferrer">${esc(s("source"))}</a>` : ""}</div>
       </article>`).join("\n      ");
-    return `<section class="wrap" aria-labelledby="h-projects">
+    return `<section class="wrap" id="projects" aria-labelledby="h-projects">
     <h2 id="h-projects">${esc(s("projects"))}</h2>
     ${filters}
     <div class="grid">${cards}</div>
   </section>`;
   },
 
-  principles(page, lang, s) {
-    if (!site.principles.length) return "";
-    return `<section class="wrap" aria-labelledby="h-principles">
-    <h2 id="h-principles">${esc(s("about"))}</h2>
+  about(page, lang, s) {
+    return `<section class="wrap" id="about" aria-labelledby="h-about">
+    <h2 id="h-about">${esc(s("about"))}</h2>
+    <p class="about-text">${esc(pick(site.about, lang))}</p>
     <ul class="principles">${site.principles.map((item) => `<li class="reveal">${esc(pick(item, lang))}</li>`).join("")}</ul>
+  </section>`;
+  },
+
+  gallery(page, lang, s) {
+    const items = gallery.items ?? [];
+    const body = items.length
+      ? `<div class="gallery-grid">${items.map((item) => `<figure>
+          <img src="${esc(item.src)}" alt="${esc(pick(item.alt, lang))}" loading="lazy" decoding="async">
+          ${item.caption ? `<figcaption>${esc(pick(item.caption, lang))}</figcaption>` : ""}
+        </figure>`).join("\n        ")}</div>`
+      : `<p class="gallery-note">${esc(s("galleryEmpty"))}</p>
+    <div class="gallery-empty" aria-hidden="true"><div>[ empty ]</div><div>[ empty ]</div><div>[ empty ]</div></div>`;
+    return `<section class="wrap" id="gallery" aria-labelledby="h-gallery">
+    <h2 id="h-gallery">${esc(s("gallery"))}</h2>
+    ${body}
+  </section>`;
+  },
+
+  support(page, lang, s) {
+    return `<section class="wrap" id="donate" aria-labelledby="h-donate">
+    <div class="support">
+      <h2 id="h-donate">${esc(s("support"))}</h2>
+      <div class="actions">
+        <a class="btn" href="${esc(site.donate.bmc)}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
+        <a class="btn ghost" href="${esc(site.donate.paypal)}" target="_blank" rel="noopener noreferrer">PayPal</a>
+      </div>
+      <p class="support-note">${esc(s("supportNote"))}</p>
+    </div>
   </section>`;
   },
 
@@ -158,52 +235,30 @@ const blocks = {
     <div class="actions"><a class="btn ghost" href="${NOTES_INDEX[lang]}">${esc(s("backToNotes"))} ↗</a></div>
   </article>`;
   },
-
-  support(page, lang, s) {
-    return `<section class="wrap support reveal" aria-labelledby="h-support">
-    <h2 id="h-support">${esc(s("support"))}</h2>
-    <div class="actions">
-      <a class="btn" href="${esc(site.donate.bmc)}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
-      <a class="btn ghost" href="${esc(site.donate.paypal)}" target="_blank" rel="noopener noreferrer">PayPal</a>
-    </div>
-    <p class="note">${esc(s("supportNote"))}</p>
-  </section>`;
-  },
 };
 
 const navFor = (lang, currentId) => {
-  const entries = pages.filter((page) => {
-    if (!page.nav || !page.path?.[lang]) return false;
-    if (page.requires === "notes") return notesOf(lang).length > 0;
-    return true;
+  const isHome = currentId === "home";
+  const items = site.sections.map((section) => {
+    const href = isHome ? `#${section.id}` : `${HOME[lang]}#${section.id}`;
+    return `<a href="${href}">${esc(pick(section.label, lang))}</a>`;
   });
-  if (entries.length < 2) return "";
-  const links = entries.map((page) => {
+  for (const page of pages) {
+    if (!page.nav || !page.path?.[lang] || page.id === "home") continue;
+    if (page.requires === "notes" && notesOf(lang).length === 0) continue;
     const current = page.id === currentId ? ' aria-current="page"' : "";
-    return `<a href="${esc(page.path[lang])}"${current}>${esc(pick(page.nav, lang))}</a>`;
-  });
-  return `<nav class="nav" aria-label="${lang === "ar" ? "أقسام الموقع" : "Sections"}">${links.join("")}</nav>`;
+    items.push(`<a href="${esc(page.path[lang])}"${current}>${esc(pick(page.nav, lang))}</a>`);
+  }
+  return `<nav class="nav" aria-label="${lang === "ar" ? "أقسام الموقع" : "Sections"}">${items.join("")}</nav>`;
 };
 
 const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
   const s = strings(lang);
-  const heroHtml = page.hero
-    ? `<div class="wrap hero-block reveal">
-    <p class="hero">${esc(pick(site.hero, lang))}</p>
-    <div class="actions">
-      <a class="btn" href="${esc(site.github)}">GitHub ↗</a>
-      <a class="btn ghost" href="mailto:${esc(site.email)}">${esc(site.email)}</a>
-      <button class="btn ghost icon" id="copy-email" type="button" data-email="${esc(site.email)}" data-copied="${esc(s("copied"))}" aria-label="${esc(s("copyEmail"))}">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11.5" height="11.5" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>
-      </button>
-    </div>
-  </div>`
-    : "";
 
   const map = {
     lang,
     dir: lang === "ar" ? "rtl" : "ltr",
-    title: page.id === "home" ? `${site.name} — ${pick(site.tagline, lang)}` : pick(page.title, lang),
+    title: page.id === "home" ? `${site.display.first} ${site.display.second} — ${pick(site.tagline, lang)}` : pick(page.title, lang),
     description: esc(pick(page.description, lang)),
     canonical: BASE + path,
     base: BASE,
@@ -218,13 +273,10 @@ const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
     name: esc(site.name),
     home: HOME[lang],
     homeLabel: s("home"),
-    h1: page.id === "home" ? esc(site.name) : esc(pick(page.heading ?? page.title, lang)),
-    tagline: esc(pick(site.tagline, lang)),
+    accent: s("accent"),
     nav: navFor(lang, page.id),
-    hero: heroHtml,
+    hero: page.hero ? heroHtml(lang, s) : "",
     main: (page.blocks ?? []).map((name) => blocks[name]?.(page, lang, s) ?? "").filter(Boolean).join("\n  "),
-    themeDark: s("themeDark"),
-    themeLight: s("themeLight"),
     year: new Date().getFullYear(),
     footer: s("footer"),
     updated: s("updated"),
@@ -236,7 +288,7 @@ const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
   return tpl.replace(/\{\{(\w+)\}\}/g, (match, key) => (key in map ? map[key] : match));
 };
 
-// ---------- build ----------
+/* ---------- build ---------- */
 const updatedAt = new Date(news.generated_at || Date.now()).toISOString().slice(0, 10);
 
 rmSync(join(root, "dist"), { recursive: true, force: true });
@@ -305,7 +357,6 @@ for (const note of notes) {
   sitemap.push(path);
 }
 
-// feeds
 for (const lang of LANGS) {
   const s = strings(lang);
   const posts = notesOf(lang).map((note) => `    <item>

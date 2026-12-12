@@ -22,6 +22,35 @@ python3 -m http.server 8137 --directory dist
 
 No dependencies, no build framework, no client-side JavaScript.
 
+## Look and feel
+
+A dark terminal theme: monospace type, one neon accent colour, scanlines and a
+terminal card in the hero. The accent can be switched between five colours in
+the top bar; the choice is stored in `localStorage` under `accent`. There is no
+light theme by design.
+
+The top navigation is built from `sections` in `content/site.json` plus every
+page that defines `nav`, so adding a section or a page updates the menu.
+
+## Gallery
+
+Drop images into `assets/gallery/` and list them in `content/gallery.json`:
+
+```json
+{
+  "items": [
+    {
+      "src": "/assets/gallery/desk.webp",
+      "alt": { "en": "Two monitors on a wooden desk", "ar": "شاشتان على مكتب خشبي" },
+      "caption": { "en": "Desk", "ar": "المكتب" }
+    }
+  ]
+}
+```
+
+Images are lazy-loaded inside a fixed 4:3 frame, so layout never shifts while
+they load. An empty gallery shows a placeholder state.
+
 ## Adding a project
 
 Append to `content/projects.json`:

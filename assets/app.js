@@ -1,64 +1,25 @@
 (() => {
   const root = document.documentElement;
-  const themeButton = document.getElementById("theme-toggle");
 
-  if (themeButton) {
-    const media = window.matchMedia("(prefers-color-scheme: dark)");
-    const stored = () => {
-      try {
-        return localStorage.getItem("theme");
-      } catch {
-        return null;
+  const accents = document.querySelector(".accents");
+  if (accents) {
+    const sync = () => {
+      const current = root.dataset.accent ?? "green";
+      for (const button of accents.querySelectorAll("[data-accent]")) {
+        button.setAttribute("aria-pressed", String(button.dataset.accent === current));
       }
     };
-    const label = () => {
-      const dark = root.dataset.theme === "dark";
-      themeButton.setAttribute("aria-label", dark ? themeButton.dataset.labelLight : themeButton.dataset.labelDark);
-    };
-
-    label();
-
-    themeButton.addEventListener("click", () => {
-      const next = root.dataset.theme === "dark" ? "light" : "dark";
-      root.dataset.theme = next;
+    sync();
+    accents.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-accent]");
+      if (!button) return;
+      root.dataset.accent = button.dataset.accent;
       try {
-        localStorage.setItem("theme", next);
+        localStorage.setItem("accent", button.dataset.accent);
       } catch {
         /* private mode */
       }
-      label();
-    });
-
-    media.addEventListener("change", (event) => {
-      if (stored()) return;
-      root.dataset.theme = event.matches ? "dark" : "light";
-      label();
-    });
-  }
-
-  const copyButton = document.getElementById("copy-email");
-  if (copyButton) {
-    const originalLabel = copyButton.getAttribute("aria-label");
-    copyButton.addEventListener("click", async () => {
-      const email = copyButton.dataset.email;
-      try {
-        await navigator.clipboard.writeText(email);
-      } catch {
-        const field = document.createElement("textarea");
-        field.value = email;
-        field.setAttribute("readonly", "");
-        field.style.cssText = "position:fixed;opacity:0";
-        document.body.append(field);
-        field.select();
-        document.execCommand("copy");
-        field.remove();
-      }
-      copyButton.classList.add("done");
-      copyButton.setAttribute("aria-label", copyButton.dataset.copied);
-      window.setTimeout(() => {
-        copyButton.classList.remove("done");
-        copyButton.setAttribute("aria-label", originalLabel);
-      }, 1600);
+      sync();
     });
   }
 
