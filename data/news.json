@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-12T19:14:53.471Z",
+  "generated_at": "2026-12-12T20:20:57.684Z",
   "items": [
+    {
+      "title": "Show HN: Listenjar, an open-source podcast app that also plays YouTube",
+      "url": "https://listenjar.com/",
+      "source": "Hacker News",
+      "kind": "story",
+      "published_at": "2026-12-12T20:09:09Z"
+    },
     {
       "title": "NASA JPL Open Source Rover",
       "url": "https://github.com/nasa-jpl/open-source-rover",
@@ -14,13 +21,6 @@
       "source": "Hacker News",
       "kind": "story",
       "published_at": "2026-12-12T17:20:55Z"
-    },
-    {
-      "title": "Open source SEO AEO data mining and report",
-      "url": "https://github.com/mangollc/claude-seo-skill",
-      "source": "Hacker News",
-      "kind": "story",
-      "published_at": "2026-12-12T15:34:33Z"
     },
     {
       "title": "Ruqola 2.9 is out, and Ruqola turns ten",
