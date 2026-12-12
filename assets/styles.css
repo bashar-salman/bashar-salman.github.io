@@ -111,15 +111,14 @@ svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-wi
 }
 
 h1 {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
   margin: 0;
   font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.05;
   letter-spacing: -0.035em;
   text-wrap: balance;
 }
+
+.brand-row { display: flex; align-items: center; gap: 0.7rem; }
 
 .mark {
   display: grid;
@@ -133,6 +132,7 @@ h1 {
   font-weight: 700;
   letter-spacing: 0;
   flex: none;
+  text-decoration: none;
   box-shadow: 0 6px 18px -6px var(--ring);
 }
 
@@ -171,6 +171,28 @@ h1 {
 [data-theme="light"] .sun { display: none; }
 
 .hero-block { margin-top: 2.25rem; }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 1.6rem;
+}
+.nav a {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+.nav a:hover { color: var(--fg); border-color: var(--line); }
+.nav a[aria-current="page"] {
+  color: var(--fg);
+  border-color: var(--line);
+  background: color-mix(in oklab, var(--fg) 6%, transparent);
+}
 
 .hero {
   margin: 0;
@@ -432,6 +454,15 @@ h2::before {
   background: linear-gradient(135deg, var(--brand), var(--brand-2));
   flex: none;
 }
+
+/* ---------- prose ---------- */
+.prose { padding-block: 2.5rem 3rem; }
+.prose p {
+  max-width: 62ch;
+  margin: 0 0 0.9rem;
+  text-wrap: pretty;
+}
+.prose p:last-child { margin-bottom: 0; }
 
 /* ---------- support ---------- */
 .support {

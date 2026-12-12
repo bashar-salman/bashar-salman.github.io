@@ -37,3 +37,28 @@ Append to `content/projects.json`:
   "tagline": { "en": "One line.", "ar": "سطر واحد." }
 }
 ```
+
+## Adding a page
+
+Drop one file in `content/pages/`. The build writes `/id/` and `/ar/id/`,
+adds the page to the nav, the sitemap and the `hreflang` links automatically.
+
+```json
+{
+  "id": "notes",
+  "order": 20,
+  "nav": { "en": "Notes", "ar": "ملاحظات" },
+  "title": { "en": "Notes — Bashar Salman", "ar": "ملاحظات — بشار سلمان" },
+  "heading": { "en": "Notes", "ar": "ملاحظات" },
+  "description": { "en": "Short description.", "ar": "وصف قصير." },
+  "blocks": ["prose"],
+  "prose": {
+    "heading": { "en": "Writing", "ar": "كتابات" },
+    "body": { "en": ["First paragraph."], "ar": ["الفقرة الأولى."] }
+  }
+}
+```
+
+Available blocks: `ticker`, `projects`, `principles`, `prose`, `support`.
+Omit `nav` to keep a page out of the menu; add `"noindex": true` to keep it
+out of the sitemap; set `"hero": true` to show the personal statement.

@@ -1,0 +1,34 @@
+{
+  "id": "404",
+  "order": 900,
+  "noindex": true,
+  "path": { "en": "/404.html", "ar": "/ar/404.html" },
+  "title": {
+    "en": "Page not found — Bashar Salman",
+    "ar": "الصفحة غير موجودة — بشار سلمان"
+  },
+  "heading": {
+    "en": "Page not found",
+    "ar": "الصفحة غير موجودة"
+  },
+  "description": {
+    "en": "This page does not exist.",
+    "ar": "هذه الصفحة غير موجودة."
+  },
+  "hero": false,
+  "back": true,
+  "blocks": ["prose"],
+  "prose": {
+    "heading": { "en": "Nothing here", "ar": "لا شيء هنا" },
+    "body": {
+      "en": [
+        "The page you asked for does not exist — it may have moved, or it was never published.",
+        "Everything I maintain is listed on the home page, and the open-source pulse keeps the latest releases and posts in one place."
+      ],
+      "ar": [
+        "الصفحة التي طلبتها غير موجودة — ربما نُقلت أو لم تُنشر أصلًا.",
+        "كل ما أشتغل عليه مُدرج في الصفحة الرئيسية، وشريط «نبض المصادر المفتوحة» يجمع أحدث الإصدارات والمقالات."
+      ]
+    }
+  }
+}

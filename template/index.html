@@ -6,10 +6,10 @@
 <title>{{title}}</title>
 <meta name="description" content="{{description}}">
 <link rel="canonical" href="{{canonical}}">
-<link rel="alternate" hreflang="en" href="{{base}}/">
-<link rel="alternate" hreflang="ar" href="{{base}}/ar/">
-<link rel="alternate" hreflang="x-default" href="{{base}}/">
-<meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="{{hreflang_en}}">
+<link rel="alternate" hreflang="ar" href="{{hreflang_ar}}">
+<link rel="alternate" hreflang="x-default" href="{{hreflang_en}}">
+{{robots}}<meta property="og:type" content="website">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="{{canonical}}">
@@ -26,7 +26,10 @@
   <div class="aurora" aria-hidden="true"></div>
   <div class="wrap head-row">
     <div class="identity">
-      <h1><span class="mark" aria-hidden="true">BS</span>{{name}}</h1>
+      <div class="brand-row">
+        <a class="mark" href="{{home}}" aria-label="BS — {{homeLabel}}">BS</a>
+        <h1>{{h1}}</h1>
+      </div>
       <p class="tagline">{{tagline}}</p>
     </div>
     <div class="tools">
@@ -37,35 +40,11 @@
       </button>
     </div>
   </div>
-  <div class="wrap hero-block reveal">
-    <p class="hero">{{hero}}</p>
-    <div class="actions">
-      <a class="btn" href="{{github}}">GitHub ↗</a>
-      <a class="btn ghost" href="mailto:{{email}}">{{email}}</a>
-      <button class="btn ghost icon" id="copy-email" type="button" data-email="{{email}}" data-copied="{{copied}}" aria-label="{{copyEmail}}">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11.5" height="11.5" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3h-7A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></svg>
-      </button>
-    </div>
-  </div>
+  {{nav}}
+  {{hero}}
 </header>
-{{ticker}}
 <main id="main">
-  <section class="wrap" aria-labelledby="h-projects">
-    <h2 id="h-projects">{{projects}}</h2>
-    <div class="grid">{{cards}}</div>
-  </section>
-  <section class="wrap" aria-labelledby="h-principles">
-    <h2 id="h-principles">{{about}}</h2>
-    <ul class="principles">{{principles}}</ul>
-  </section>
-  <section class="wrap support reveal" aria-labelledby="h-support">
-    <h2 id="h-support">{{support}}</h2>
-    <div class="actions">
-      <a class="btn" href="{{bmc}}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
-      <a class="btn ghost" href="{{paypal}}" target="_blank" rel="noopener noreferrer">PayPal</a>
-    </div>
-    <p class="note">{{support_note}}</p>
-  </section>
+  {{main}}
 </main>
 <footer class="wrap">
   <span dir="ltr">© {{year}} {{name}}</span>
