@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-13T02:35:40.558Z",
+  "generated_at": "2026-12-13T11:06:54.011Z",
   "items": [
     {
-      "title": "BSD Release: MidnightBSD 4.1.0",
-      "url": "https://distrowatch.com/13070",
+      "title": "Distribution Release: Lightwhale 3.1.0",
+      "url": "https://distrowatch.com/13071",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:35:39.207Z"
+      "published_at": "2026-12-13T11:06:49.790Z"
     },
     {
-      "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
-      "url": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
-      "source": "Phoronix",
+      "title": "9to5Linux Weekly Roundup: December 13th, 2026",
+      "url": "https://9to5linux.com/9to5linux-weekly-roundup-december-13th-2026",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:02:22.000Z"
+      "published_at": "2026-12-13T10:21:21.000Z"
     },
     {
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -29,13 +29,13 @@
       "published_at": "2026-12-12T23:54:53.000Z"
     },
     {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T17:50:56.000Z"
+      "published_at": "2026-12-13T06:14:43.000Z"
     },
     {
       "title": "CosmoQt: Compile a GUI app once, run it everywhere",
@@ -47,31 +47,31 @@
       "published_at": "2026-12-12T22:44:36.000Z"
     },
     {
-      "title": "Open-source mod brings Nvidia Reflex 2 Frame Warp to Cyberpunk 2077",
-      "url": "https://www.techpowerup.com/355763/nvidia-reflex-2-frame-warp-arrives-in-cyberpunk-2077-via-an-open-source-reshade-mod",
+      "title": "EU organizations join forces to advance a resilient open-source alternative",
+      "url": "https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-13T02:00:34Z"
+      "published_at": "2026-12-13T09:27:10Z"
     },
     {
-      "title": "Distribution Release: Lightwhale 3.1.0",
-      "url": "https://distrowatch.com/13071",
+      "title": "BSD Release: MidnightBSD 4.1.0",
+      "url": "https://distrowatch.com/13070",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:35:39.206Z"
+      "published_at": "2026-12-13T11:06:49.790Z"
     },
     {
-      "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
+      "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+      "url": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T20:25:33.000Z"
+      "published_at": "2026-12-13T02:02:22.000Z"
     },
     {
       "title": "datasette-auth-atproto 0.1",
@@ -83,13 +83,13 @@
       "published_at": "2026-12-12T23:35:39.000Z"
     },
     {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T15:16:54.000Z"
+      "published_at": "2026-12-12T17:50:56.000Z"
     },
     {
       "title": "“Remote desktop on KDE… those madlads have finally done it”",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-12T20:55:25.000Z"
     },
     {
-      "title": "Show HN: Runlight, open source analytics that runs inside your own app",
-      "url": "https://runlight.sh/",
+      "title": "Show HN: LeetVari – Open-source Verilog online judge with Go and Yosys sandboxes",
+      "url": "https://news.ycombinator.com/item?id=50874301",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-13T00:55:34Z"
+      "published_at": "2026-12-13T09:25:06Z"
     },
     {
       "title": "Monthly News – November 2026",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-11T09:36:10.000Z"
     },
     {
-      "title": "French Organizations Are Chipping in to Build a Jira and Confluence Alternative",
-      "url": "https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative",
-      "source": "It's FOSS",
+      "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T13:22:58.000Z"
+      "published_at": "2026-12-12T20:25:33.000Z"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-11T00:00:00.000Z"
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source": "The Hacker News",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T11:48:35.000Z"
+      "published_at": "2026-12-12T15:16:54.000Z"
     },
     {
       "title": "Daniel García Moreno: I Know Kung Fu",
@@ -164,40 +164,58 @@
       "published_at": "2026-12-11T08:00:00.000Z"
     },
     {
+      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
+      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-13T06:30:50.000Z"
+    },
+    {
+      "title": "10 حقائق هامة عن هرمون الدوبامين المعروف",
+      "url": "https://www.arageek.com/10-facts-about-dopamine",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-13T11:00:00.000Z"
+    },
+    {
+      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
+      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-13T03:16:02.000Z"
+    },
+    {
+      "title": "ميكانيكا الكم .. الجنون الذي ينســف كل قواعد الفيزياء التقليدية! – تقرير",
+      "url": "https://www.arageek.com/quantum-mechanics-that-destroyed-physics",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-13T09:30:00.000Z"
+    },
+    {
       "title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
       "url": "https://arabhardware.net/articles/gigabyte-gitex-2026",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-12T18:55:22.000Z"
+      "published_at": "2026-12-12T18:55:00.000Z"
     },
     {
-      "title": "Google تعلّق عملها مع Mercor بحسب Forbes.. والشركة تواجه اتهامات تتعلق بالصين",
-      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d8%b9-mercor-%d8%a8%d8%ad%d8%b3%d8%a8-forbes-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%88%d8%a7%d8%ac%d9%87",
+      "title": "تلسكوب ماجلان العملاق: عين أرضية ضخمة تُبنى لمراقبة الفضاء",
+      "url": "https://www.arageek.com/magellan-telescopes",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-12T21:07:11.000Z"
-    },
-    {
-      "title": "لعبة Back 4 Blood 2 قيد التطوير بالفعل| إليك أبرز المعلومات حولها",
-      "url": "https://arabhardware.net/articles/back-4-blood-2-details",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-12T12:30:00.000Z"
-    },
-    {
-      "title": "ابنِ محرك بحث عن الوظائف مع PostgreSQL وpgvector وتعلّم الفرق بين البحث بالكلمات والبحث بالمعنى",
-      "url": "https://www.arageek.com/edu/%d8%a7%d8%a8%d9%86%d9%90-%d9%85%d8%ad%d8%b1%d9%83-%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86-%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d9%85%d8%b9-postgresql-%d9%88pgvector-%d9%88%d8%aa%d8%b9%d9%84%d9%91%d9%85",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-12T21:07:03.000Z"
+      "published_at": "2026-12-13T08:00:00.000Z"
     },
     {
       "title": "مراجعة يد التحكم الاحترافية Razer Wolverine V4 Pro",
@@ -209,13 +227,13 @@
       "published_at": "2026-12-12T03:17:42.000Z"
     },
     {
-      "title": "جيمس كاميرون ينفي أي خلاف مع ديزني ويؤكد عودته إلى عالم Avatar حين يحين الوقت",
-      "url": "https://www.arageek.com/art/%d8%ac%d9%8a%d9%85%d8%b3-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d9%88%d9%86-%d9%8a%d9%86%d9%81%d9%8a-%d8%a3%d9%8a-%d8%ae%d9%84%d8%a7%d9%81-%d9%85%d8%b9-%d8%af%d9%8a%d8%b2%d9%86%d9%8a-%d9%88%d9%8a%d8%a4%d9%83",
-      "source": "أراجيك",
+      "title": "واتساب يختبر إرسال الصور والفيديو بالجودة الأصلية لمشتركي واتساب بلس",
+      "url": "https://www.tech-wd.com/wd/2026/12/12/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%a7%d9%84/",
+      "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-12T21:05:57.000Z"
+      "published_at": "2026-12-12T16:22:46.000Z"
     },
     {
       "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
@@ -227,24 +245,6 @@
       "published_at": "2026-12-11T23:40:49.000Z"
     },
     {
-      "title": "واتساب يختبر إرسال الصور والفيديو بالجودة الأصلية لمشتركي واتساب بلس",
-      "url": "https://www.tech-wd.com/wd/2026/12/12/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%a7%d9%84/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-12T16:22:46.000Z"
-    },
-    {
-      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
-      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-10T09:56:50.000Z"
-    },
-    {
       "title": "سهم إنفيديا يمحو مكاسب عودة جنسن هوانغ ويقترب من أدنى مستوى في عام",
       "url": "https://www.tech-wd.com/wd/2026/12/12/%d8%b3%d9%87%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d9%8a%d9%85%d8%ad%d9%88-%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d8%b9%d9%88%d8%af%d8%a9-%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
       "source": "عالم التقنية",
@@ -254,13 +254,13 @@
       "published_at": "2026-12-12T12:38:37.000Z"
     },
     {
-      "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
-      "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027/",
-      "source": "البوابة التقنية",
+      "title": "إليك جميع العروض والجوائز خلال حفل The Game Awards 2026",
+      "url": "https://arabhardware.net/articles/the-game-awards-2026-details",
+      "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-10T09:49:47.000Z"
+      "published_at": "2026-12-11T19:49:43.000Z"
     },
     {
       "title": "هواوي Pura X Max يصل الإمارات: الطلب المسبق 23 ديسمبر",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 3
+      "count": 6
     }
   ]
 }
