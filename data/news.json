@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:33:45.192Z",
+  "generated_at": "2026-12-13T02:35:40.558Z",
   "items": [
     {
       "title": "BSD Release: MidnightBSD 4.1.0",
@@ -8,7 +8,7 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:33:32.528Z"
+      "published_at": "2026-12-13T02:35:39.207Z"
     },
     {
       "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
@@ -62,7 +62,7 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:33:32.527Z"
+      "published_at": "2026-12-13T02:35:39.206Z"
     },
     {
       "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
