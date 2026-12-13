@@ -1,8 +1,14 @@
 {
   "id": "home",
   "order": 10,
-  "nav": { "en": "Home", "ar": "الرئيسية" },
-  "path": { "en": "/", "ar": "/ar/" },
+  "nav": {
+    "en": "Home",
+    "ar": "الرئيسية"
+  },
+  "path": {
+    "en": "/",
+    "ar": "/ar/"
+  },
   "title": {
     "en": "Bashar Salman — Linux, open source & AI",
     "ar": "بشار سلمان — لينكس والمصادر المفتوحة والذكاء الاصطناعي"
@@ -12,5 +18,9 @@
     "ar": "بشار سلمان — مطوّر مستقل يعمل على لينكس والبرمجيات مفتوحة المصدر والذكاء الاصطناعي. مشاريع وملاحظات وتجارب، ثنائية اللغة منذ التصميم."
   },
   "hero": true,
-  "blocks": ["ticker", "projects", "about", "gallery", "support"]
+  "blocks": [
+    "projects",
+    "about",
+    "gallery"
+  ]
 }

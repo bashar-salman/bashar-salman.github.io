@@ -6,21 +6,44 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 const OUT = join(root, "data/news.json");
 const TOKEN = process.env.GITHUB_TOKEN ?? "";
 const UA = "bashar-salman.github.io news bot";
-const MAX_ITEMS = 12;
-const PER_SOURCE = 3;
-const MAX_PER_SOURCE = 3;
+const MAX_ITEMS = 18;
+const MAX_PER_SOURCE = 2;
+const PER_FEED = 4;
 
+/* Every source below is free to read, no account and no API key. */
 const REPOS = [
-  ["ggml-org/llama.cpp", "llama.cpp"],
-  ["ollama/ollama", "Ollama"],
-  ["vllm-project/vllm", "vLLM"],
+  ["ggml-org/llama.cpp", "llama.cpp", "tools"],
+  ["ollama/ollama", "Ollama", "tools"],
+  ["vllm-project/vllm", "vLLM", "tools"],
 ];
 
 const FEEDS = [
-  ["https://huggingface.co/blog/feed.xml", "Hugging Face"],
-  ["https://github.blog/feed/", "GitHub"],
-  ["https://planet.kde.org/rss20.xml", "KDE"],
+  // distributions
+  ["https://fedoramagazine.org/feed/", "Fedora", "distro"],
+  ["https://ubuntu.com/blog/feed", "Ubuntu", "distro"],
+  ["https://blog.linuxmint.com/?feed=rss2", "Linux Mint", "distro"],
+  ["https://archlinux.org/feeds/news/", "Arch", "distro"],
+  ["https://distrowatch.com/news/dw.xml", "DistroWatch", "distro"],
+  // desktops and tools
+  ["https://planet.kde.org/rss20.xml", "KDE", "desktop"],
+  ["https://planet.gnome.org/atom.xml", "GNOME", "desktop"],
+  ["https://www.phoronix.com/rss.php", "Phoronix", "tools"],
+  ["https://lwn.net/headlines/rss", "LWN", "tools"],
+  ["https://9to5linux.com/feed", "9to5Linux", "tools"],
+  ["https://itsfoss.com/feed/", "It's FOSS", "tools"],
+  ["https://github.blog/feed/", "GitHub", "tools"],
+  // artificial intelligence
+  ["https://huggingface.co/blog/feed.xml", "Hugging Face", "ai"],
+  ["https://blog.google/technology/ai/rss/", "Google AI", "ai"],
+  ["https://simonwillison.net/atom/everything/", "Simon Willison", "ai"],
+  // cybersecurity
+  ["https://krebsonsecurity.com/feed/", "Krebs", "security"],
+  ["https://www.bleepingcomputer.com/feed/", "BleepingComputer", "security"],
+  ["https://feeds.feedburner.com/TheHackersNews", "The Hacker News", "security"],
+  ["https://www.cisa.gov/cybersecurity-advisories/all.xml", "CISA", "security"],
 ];
+
+const CATEGORIES = ["distro", "tools", "ai", "security", "desktop", "community"];
 
 const get = async (url, headers = {}) => {
   const res = await fetch(url, {
@@ -47,7 +70,7 @@ const tagText = (xml, name) => {
   return decode(m[1].replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
 };
 
-async function ghReleases(repo, name) {
+async function ghReleases(repo, name, cat) {
   const res = await get(`https://api.github.com/repos/${repo}/releases?per_page=1`, {
     accept: "application/vnd.github+json",
     ...(TOKEN ? { authorization: `Bearer ${TOKEN}` } : {}),
@@ -57,14 +80,15 @@ async function ghReleases(repo, name) {
     title: `${name} ${r.tag_name || r.name || ""}`.trim(),
     url: r.html_url,
     source: name,
+    cat,
     kind: "release",
     published_at: r.published_at,
   }));
 }
 
-async function rss(url, name) {
+async function rss(url, name, cat) {
   const xml = await (await get(url)).text();
-  const chunks = xml.split(/<item[\s>]|<entry[\s>]/i).slice(1, PER_SOURCE + 1);
+  const chunks = xml.split(/<item[\s>]|<entry[\s>]/i).slice(1, PER_FEED + 1);
   const out = [];
   for (const chunk of chunks) {
     const title = tagText(chunk, "title");
@@ -76,6 +100,7 @@ async function rss(url, name) {
       title,
       url: link,
       source: name,
+      cat,
       kind: "post",
       published_at: Number.isNaN(published.getTime()) ? new Date().toISOString() : published.toISOString(),
     });
@@ -83,8 +108,8 @@ async function rss(url, name) {
   return out;
 }
 
-async function hackerNews() {
-  const res = await get("https://hn.algolia.com/api/v1/search_by_date?tags=story&query=open%20source&hitsPerPage=6");
+async function hackerNews(cat) {
+  const res = await get("https://hn.algolia.com/api/v1/search_by_date?tags=story&query=open%20source&hitsPerPage=8");
   const { hits = [] } = await res.json();
   return hits
     .filter((h) => h.title && /open[- ]?source/i.test(h.title))
@@ -92,42 +117,61 @@ async function hackerNews() {
       title: h.title,
       url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
       source: "Hacker News",
+      cat,
       kind: "story",
       published_at: h.created_at,
     }));
 }
 
 const tasks = [
-  ...REPOS.map(([repo, name]) => ({ id: name, run: () => ghReleases(repo, name) })),
-  ...FEEDS.map(([url, name]) => ({ id: name, run: () => rss(url, name) })),
-  { id: "Hacker News", run: hackerNews },
+  ...REPOS.map(([repo, name, cat]) => ({ id: name, run: () => ghReleases(repo, name, cat) })),
+  ...FEEDS.map(([url, name, cat]) => ({ id: name, run: () => rss(url, name, cat) })),
+  { id: "Hacker News", run: () => hackerNews("community") },
 ];
 
-const items = [];
-const sources = [];
+const settled = await Promise.allSettled(tasks.map((task) => task.run()));
 
-for (const task of tasks) {
-  try {
-    const got = await task.run();
-    items.push(...got);
-    sources.push({ id: task.id, ok: true, count: got.length });
-  } catch (error) {
-    sources.push({ id: task.id, ok: false, error: String(error.message ?? error).slice(0, 120) });
+const items = [];
+const sources = settled.map((result, index) => {
+  const id = tasks[index].id;
+  if (result.status === "fulfilled") {
+    items.push(...result.value);
+    return { id, ok: true, count: result.value.length };
   }
-}
+  return { id, ok: false, error: String(result.reason?.message ?? result.reason).slice(0, 120) };
+});
 
 const seen = new Set();
 const perSource = new Map();
-const picked = [];
+const buckets = new Map(CATEGORIES.map((cat) => [cat, []]));
+
 for (const item of items) {
   if (!item.url || !item.title || seen.has(item.url)) continue;
   const used = perSource.get(item.source) ?? 0;
   if (used >= MAX_PER_SOURCE) continue;
   perSource.set(item.source, used + 1);
   seen.add(item.url);
-  picked.push(item);
+  const bucket = buckets.get(item.cat) ?? buckets.get("community");
+  bucket.push(item);
 }
-picked.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+for (const bucket of buckets.values()) {
+  bucket.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+}
+
+/* Round robin across topics so no subject floods the ticker. */
+const queues = CATEGORIES.map((cat) => buckets.get(cat).slice());
+const picked = [];
+for (let round = 0; picked.length < MAX_ITEMS; round += 1) {
+  let added = 0;
+  for (const queue of queues) {
+    if (picked.length >= MAX_ITEMS) break;
+    const next = queue[round];
+    if (!next) continue;
+    picked.push(next);
+    added += 1;
+  }
+  if (!added) break;
+}
 
 const clean = picked.slice(0, MAX_ITEMS).map((item) => ({
   ...item,

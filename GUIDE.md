@@ -87,12 +87,14 @@ node scripts/dev.mjs
 
 | ما تريد تغييره | الملف |
 |---|---|
-| الاسم، الشريط المتحرك، الوصف، الألوان النصية، أزرار الدعم | `content/site.json` |
+| الاسم، عبارة الشريط العلوي، الوصف، الألوان النصية، أزرار الدعم | `content/site.json` |
+| روابط صفحة المراجع | `content/resources.json` |
+| مصادر الشريط الإخباري | `scripts/fetch-news.mjs` + `data/news.json` |
 | المشاريع (بطاقة لكل مشروع) | `content/projects.json` |
 | الكتب | `content/books.json` |
 | صور المعرض | `content/gallery.json` + `assets/gallery/` |
 | مقال/ملاحظة جديدة | `content/notes/<slug>.en.md` و`<slug>.ar.md` |
-| الأقسام التي تظهر في القائمة | `sections` في `site.json` |
+| الأقسام داخل الرئيسية | `blocks` في `content/pages/home.json` |
 | شكل الصفحات (CSS) | `assets/styles.css` |
 | ترتيب كتل الصفحة الرئيسية | `content/pages/home.json` |
 | بنية HTML | `template/index.html` |

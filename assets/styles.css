@@ -23,11 +23,11 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 6.4rem; }
+html { scroll-behavior: smooth; scroll-padding-top: 8.6rem; }
 
 body {
   margin: 0;
-  padding-top: 5.6rem;
+  padding-top: 8.1rem;
   background:
     radial-gradient(90% 55% at 50% -15%, color-mix(in oklab, var(--neon) 8%, transparent), transparent 62%),
     var(--bg);
@@ -49,7 +49,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .skip { position: absolute; inset-inline-start: -9999px; }
 .skip:focus {
   inset-inline-start: 1rem;
-  top: 6.2rem;
+  top: 8.4rem;
   z-index: 90;
   background: var(--panel);
   padding: 0.5rem 0.8rem;
@@ -93,42 +93,38 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   border: 0;
 }
 
-/* ---------- marquee strip ---------- */
-.strip {
+/* ---------- fixed site head ---------- */
+.site-head {
   position: fixed;
   inset-block-start: 0;
   inset-inline: 0;
   z-index: 65;
-  display: flex;
-  align-items: center;
-  height: 2rem;
-  overflow: hidden;
-  background: var(--neon);
-  color: #04120a;
-  box-shadow: 0 6px 24px -10px var(--neon-glow);
+  background: var(--bg);
 }
-.strip-track { display: flex; width: max-content; animation: marquee 46s linear infinite; }
-.strip-half { display: flex; }
-.strip-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 1.6rem;
-  padding-inline: 0.8rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  white-space: nowrap;
+
+.strip {
+  display: grid;
+  place-items: center;
+  min-height: 2rem;
+  padding-block: 0.2rem;
+  background: #000;
+  border-bottom: 1px solid var(--line);
 }
-[dir="rtl"] .strip-item { letter-spacing: 0; }
-.strip-item .sep { opacity: 0.45; }
-.strip:hover .strip-track { animation-play-state: paused; }
+.strip-line {
+  margin: 0;
+  padding-inline: 1rem;
+  color: var(--fg);
+  font-size: clamp(0.6rem, 1.3vw, 0.7rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-wrap: balance;
+}
+[dir="rtl"] .strip-line { letter-spacing: 0; }
 
 /* ---------- top bar ---------- */
 .topbar {
-  position: fixed;
-  inset-block-start: 2rem;
-  inset-inline: 0;
-  z-index: 60;
+  position: static;
   background: color-mix(in oklab, var(--bg) 82%, transparent);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
@@ -164,7 +160,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .nav a {
   position: relative;
   padding: 0.35rem 0.6rem;
-  color: var(--muted);
+  color: var(--fg);
   font-size: 0.76rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -175,7 +171,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .nav a::after { color: var(--neon); opacity: 0; transition: opacity 0.18s ease; }
 .nav a::before { content: "["; }
 .nav a::after { content: "]"; }
-.nav a:hover { color: var(--fg); }
+.nav a:hover { color: var(--neon); }
 .nav a:hover::before, .nav a:hover::after { opacity: 0.7; }
 .nav a[aria-current="page"] { color: var(--neon); }
 .nav a[aria-current="page"]::before,
@@ -439,14 +435,13 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 /* ---------- ticker ---------- */
 .ticker-bar {
   position: relative;
-  margin-block: 0 3rem;
-  border-block: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   background: color-mix(in oklab, var(--panel) 90%, transparent);
 }
 .ticker {
   display: flex;
   align-items: center;
-  height: 2.8rem;
+  height: 2.4rem;
   overflow: hidden;
   mask-image: linear-gradient(to right, transparent, #000 4%, #000 93%, transparent);
 }
@@ -764,8 +759,8 @@ h2::before {
 
 /* ---------- donate ---------- */
 .support {
-  margin-block: 1rem 2rem;
-  padding: 1.8rem;
+  margin: 1rem 0 0;
+  padding: 1.1rem 1.2rem;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   background:
@@ -792,6 +787,32 @@ h2::before {
   line-height: 1.8;
   text-wrap: pretty;
 }
+
+/* ---------- resources ---------- */
+.ref-group { margin-bottom: 2rem; }
+.ref-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+}
+.ref a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  height: 100%;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  text-decoration: none;
+  transition: border-color 0.18s ease;
+}
+.ref a:hover { border-color: var(--line-strong); }
+.ref-name { color: var(--neon); font-size: 0.86rem; font-weight: 600; }
+.ref-note { color: var(--muted); font-size: 0.74rem; line-height: 1.7; }
 
 /* ---------- books ---------- */
 .book-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
@@ -947,12 +968,8 @@ footer {
   .ticker-track { animation: none; }
   .ticker { mask-image: none; overflow-x: auto; }
   .ticker-half[aria-hidden="true"] { display: none; }
-  .ticker-half { flex-wrap: wrap; row-gap: 0.5rem; }
   .reveal.in { animation: none; }
   .badge::before, .pulse-dot, .cursor { animation: none; }
-  .strip-track { animation: none; }
-  .strip-half + .strip-half { display: none; }
-  .strip-item:nth-child(n+2) { display: none; }
   .btn:hover, .card:hover, .dot:hover { transform: none; }
 }
 
@@ -962,13 +979,14 @@ footer {
 }
 
 @media (max-width: 720px) {
-  body { padding-top: 2rem; }
-  .topbar { position: static; }
+  body { padding-top: 0; }
+  .site-head { position: static; }
   .topbar-in { flex-wrap: wrap; gap: 0.5rem; padding-block: 0.7rem; }
   .nav {
     order: 3;
     width: 100%;
     margin-inline: 0;
+    flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
     padding-bottom: 0.15rem;

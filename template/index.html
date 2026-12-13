@@ -24,8 +24,10 @@
 <body>
 <div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main">{{skip}}</a>
+<header class="site-head">
 {{strip}}
-<header class="topbar">
+{{ticker}}
+<div class="topbar">
   <div class="topbar-in wrap">
     <a class="brand" href="{{home}}">bashar<span class="dim">.salman</span></a>
     {{nav}}
@@ -40,6 +42,7 @@
       <a class="chip" href="{{lang_href}}" hreflang="{{lang_other}}" lang="{{lang_other}}">{{lang_text}}</a>
     </div>
   </div>
+</div>
 </header>
 {{hero}}
 <main id="main">

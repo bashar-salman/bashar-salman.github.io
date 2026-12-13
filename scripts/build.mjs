@@ -19,6 +19,7 @@ const site = JSON.parse(read("content/site.json"));
 const projectsData = JSON.parse(read("content/projects.json"));
 const gallery = existsSync(join(root, "content/gallery.json")) ? JSON.parse(read("content/gallery.json")) : { items: [] };
 const booksData = existsSync(join(root, "content/books.json")) ? JSON.parse(read("content/books.json")) : { items: [] };
+const resourcesData = existsSync(join(root, "content/resources.json")) ? JSON.parse(read("content/resources.json")) : { groups: [] };
 const news = JSON.parse(read("data/news.json"));
 const tpl = read("template/index.html");
 
@@ -103,12 +104,29 @@ const terminalHtml = () => {
 const stripHtml = (lang) => {
   const phrase = pick(site.marquee, lang);
   if (!phrase) return "";
-  const unit = `<span class="strip-item">${esc(phrase)}<span class="sep" aria-hidden="true">✦</span></span>`;
-  const half = unit.repeat(3);
-  return `<div class="strip" role="note" aria-label="${esc(phrase)}">
-  <div class="strip-track" aria-hidden="true"><div class="strip-half">${half}</div><div class="strip-half">${half}</div></div>
+  return `<div class="strip"><p class="strip-line">${esc(phrase)}</p></div>`;
+};
+
+const tickerHtml = (lang, s) => {
+  const items = itemsHtml(false);
+  if (!items) return "";
+  return `<div class="ticker-bar" aria-label="${esc(s("pulse"))}">
+  <div class="ticker"><div class="ticker-track"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(true)}</div></div></div>
+  <button class="ticker-btn" id="ticker-toggle" type="button" aria-pressed="false" aria-label="${esc(s("pause"))}" data-pause="${esc(s("pause"))}" data-play="${esc(s("play"))}">
+    <svg class="pause-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/><rect x="13" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/></svg>
+    <svg class="play-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.4v11.2L18 12z" fill="currentColor" stroke="none"/></svg>
+  </button>
 </div>`;
 };
+
+const supportHtml = (lang, s) => `<div class="support" id="donate" aria-labelledby="h-donate">
+  <h2 id="h-donate">${esc(s("support"))}</h2>
+  <div class="actions">
+    <a class="btn" href="${esc(site.donate.bmc)}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
+    <a class="btn ghost" href="${esc(site.donate.paypal)}" target="_blank" rel="noopener noreferrer">PayPal</a>
+  </div>
+  <p class="support-note">${esc(s("supportNote"))}</p>
+</div>`;
 
 const heroHtml = (lang, s) => {
   const display = site.display;
@@ -124,7 +142,7 @@ const heroHtml = (lang, s) => {
         <a class="btn ghost" href="mailto:${esc(site.email)}">${esc(s("emailMe"))}</a>
       </div>
     </div>
-    <div class="hero-side">${terminalHtml()}</div>
+    <div class="hero-side">${terminalHtml()}${supportHtml(lang, s)}</div>
   </div>
   <div class="wrap stats">
     ${stat(String(projectsData.length).padStart(2, "0"), s("statProjects"))}
@@ -136,18 +154,6 @@ const heroHtml = (lang, s) => {
 
 /* ---------- blocks ---------- */
 const blocks = {
-  ticker(page, lang, s) {
-    const items = itemsHtml(false);
-    if (!items) return "";
-    return `<div class="ticker-bar" aria-label="${esc(s("pulse"))}">
-  <div class="ticker"><div class="ticker-track"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(true)}</div></div></div>
-  <button class="ticker-btn" id="ticker-toggle" type="button" aria-pressed="false" aria-label="${esc(s("pause"))}" data-pause="${esc(s("pause"))}" data-play="${esc(s("play"))}">
-    <svg class="pause-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/><rect x="13" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/></svg>
-    <svg class="play-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.4v11.2L18 12z" fill="currentColor" stroke="none"/></svg>
-  </button>
-</div>`;
-  },
-
   projects(page, lang, s) {
     if (!projectsData.length) return "";
     const tags = [...new Set(projectsData.flatMap((project) => project.tags ?? []))];
@@ -200,16 +206,25 @@ const blocks = {
   </section>`;
   },
 
-  support(page, lang, s) {
-    return `<section class="wrap" id="donate" aria-labelledby="h-donate">
-    <div class="support">
-      <h2 id="h-donate">${esc(s("support"))}</h2>
-      <div class="actions">
-        <a class="btn" href="${esc(site.donate.bmc)}" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a>
-        <a class="btn ghost" href="${esc(site.donate.paypal)}" target="_blank" rel="noopener noreferrer">PayPal</a>
-      </div>
-      <p class="support-note">${esc(s("supportNote"))}</p>
-    </div>
+  resources(page, lang, s) {
+    const groups = resourcesData.groups ?? [];
+    if (!groups.length) {
+      return `<section class="wrap prose">
+    <p>${esc(s("resourcesEmpty"))}</p>
+  </section>`;
+    }
+    return `<section class="wrap" aria-label="${esc(s("resources"))}">
+    ${groups.map((group) => `<div class="ref-group">
+      <h2>${esc(pick(group.title, lang))}</h2>
+      <ul class="ref-grid">
+        ${group.items.map((item) => `<li class="ref reveal">
+          <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">
+            <span class="ref-name">${esc(item.name)} ↗</span>
+            ${item.note ? `<span class="ref-note">${esc(pick(item.note, lang))}</span>` : ""}
+          </a>
+        </li>`).join("\n        ")}
+      </ul>
+    </div>`).join("\n    ")}
   </section>`;
   },
 
@@ -324,6 +339,7 @@ const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
     accent: s("accent"),
     nav: navFor(lang, page.id),
     strip: stripHtml(lang),
+    ticker: tickerHtml(lang, s),
     pageHead,
     hero: page.hero ? heroHtml(lang, s) : "",
     main: (page.blocks ?? []).map((name) => blocks[name]?.(page, lang, s) ?? "").filter(Boolean).join("\n  "),

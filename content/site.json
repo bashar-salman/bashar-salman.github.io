@@ -73,13 +73,6 @@
         "en": "Gallery",
         "ar": "صور"
       }
-    },
-    {
-      "id": "donate",
-      "label": {
-        "en": "Donate",
-        "ar": "الدعم"
-      }
     }
   ],
   "principles": [
@@ -130,7 +123,9 @@
       "readBook": "Read",
       "downloadBook": "Download",
       "openImage": "View image",
-      "downloadImage": "Download"
+      "downloadImage": "Download",
+      "resources": "Resources",
+      "resourcesEmpty": "Curated links are on the way."
     },
     "ar": {
       "projects": "المشاريع",
@@ -165,7 +160,9 @@
       "readBook": "اقرأ",
       "downloadBook": "حمّل",
       "openImage": "اعرض الصورة",
-      "downloadImage": "حمّل"
+      "downloadImage": "حمّل",
+      "resources": "مراجع",
+      "resourcesEmpty": "قائمة الروابط قادمة."
     }
   },
   "marquee": {

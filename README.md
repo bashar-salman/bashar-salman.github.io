@@ -83,11 +83,51 @@ Covers and PDFs live in `assets/books/`. `read` and `pdf` are both optional.
 While the list is empty the page shows a short placeholder and is served with
 `noindex`; the menu entry stays visible.
 
-## The marquee strip
+## The header strip and the news ticker
 
-`marquee` in `content/site.json` is the slogan in the strip at the very top.
-It is repeated in the markup for a seamless loop, stops on hover and turns
-static under `prefers-reduced-motion`.
+The header is one fixed block with three rows: the slogan, the news ticker and
+the navigation bar.
+
+- The slogan comes from `marquee` in `content/site.json`. It is static — no
+  animation — dark green on black.
+- The news ticker sits directly under it and scrolls slowly. It pauses on hover
+  or with its own pause button, and becomes a swipeable single line under
+  `prefers-reduced-motion`. Items come from `data/news.json`, refreshed every
+  six hours by `scripts/fetch-news.mjs` from free, tracker-free sources: Linux
+  distributions, desktop projects, open-source tools, AI and security.
+- On phones the whole header scrolls with the page and the nav stays on one
+  swipeable line.
+
+To change the slogan, edit `marquee` and save. To change which feeds feed the
+ticker, edit the `FEEDS` list in `scripts/fetch-news.mjs` and run
+`npm run news`.
+
+## Resources
+
+`content/resources.json` is a list of groups, each with a title and items:
+
+```json
+{
+  "groups": [
+    {
+      "title": { "en": "AI", "ar": "الذكاء الاصطناعي" },
+      "items": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co",
+          "note": { "en": "Models and datasets.", "ar": "النماذج ومجموعات البيانات." }
+        }
+      ]
+    }
+  ]
+}
+```
+
+The page itself is `content/pages/resources.json` with `blocks: ["resources"]`.
+Reorder groups or items by moving entries; no code change is needed.
+
+The donate panel is not a page. It renders under the terminal card in the hero,
+from `donate` in `content/site.json`.
 
 ## Adding a project
 

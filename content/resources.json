@@ -1,0 +1,192 @@
+{
+  "groups": [
+    {
+      "title": { "en": "AI", "ar": "الذكاء الاصطناعي" },
+      "items": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co",
+          "note": {
+            "en": "Models, datasets and the papers behind them.",
+            "ar": "النماذج ومجموعات البيانات والأوراق البحثية وراءها."
+          }
+        },
+        {
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "note": {
+            "en": "New AI preprints, before they become products.",
+            "ar": "أوراق الذكاء الاصطناعي الجديدة قبل أن تصبح منتجات."
+          }
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net",
+          "note": {
+            "en": "Hands-on notes on LLMs and local tooling.",
+            "ar": "ملاحظات تطبيقية عن النماذج اللغوية والأدوات المحلية."
+          }
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/technology/ai/",
+          "note": {
+            "en": "Official research and product announcements.",
+            "ar": "إعلانات رسمية عن الأبحاث والمنتجات."
+          }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Distributions and desktops", "ar": "التوزيعات وبيئات سطح المكتب" },
+      "items": [
+        {
+          "name": "DistroWatch",
+          "url": "https://distrowatch.com",
+          "note": {
+            "en": "Every distribution, every release, one page.",
+            "ar": "كل توزيعة وكل إصدار في صفحة واحدة."
+          }
+        },
+        {
+          "name": "Arch Linux",
+          "url": "https://archlinux.org",
+          "note": {
+            "en": "Rolling release, excellent documentation.",
+            "ar": "إصدار متدحرج وتوثيق ممتاز."
+          }
+        },
+        {
+          "name": "Fedora",
+          "url": "https://fedoraproject.org",
+          "note": {
+            "en": "Upstream-first, close to new kernels and toolchains.",
+            "ar": "قريبة من النواة والأدوات الجديدة أولًا."
+          }
+        },
+        {
+          "name": "Ubuntu",
+          "url": "https://ubuntu.com",
+          "note": {
+            "en": "The default entry point for many people.",
+            "ar": "نقطة البداية الافتراضية لكثيرين."
+          }
+        },
+        {
+          "name": "Debian",
+          "url": "https://www.debian.org",
+          "note": {
+            "en": "The stable base under a large part of the ecosystem.",
+            "ar": "الأساس المستقر لجزء كبير من المنظومة."
+          }
+        },
+        {
+          "name": "Linux Mint",
+          "url": "https://linuxmint.com",
+          "note": {
+            "en": "A calm, familiar desktop for newcomers.",
+            "ar": "سطح مكتب هادئ ومألوف للمبتدئين."
+          }
+        },
+        {
+          "name": "GNOME",
+          "url": "https://www.gnome.org",
+          "note": {
+            "en": "Design-led free desktop, weekly progress notes.",
+            "ar": "سطح مكتب حر يقوده التصميم، مع تقارير أسبوعية."
+          }
+        },
+        {
+          "name": "KDE",
+          "url": "https://kde.org",
+          "note": {
+            "en": "Highly configurable, strong application suite.",
+            "ar": "قابل للتخصيص بعمق مع حزمة تطبيقات قوية."
+          }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Tools and news", "ar": "الأدوات والأخبار" },
+      "items": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com",
+          "note": {
+            "en": "What engineers are reading today.",
+            "ar": "ما يقرأه المهندسون اليوم."
+          }
+        },
+        {
+          "name": "Phoronix",
+          "url": "https://www.phoronix.com",
+          "note": {
+            "en": "Linux kernels, drivers and benchmarks.",
+            "ar": "نواة لينكس والتعريفات والقياسات."
+          }
+        },
+        {
+          "name": "LWN.net",
+          "url": "https://lwn.net",
+          "note": {
+            "en": "Deep kernel and free-software reporting.",
+            "ar": "تقارير معمّقة عن النواة والبرمجيات الحرة."
+          }
+        },
+        {
+          "name": "It's FOSS",
+          "url": "https://itsfoss.com",
+          "note": {
+            "en": "Practical Linux tutorials and app picks.",
+            "ar": "شروحات لينكس عملية واختيارات للتطبيقات."
+          }
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com",
+          "note": {
+            "en": "Source, issues and releases for most projects here.",
+            "ar": "الكود والمسائل والإصدارات لمعظم المشاريع هنا."
+          }
+        }
+      ]
+    },
+    {
+      "title": { "en": "Security", "ar": "الأمن السيبراني" },
+      "items": [
+        {
+          "name": "Krebs on Security",
+          "url": "https://krebsonsecurity.com",
+          "note": {
+            "en": "Investigative reporting on breaches and fraud.",
+            "ar": "تحقيقات في الاختراقات والاحتيال."
+          }
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com",
+          "note": {
+            "en": "Fast coverage of vulnerabilities and malware.",
+            "ar": "تغطية سريعة للثغرات والبرمجيات الخبيثة."
+          }
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com",
+          "note": {
+            "en": "Daily security headlines.",
+            "ar": "عناوين الأمن اليومية."
+          }
+        },
+        {
+          "name": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+          "note": {
+            "en": "Official advisories, free to read.",
+            "ar": "تحذيرات رسمية متاحة للجميع."
+          }
+        }
+      ]
+    }
+  ]
+}

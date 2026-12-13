@@ -1,0 +1,19 @@
+{
+  "id": "resources",
+  "order": 15,
+  "nav": { "en": "Resources", "ar": "مراجع" },
+  "title": {
+    "en": "Resources — Bashar Salman",
+    "ar": "مراجع — بشار سلمان"
+  },
+  "heading": {
+    "en": "Resources",
+    "ar": "مراجع"
+  },
+  "description": {
+    "en": "The sites I actually read: AI, Linux distributions, open-source tools, news and security research.",
+    "ar": "المواقع التي أقرأها فعلًا: الذكاء الاصطناعي، توزيعات لينكس، الأدوات مفتوحة المصدر، الأخبار وأبحاث الأمن."
+  },
+  "hero": false,
+  "blocks": ["resources"]
+}
