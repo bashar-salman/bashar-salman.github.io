@@ -1,26 +1,33 @@
 {
-  "generated_at": "2026-12-12T20:27:06.949Z",
+  "generated_at": "2026-12-13T01:36:06.595Z",
   "items": [
     {
-      "title": "Angaro – open-source email app that explains why a mail looks like phishing",
-      "url": "https://github.com/Angaro-Mail/angaro-mail",
+      "title": "Show HN: Runlight, open source analytics that runs inside your own app",
+      "url": "https://runlight.sh/",
       "source": "Hacker News",
       "kind": "story",
-      "published_at": "2026-12-12T20:24:23Z"
+      "published_at": "2026-12-13T00:55:34Z"
     },
     {
-      "title": "Show HN: Listenjar, an open-source podcast app that also plays YouTube",
-      "url": "https://listenjar.com/",
-      "source": "Hacker News",
-      "kind": "story",
-      "published_at": "2026-12-12T20:09:09Z"
+      "title": "CosmoQt: Compile a GUI app once, run it everywhere",
+      "url": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+      "source": "KDE",
+      "kind": "post",
+      "published_at": "2026-12-12T22:44:36.000Z"
     },
     {
-      "title": "NASA JPL Open Source Rover",
-      "url": "https://github.com/nasa-jpl/open-source-rover",
+      "title": "Open source firmware for Realtek RTL8188 based USB/SDIO WiFi cards",
+      "url": "https://github.com/matu6968/open-rtl8188-fw",
       "source": "Hacker News",
       "kind": "story",
-      "published_at": "2026-12-12T19:11:47Z"
+      "published_at": "2026-12-12T22:15:36Z"
+    },
+    {
+      "title": "“Remote desktop on KDE… those madlads have finally done it”",
+      "url": "https://pointieststick.com/2026/12/12/remote-desktop-on-kde-those-madlads-have-finally-done-it/",
+      "source": "KDE",
+      "kind": "post",
+      "published_at": "2026-12-12T20:55:25.000Z"
     },
     {
       "title": "Ruqola 2.9 is out, and Ruqola turns ten",
@@ -28,20 +35,6 @@
       "source": "KDE",
       "kind": "post",
       "published_at": "2026-12-12T12:03:00.000Z"
-    },
-    {
-      "title": "This Week in Plasma: Tiling Animations and a Better Time Zone Chooser Map",
-      "url": "https://blogs.kde.org/2026/12/12/this-week-in-plasma-tiling-animations-and-a-better-time-zone-chooser-map/",
-      "source": "KDE",
-      "kind": "post",
-      "published_at": "2026-12-12T00:00:01.000Z"
-    },
-    {
-      "title": "Beginning of Season of KDE 2027!",
-      "url": "https://mentorship.kde.org/blog/2026-12-12-sok-2027/",
-      "source": "KDE",
-      "kind": "post",
-      "published_at": "2026-12-12T00:00:00.000Z"
     },
     {
       "title": "llama.cpp b13171",
@@ -84,6 +77,13 @@
       "source": "GitHub",
       "kind": "post",
       "published_at": "2026-12-10T01:36:41.000Z"
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub",
+      "kind": "post",
+      "published_at": "2026-12-09T18:29:37.000Z"
     }
   ],
   "sources": [
@@ -120,7 +120,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 2
     }
   ]
 }
