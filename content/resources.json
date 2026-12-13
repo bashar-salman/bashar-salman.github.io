@@ -1,7 +1,82 @@
 {
   "groups": [
     {
-      "title": { "en": "AI", "ar": "الذكاء الاصطناعي" },
+      "title": {
+        "en": "Arabic",
+        "ar": "عربي"
+      },
+      "items": [
+        {
+          "name": "عرب هاردوير",
+          "url": "https://www.arabhardware.net",
+          "note": {
+            "en": "Hardware news and reviews in Arabic.",
+            "ar": "أخبار العتاد والمراجعات بالعربية."
+          }
+        },
+        {
+          "name": "عالم التقنية",
+          "url": "https://www.tech-wd.com",
+          "note": {
+            "en": "Arabic tech news and long reads.",
+            "ar": "أخبار تقنية ومقالات مطوّلة بالعربية."
+          }
+        },
+        {
+          "name": "البوابة العربية للأخبار التقنية",
+          "url": "https://aitnews.com",
+          "note": {
+            "en": "Daily tech and business news in Arabic.",
+            "ar": "أخبار التقنية والأعمال يوميًا بالعربية."
+          }
+        },
+        {
+          "name": "أراجيك",
+          "url": "https://www.arageek.com",
+          "note": {
+            "en": "Explainers and guides on tech and science.",
+            "ar": "شروحات وأدلة في التقنية والعلوم."
+          }
+        },
+        {
+          "name": "التقنية بلا حدود",
+          "url": "https://www.unlimit-tech.com",
+          "note": {
+            "en": "Arabic coverage of devices and apps.",
+            "ar": "تغطية عربية للأجهزة والتطبيقات."
+          }
+        },
+        {
+          "name": "موسوعة حسوب",
+          "url": "https://wiki.hsoub.com",
+          "note": {
+            "en": "Arabic programming reference, free to read.",
+            "ar": "مرجع برمجي عربي مجاني."
+          }
+        },
+        {
+          "name": "أكاديمية حسوب",
+          "url": "https://academy.hsoub.com",
+          "note": {
+            "en": "Free Arabic courses on programming and freelancing.",
+            "ar": "دورات عربية مجانية في البرمجة والعمل الحر."
+          }
+        },
+        {
+          "name": "سوالف سوفت",
+          "url": "https://www.swalif.net",
+          "note": {
+            "en": "One of the oldest Arabic tech communities.",
+            "ar": "من أقدم المجتمعات التقنية العربية."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "AI",
+        "ar": "الذكاء الاصطناعي"
+      },
       "items": [
         {
           "name": "Hugging Face",
@@ -38,7 +113,10 @@
       ]
     },
     {
-      "title": { "en": "Distributions and desktops", "ar": "التوزيعات وبيئات سطح المكتب" },
+      "title": {
+        "en": "Distributions and desktops",
+        "ar": "التوزيعات وبيئات سطح المكتب"
+      },
       "items": [
         {
           "name": "DistroWatch",
@@ -107,7 +185,10 @@
       ]
     },
     {
-      "title": { "en": "Tools and news", "ar": "الأدوات والأخبار" },
+      "title": {
+        "en": "Tools and news",
+        "ar": "الأدوات والأخبار"
+      },
       "items": [
         {
           "name": "Hacker News",
@@ -152,7 +233,10 @@
       ]
     },
     {
-      "title": { "en": "Security", "ar": "الأمن السيبراني" },
+      "title": {
+        "en": "Security",
+        "ar": "الأمن السيبراني"
+      },
       "items": [
         {
           "name": "Krebs on Security",

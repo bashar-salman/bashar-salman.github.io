@@ -94,7 +94,13 @@ the navigation bar.
   or with its own pause button, and becomes a swipeable single line under
   `prefers-reduced-motion`. Items come from `data/news.json`, refreshed every
   six hours by `scripts/fetch-news.mjs` from free, tracker-free sources: Linux
-  distributions, desktop projects, open-source tools, AI and security.
+  distributions, desktop projects, open-source tools, AI and security, plus
+  Arabic outlets such as ArabHardware, Tech-WD, AITNews and Arageek.
+  Each page shows the headlines in its own language: `/` is English and `/ar/`
+  is Arabic (with a fallback so the ticker is never empty).
+- The ticker speed scales with the amount of news, starting at 140 seconds per
+  loop — edit `seconds` in `tickerHtml` (`scripts/build.mjs`) to make it faster
+  or slower.
 - On phones the whole header scrolls with the page and the nav stays on one
   swipeable line.
 

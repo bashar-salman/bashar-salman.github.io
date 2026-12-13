@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-13T02:17:33.091Z",
+  "generated_at": "2026-12-13T02:33:45.192Z",
   "items": [
     {
       "title": "BSD Release: MidnightBSD 4.1.0",
       "url": "https://distrowatch.com/13070",
       "source": "DistroWatch",
       "cat": "distro",
+      "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:17:31.769Z"
+      "published_at": "2026-12-13T02:33:32.528Z"
     },
     {
       "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
       "url": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
       "source": "Phoronix",
       "cat": "tools",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-13T02:02:22.000Z"
     },
@@ -22,6 +24,7 @@
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "source": "Simon Willison",
       "cat": "ai",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T23:54:53.000Z"
     },
@@ -30,6 +33,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
       "cat": "security",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T17:50:56.000Z"
     },
@@ -38,6 +42,7 @@
       "url": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
       "source": "KDE",
       "cat": "desktop",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T22:44:36.000Z"
     },
@@ -46,6 +51,7 @@
       "url": "https://www.techpowerup.com/355763/nvidia-reflex-2-frame-warp-arrives-in-cyberpunk-2077-via-an-open-source-reshade-mod",
       "source": "Hacker News",
       "cat": "community",
+      "lang": "en",
       "kind": "story",
       "published_at": "2026-12-13T02:00:34Z"
     },
@@ -54,14 +60,16 @@
       "url": "https://distrowatch.com/13071",
       "source": "DistroWatch",
       "cat": "distro",
+      "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T02:17:31.768Z"
+      "published_at": "2026-12-13T02:33:32.527Z"
     },
     {
       "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
       "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
       "source": "Phoronix",
       "cat": "tools",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T20:25:33.000Z"
     },
@@ -70,6 +78,7 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "source": "Simon Willison",
       "cat": "ai",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T23:35:39.000Z"
     },
@@ -78,6 +87,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
       "source": "BleepingComputer",
       "cat": "security",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T15:16:54.000Z"
     },
@@ -86,6 +96,7 @@
       "url": "https://pointieststick.com/2026/12/12/remote-desktop-on-kde-those-madlads-have-finally-done-it/",
       "source": "KDE",
       "cat": "desktop",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T20:55:25.000Z"
     },
@@ -94,6 +105,7 @@
       "url": "https://runlight.sh/",
       "source": "Hacker News",
       "cat": "community",
+      "lang": "en",
       "kind": "story",
       "published_at": "2026-12-13T00:55:34Z"
     },
@@ -102,6 +114,7 @@
       "url": "https://blog.linuxmint.com/?p=5126",
       "source": "Linux Mint",
       "cat": "distro",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-11T09:36:10.000Z"
     },
@@ -110,6 +123,7 @@
       "url": "https://feed.itsfoss.com/link/24361/17569017/french-organizations-jira-confluence-alternative",
       "source": "It's FOSS",
       "cat": "tools",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T13:22:58.000Z"
     },
@@ -118,6 +132,7 @@
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face",
       "cat": "ai",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-11T00:00:00.000Z"
     },
@@ -126,6 +141,7 @@
       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
       "source": "The Hacker News",
       "cat": "security",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-12T11:48:35.000Z"
     },
@@ -134,6 +150,7 @@
       "url": "https://danigm.net/i-know-kung-fu.html",
       "source": "GNOME",
       "cat": "desktop",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-11-04T09:00:00.000Z"
     },
@@ -142,8 +159,117 @@
       "url": "https://fedoramagazine.org/introducing-ipacta-a-lightweight-python-certificate-authority-for-freeipa/",
       "source": "Fedora",
       "cat": "distro",
+      "lang": "en",
       "kind": "post",
       "published_at": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "title": "GIGABYTE في GITEX 2026 | من أجهزة AI TOP المكتبية إلى خوادم Vera Rubin",
+      "url": "https://arabhardware.net/articles/gigabyte-gitex-2026",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T18:55:22.000Z"
+    },
+    {
+      "title": "Google تعلّق عملها مع Mercor بحسب Forbes.. والشركة تواجه اتهامات تتعلق بالصين",
+      "url": "https://www.arageek.com/tech/google-%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d8%b9-mercor-%d8%a8%d8%ad%d8%b3%d8%a8-forbes-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d9%88%d8%a7%d8%ac%d9%87",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T21:07:11.000Z"
+    },
+    {
+      "title": "لعبة Back 4 Blood 2 قيد التطوير بالفعل| إليك أبرز المعلومات حولها",
+      "url": "https://arabhardware.net/articles/back-4-blood-2-details",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T12:30:00.000Z"
+    },
+    {
+      "title": "ابنِ محرك بحث عن الوظائف مع PostgreSQL وpgvector وتعلّم الفرق بين البحث بالكلمات والبحث بالمعنى",
+      "url": "https://www.arageek.com/edu/%d8%a7%d8%a8%d9%86%d9%90-%d9%85%d8%ad%d8%b1%d9%83-%d8%a8%d8%ad%d8%ab-%d8%b9%d9%86-%d8%a7%d9%84%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d9%85%d8%b9-postgresql-%d9%88pgvector-%d9%88%d8%aa%d8%b9%d9%84%d9%91%d9%85",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T21:07:03.000Z"
+    },
+    {
+      "title": "مراجعة يد التحكم الاحترافية Razer Wolverine V4 Pro",
+      "url": "https://arabhardware.net/reviews/razer-wolverine-v4-pro-review",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T03:17:42.000Z"
+    },
+    {
+      "title": "جيمس كاميرون ينفي أي خلاف مع ديزني ويؤكد عودته إلى عالم Avatar حين يحين الوقت",
+      "url": "https://www.arageek.com/art/%d8%ac%d9%8a%d9%85%d8%b3-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d9%88%d9%86-%d9%8a%d9%86%d9%81%d9%8a-%d8%a3%d9%8a-%d8%ae%d9%84%d8%a7%d9%81-%d9%85%d8%b9-%d8%af%d9%8a%d8%b2%d9%86%d9%8a-%d9%88%d9%8a%d8%a4%d9%83",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T21:05:57.000Z"
+    },
+    {
+      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
+      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-11T23:40:49.000Z"
+    },
+    {
+      "title": "واتساب يختبر إرسال الصور والفيديو بالجودة الأصلية لمشتركي واتساب بلس",
+      "url": "https://www.tech-wd.com/wd/2026/12/12/%d9%88%d8%a7%d8%aa%d8%b3%d8%a7%d8%a8-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%a5%d8%b1%d8%b3%d8%a7%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%88%d8%a7%d9%84%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d8%a8%d8%a7%d9%84/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T16:22:46.000Z"
+    },
+    {
+      "title": "نكست جين تطلق منصة GHAF لحوكمة الذكاء الاصطناعي",
+      "url": "https://aitnews.com/2026/12/10/%d9%85%d9%86%d8%b5%d8%a9-%d9%84%d8%ad%d9%88%d9%83%d9%85%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-10T09:56:50.000Z"
+    },
+    {
+      "title": "سهم إنفيديا يمحو مكاسب عودة جنسن هوانغ ويقترب من أدنى مستوى في عام",
+      "url": "https://www.tech-wd.com/wd/2026/12/12/%d8%b3%d9%87%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7-%d9%8a%d9%85%d8%ad%d9%88-%d9%85%d9%83%d8%a7%d8%b3%d8%a8-%d8%b9%d9%88%d8%af%d8%a9-%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T12:38:37.000Z"
+    },
+    {
+      "title": "كاسبرسكي: هجمات أسرع واستهداف بنية الذكاء الاصطناعي في 2027",
+      "url": "https://aitnews.com/2026/12/10/%d9%83%d8%a7%d8%b3%d8%a8%d8%b1%d8%b3%d9%83%d9%8a-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-2027/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-10T09:49:47.000Z"
+    },
+    {
+      "title": "هواوي Pura X Max يصل الإمارات: الطلب المسبق 23 ديسمبر",
+      "url": "https://www.tech-wd.com/wd/2026/12/12/%d9%87%d9%88%d8%a7%d9%88%d9%8a-pura-x-max-%d9%8a%d8%b5%d9%84-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d9%84%d8%a8-%d8%a7%d9%84%d9%85%d8%b3%d8%a8%d9%82-23-%d8%af%d9%8a%d8%b3/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-12T12:24:26.000Z"
     }
   ],
   "sources": [
@@ -254,6 +380,26 @@
     },
     {
       "id": "CISA",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "عرب هاردوير",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "عالم التقنية",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "البوابة التقنية",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "أراجيك",
       "ok": true,
       "count": 4
     },

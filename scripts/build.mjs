@@ -76,7 +76,14 @@ const noteUrl = (note) => (note.lang === "ar" ? `/ar/notes/${note.slug}/` : `/no
 const findNote = (slug, lang) => notes.find((note) => note.slug === slug && note.lang === lang);
 
 const itemHtml = (item, duplicate) => `<span class="ticker-item"><span class="src">${esc(item.source)}</span><a href="${esc(item.url)}"${duplicate ? ' tabindex="-1"' : ""} target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></span>`;
-const itemsHtml = (duplicate) => (news.items ?? []).map((item) => itemHtml(item, duplicate)).join("");
+
+/* Each page gets the headlines in its own language, with a safe fallback. */
+const newsFor = (lang) => {
+  const all = news.items ?? [];
+  const own = all.filter((item) => (item.lang ?? "en") === lang);
+  return own.length >= 6 ? own : all;
+};
+const itemsHtml = (lang, duplicate) => newsFor(lang).map((item) => itemHtml(item, duplicate)).join("");
 
 /* ---------- hero ---------- */
 const terminalHtml = () => {
@@ -108,10 +115,12 @@ const stripHtml = (lang) => {
 };
 
 const tickerHtml = (lang, s) => {
-  const items = itemsHtml(false);
+  const list = newsFor(lang);
+  const items = itemsHtml(lang, false);
   if (!items) return "";
+  const seconds = Math.max(140, list.length * 8);
   return `<div class="ticker-bar" aria-label="${esc(s("pulse"))}">
-  <div class="ticker"><div class="ticker-track"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(true)}</div></div></div>
+  <div class="ticker"><div class="ticker-track" style="animation-duration:${seconds}s"><div class="ticker-half">${items}</div><div class="ticker-half" aria-hidden="true">${itemsHtml(lang, true)}</div></div></div>
   <button class="ticker-btn" id="ticker-toggle" type="button" aria-pressed="false" aria-label="${esc(s("pause"))}" data-pause="${esc(s("pause"))}" data-play="${esc(s("play"))}">
     <svg class="pause-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/><rect x="13" y="6" width="3" height="12" rx="1.2" fill="currentColor" stroke="none"/></svg>
     <svg class="play-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.4v11.2L18 12z" fill="currentColor" stroke="none"/></svg>

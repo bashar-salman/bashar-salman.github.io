@@ -6,8 +6,10 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 const OUT = join(root, "data/news.json");
 const TOKEN = process.env.GITHUB_TOKEN ?? "";
 const UA = "bashar-salman.github.io news bot";
-const MAX_ITEMS = 18;
+const MAX_EN = 18;
+const MAX_AR = 12;
 const MAX_PER_SOURCE = 2;
+const MAX_PER_SOURCE_AR = 3;
 const PER_FEED = 4;
 
 /* Every source below is free to read, no account and no API key. */
@@ -19,28 +21,33 @@ const REPOS = [
 
 const FEEDS = [
   // distributions
-  ["https://fedoramagazine.org/feed/", "Fedora", "distro"],
-  ["https://ubuntu.com/blog/feed", "Ubuntu", "distro"],
-  ["https://blog.linuxmint.com/?feed=rss2", "Linux Mint", "distro"],
-  ["https://archlinux.org/feeds/news/", "Arch", "distro"],
-  ["https://distrowatch.com/news/dw.xml", "DistroWatch", "distro"],
+  ["https://fedoramagazine.org/feed/", "Fedora", "distro", "en"],
+  ["https://ubuntu.com/blog/feed", "Ubuntu", "distro", "en"],
+  ["https://blog.linuxmint.com/?feed=rss2", "Linux Mint", "distro", "en"],
+  ["https://archlinux.org/feeds/news/", "Arch", "distro", "en"],
+  ["https://distrowatch.com/news/dw.xml", "DistroWatch", "distro", "en"],
   // desktops and tools
-  ["https://planet.kde.org/rss20.xml", "KDE", "desktop"],
-  ["https://planet.gnome.org/atom.xml", "GNOME", "desktop"],
-  ["https://www.phoronix.com/rss.php", "Phoronix", "tools"],
-  ["https://lwn.net/headlines/rss", "LWN", "tools"],
-  ["https://9to5linux.com/feed", "9to5Linux", "tools"],
-  ["https://itsfoss.com/feed/", "It's FOSS", "tools"],
-  ["https://github.blog/feed/", "GitHub", "tools"],
+  ["https://planet.kde.org/rss20.xml", "KDE", "desktop", "en"],
+  ["https://planet.gnome.org/atom.xml", "GNOME", "desktop", "en"],
+  ["https://www.phoronix.com/rss.php", "Phoronix", "tools", "en"],
+  ["https://lwn.net/headlines/rss", "LWN", "tools", "en"],
+  ["https://9to5linux.com/feed", "9to5Linux", "tools", "en"],
+  ["https://itsfoss.com/feed/", "It's FOSS", "tools", "en"],
+  ["https://github.blog/feed/", "GitHub", "tools", "en"],
   // artificial intelligence
-  ["https://huggingface.co/blog/feed.xml", "Hugging Face", "ai"],
-  ["https://blog.google/technology/ai/rss/", "Google AI", "ai"],
-  ["https://simonwillison.net/atom/everything/", "Simon Willison", "ai"],
+  ["https://huggingface.co/blog/feed.xml", "Hugging Face", "ai", "en"],
+  ["https://blog.google/technology/ai/rss/", "Google AI", "ai", "en"],
+  ["https://simonwillison.net/atom/everything/", "Simon Willison", "ai", "en"],
   // cybersecurity
-  ["https://krebsonsecurity.com/feed/", "Krebs", "security"],
-  ["https://www.bleepingcomputer.com/feed/", "BleepingComputer", "security"],
-  ["https://feeds.feedburner.com/TheHackersNews", "The Hacker News", "security"],
-  ["https://www.cisa.gov/cybersecurity-advisories/all.xml", "CISA", "security"],
+  ["https://krebsonsecurity.com/feed/", "Krebs", "security", "en"],
+  ["https://www.bleepingcomputer.com/feed/", "BleepingComputer", "security", "en"],
+  ["https://feeds.feedburner.com/TheHackersNews", "The Hacker News", "security", "en"],
+  ["https://www.cisa.gov/cybersecurity-advisories/all.xml", "CISA", "security", "en"],
+  // arabic tech
+  ["https://arabhardware.net/feed", "عرب هاردوير", "tools", "ar"],
+  ["https://www.tech-wd.com/wd/feed/", "عالم التقنية", "community", "ar"],
+  ["https://aitnews.com/feed/", "البوابة التقنية", "tools", "ar"],
+  ["https://www.arageek.com/feed", "أراجيك", "community", "ar"],
 ];
 
 const CATEGORIES = ["distro", "tools", "ai", "security", "desktop", "community"];
@@ -81,12 +88,13 @@ async function ghReleases(repo, name, cat) {
     url: r.html_url,
     source: name,
     cat,
+    lang: "en",
     kind: "release",
     published_at: r.published_at,
   }));
 }
 
-async function rss(url, name, cat) {
+async function rss(url, name, cat, lang) {
   const xml = await (await get(url)).text();
   const chunks = xml.split(/<item[\s>]|<entry[\s>]/i).slice(1, PER_FEED + 1);
   const out = [];
@@ -101,6 +109,7 @@ async function rss(url, name, cat) {
       url: link,
       source: name,
       cat,
+      lang,
       kind: "post",
       published_at: Number.isNaN(published.getTime()) ? new Date().toISOString() : published.toISOString(),
     });
@@ -118,6 +127,7 @@ async function hackerNews(cat) {
       url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
       source: "Hacker News",
       cat,
+      lang: "en",
       kind: "story",
       published_at: h.created_at,
     }));
@@ -125,7 +135,7 @@ async function hackerNews(cat) {
 
 const tasks = [
   ...REPOS.map(([repo, name, cat]) => ({ id: name, run: () => ghReleases(repo, name, cat) })),
-  ...FEEDS.map(([url, name, cat]) => ({ id: name, run: () => rss(url, name, cat) })),
+  ...FEEDS.map(([url, name, cat, lang]) => ({ id: name, run: () => rss(url, name, cat, lang) })),
   { id: "Hacker News", run: () => hackerNews("community") },
 ];
 
@@ -141,39 +151,48 @@ const sources = settled.map((result, index) => {
   return { id, ok: false, error: String(result.reason?.message ?? result.reason).slice(0, 120) };
 });
 
-const seen = new Set();
-const perSource = new Map();
-const buckets = new Map(CATEGORIES.map((cat) => [cat, []]));
+/* Round robin across topics so no subject floods the ticker.
+   English and Arabic are selected separately so each page gets a full ticker. */
+const select = (pool, limit) => {
+  const seen = new Set();
+  const perSource = new Map();
+  const buckets = new Map(CATEGORIES.map((cat) => [cat, []]));
 
-for (const item of items) {
-  if (!item.url || !item.title || seen.has(item.url)) continue;
-  const used = perSource.get(item.source) ?? 0;
-  if (used >= MAX_PER_SOURCE) continue;
-  perSource.set(item.source, used + 1);
-  seen.add(item.url);
-  const bucket = buckets.get(item.cat) ?? buckets.get("community");
-  bucket.push(item);
-}
-for (const bucket of buckets.values()) {
-  bucket.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
-}
-
-/* Round robin across topics so no subject floods the ticker. */
-const queues = CATEGORIES.map((cat) => buckets.get(cat).slice());
-const picked = [];
-for (let round = 0; picked.length < MAX_ITEMS; round += 1) {
-  let added = 0;
-  for (const queue of queues) {
-    if (picked.length >= MAX_ITEMS) break;
-    const next = queue[round];
-    if (!next) continue;
-    picked.push(next);
-    added += 1;
+  for (const item of pool) {
+    if (!item.url || !item.title || seen.has(item.url)) continue;
+    const used = perSource.get(item.source) ?? 0;
+    const cap = item.lang === "ar" ? MAX_PER_SOURCE_AR : MAX_PER_SOURCE;
+    if (used >= cap) continue;
+    perSource.set(item.source, used + 1);
+    seen.add(item.url);
+    (buckets.get(item.cat) ?? buckets.get("community")).push(item);
   }
-  if (!added) break;
-}
+  for (const bucket of buckets.values()) {
+    bucket.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
+  }
 
-const clean = picked.slice(0, MAX_ITEMS).map((item) => ({
+  const queues = CATEGORIES.map((cat) => buckets.get(cat));
+  const picked = [];
+  for (let round = 0; picked.length < limit; round += 1) {
+    let added = 0;
+    for (const queue of queues) {
+      if (picked.length >= limit) break;
+      const next = queue[round];
+      if (!next) continue;
+      picked.push(next);
+      added += 1;
+    }
+    if (!added) break;
+  }
+  return picked;
+};
+
+const picked = [
+  ...select(items.filter((item) => item.lang !== "ar"), MAX_EN),
+  ...select(items.filter((item) => item.lang === "ar"), MAX_AR),
+];
+
+const clean = picked.map((item) => ({
   ...item,
   title: item.title.length > 110 ? `${item.title.slice(0, 107).trimEnd()}…` : item.title,
 }));

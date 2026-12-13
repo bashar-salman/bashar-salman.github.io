@@ -89,7 +89,7 @@ node scripts/dev.mjs
 |---|---|
 | الاسم، عبارة الشريط العلوي، الوصف، الألوان النصية، أزرار الدعم | `content/site.json` |
 | روابط صفحة المراجع | `content/resources.json` |
-| مصادر الشريط الإخباري | `scripts/fetch-news.mjs` + `data/news.json` |
+| مصادر الشريط الإخباري (إنجليزية وعربية) | `scripts/fetch-news.mjs` + `data/news.json` |
 | المشاريع (بطاقة لكل مشروع) | `content/projects.json` |
 | الكتب | `content/books.json` |
 | صور المعرض | `content/gallery.json` + `assets/gallery/` |

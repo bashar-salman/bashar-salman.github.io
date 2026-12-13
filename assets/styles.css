@@ -472,6 +472,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   padding: 0.08rem 0.4rem;
   border-radius: 4px;
 }
+[dir="rtl"] .ticker-item .src { letter-spacing: 0; text-transform: none; }
 .ticker-item a { color: var(--muted); text-decoration: none; }
 .ticker-item a:hover { color: var(--fg); text-decoration: underline; }
 
