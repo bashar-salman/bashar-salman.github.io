@@ -184,8 +184,13 @@ const blocks = {
     const items = gallery.items ?? [];
     const body = items.length
       ? `<div class="gallery-grid">${items.map((item) => `<figure>
-          <img src="${esc(item.src)}" alt="${esc(pick(item.alt, lang))}" loading="lazy" decoding="async">
-          ${item.caption ? `<figcaption>${esc(pick(item.caption, lang))}</figcaption>` : ""}
+          <a class="shot" href="${esc(item.src)}" data-caption="${esc(item.caption ? pick(item.caption, lang) : pick(item.alt, lang))}" aria-label="${esc(s("openImage"))}: ${esc(pick(item.alt, lang))}">
+            <img src="${esc(item.src)}" alt="${esc(pick(item.alt, lang))}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>
+            ${item.caption ? `<span>${esc(pick(item.caption, lang))}</span>` : ""}
+            <a href="${esc(item.src)}" download>${esc(s("downloadImage"))}</a>
+          </figcaption>
         </figure>`).join("\n        ")}</div>`
       : `<p class="gallery-note">${esc(s("galleryEmpty"))}</p>
     <div class="gallery-empty" aria-hidden="true"><div>[ empty ]</div><div>[ empty ]</div><div>[ empty ]</div></div>`;
@@ -328,6 +333,9 @@ const render = ({ page, lang, path, alternate, feed, noindex = false }) => {
     updated_at: new Date(news.generated_at || Date.now()).toISOString().slice(0, 10),
     css: cssHref,
     js: jsSrc,
+    lightboxLabel: s("openImage"),
+    lightboxClose: lang === "ar" ? "إغلاق" : "Close",
+    lightboxDownload: s("downloadImage"),
   };
 
   return tpl.replace(/\{\{(\w+)\}\}/g, (match, key) => (key in map ? map[key] : match));

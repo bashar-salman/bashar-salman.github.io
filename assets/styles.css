@@ -671,13 +671,80 @@ h2::before {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   filter: saturate(0.9);
+  transition: transform 0.25s ease;
 }
+.shot { display: block; background: var(--bg); }
+.shot:hover img,
+.shot:focus-visible img { transform: scale(1.03); }
 .gallery-grid figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
   padding: 0.55rem 0.7rem;
   color: var(--muted);
   font-size: 0.72rem;
   border-top: 1px solid var(--line);
 }
+.gallery-grid figcaption a {
+  color: var(--neon);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+.gallery-grid figcaption a:hover { border-color: currentColor; }
+
+/* ---------- lightbox ---------- */
+.lightbox {
+  width: min(92vw, 68rem);
+  max-height: 92vh;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  overflow: hidden;
+}
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.86); }
+.lightbox img {
+  display: block;
+  width: 100%;
+  max-height: calc(92vh - 3.6rem);
+  object-fit: contain;
+  background: #000;
+}
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0.75rem;
+  border-top: 1px solid var(--line);
+}
+.lightbox-bar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.lightbox-bar .btn { padding: 0.4rem 0.8rem; font-size: 0.7rem; }
+.lightbox-close {
+  position: absolute;
+  inset-block-start: 0.4rem;
+  inset-inline-end: 0.4rem;
+  z-index: 1;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.7);
+  color: var(--neon);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close:hover { border-color: var(--neon); }
 .gallery-empty {
   display: grid;
   gap: 0.8rem;

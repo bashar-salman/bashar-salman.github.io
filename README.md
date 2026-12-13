@@ -52,7 +52,13 @@ Drop images into `assets/gallery/` and list them in `content/gallery.json`:
 ```
 
 Images are lazy-loaded inside a fixed 4:3 frame, so layout never shifts while
-they load. An empty gallery shows a placeholder state.
+they load. Clicking a photo opens it full size in a dialog (native `<dialog>`,
+Esc closes it), and every photo has a `download` link next to its caption. Both
+work without JavaScript: the image link simply opens the original file.
+An empty gallery shows a placeholder state.
+
+Keep originals reasonably small (1600–2000 px wide, under ~400 KB) so the
+gallery stays fast on phones.
 
 ## Books
 

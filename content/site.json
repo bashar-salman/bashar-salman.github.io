@@ -128,7 +128,9 @@
       "books": "Books",
       "booksEmpty": "My books will appear here once they are published.",
       "readBook": "Read",
-      "downloadBook": "Download"
+      "downloadBook": "Download",
+      "openImage": "View image",
+      "downloadImage": "Download"
     },
     "ar": {
       "projects": "المشاريع",
@@ -161,7 +163,9 @@
       "books": "كتبي",
       "booksEmpty": "ستجد كتبي هنا عندما أنشرها.",
       "readBook": "اقرأ",
-      "downloadBook": "حمّل"
+      "downloadBook": "حمّل",
+      "openImage": "اعرض الصورة",
+      "downloadImage": "حمّل"
     }
   },
   "marquee": {

@@ -114,6 +114,40 @@ node scripts/dev.mjs
 احفظ → يُعاد البناء تلقائيًا → حدّث الصفحة. تظهر البطاقة، وتظهر أزرار الفلترة
 تلقائيًا عند وجود مشروعين بوسمين مختلفين.
 
+### مثال: إضافة صور للمعرض
+
+1. ضع الصور في `assets/gallery/` (أسماء إنجليزية صغيرة بلا مسافات).
+2. أضف عنصرًا لكل صورة في `content/gallery.json`:
+
+```json
+{
+  "src": "/assets/gallery/desk.webp",
+  "alt": { "en": "Two monitors on a wooden desk", "ar": "شاشتان على مكتب خشبي" },
+  "caption": { "en": "Desk, 2026", "ar": "المكتب، 2026" }
+}
+```
+
+الزائر يضغط الصورة فتُفتح بالحجم الكامل، وبجانب الوصف زر «حمّل» ينزّل الملف
+الأصلي. `alt` إلزامي (وصف للصورة لقارئات الشاشة) و`caption` اختياري.
+
+### مثال: نشر كتاب
+
+ضع الغلاف والـPDF في `assets/books/`، ثم:
+
+```json
+{
+  "title": { "en": "Working in the open", "ar": "العمل في العلن" },
+  "year": "2026",
+  "summary": { "en": "One line.", "ar": "سطر واحد." },
+  "cover": "/assets/books/cover.jpg",
+  "pdf": "/assets/books/working-in-the-open.pdf",
+  "read": "https://example.com/book"
+}
+```
+
+`read` رابط قراءة خارجي (اختياري)، و`pdf` ملف التحميل (اختياري). حدّ GitHub
+ملف واحد 100MB — الكتب الأكبر تُنشر على GitHub Releases ويوضع رابطها في `read`.
+
 ---
 
 ## 5. تجربة تعديل كبير دون مخاطرة

@@ -67,6 +67,30 @@
     }
   }
 
+  const lightbox = document.getElementById("lightbox");
+  if (lightbox && typeof lightbox.showModal === "function") {
+    const shot = lightbox.querySelector("[data-lightbox-img]");
+    const caption = lightbox.querySelector("[data-lightbox-caption]");
+    const download = lightbox.querySelector("[data-lightbox-download]");
+    const close = () => lightbox.open && lightbox.close();
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest("a.shot");
+      if (!link) return;
+      event.preventDefault();
+      const full = link.getAttribute("href");
+      shot.src = full;
+      shot.alt = link.querySelector("img")?.alt ?? "";
+      caption.textContent = link.dataset.caption ?? "";
+      download.href = full;
+      download.setAttribute("download", full.split("/").pop());
+      lightbox.showModal();
+    });
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) close();
+    });
+    lightbox.querySelector("[data-lightbox-close]").addEventListener("click", close);
+  }
+
   const reveals = document.querySelectorAll(".reveal");
   if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
     const observer = new IntersectionObserver(

@@ -51,5 +51,13 @@
   <span>{{footer}}</span>
   <span>{{updated}}: {{updated_at}}</span>
 </footer>
+<dialog class="lightbox" id="lightbox" aria-label="{{lightboxLabel}}">
+  <button class="lightbox-close" type="button" data-lightbox-close aria-label="{{lightboxClose}}">×</button>
+  <img data-lightbox-img src="" alt="">
+  <div class="lightbox-bar">
+    <p data-lightbox-caption></p>
+    <a class="btn ghost" data-lightbox-download href="#" download>{{lightboxDownload}}</a>
+  </div>
+</dialog>
 </body>
 </html>
