@@ -1,3 +1,6 @@
 dist/
 node_modules/
 .DS_Store
+
+# local study copy, not part of the site
+/دليل-الموقع.pdf
