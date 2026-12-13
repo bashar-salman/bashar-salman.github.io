@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T02:14:20.599Z",
+  "generated_at": "2026-12-13T02:17:33.091Z",
   "items": [
     {
-      "title": "Distribution Release: Lightwhale 3.1.0",
-      "url": "https://distrowatch.com/13071",
+      "title": "BSD Release: MidnightBSD 4.1.0",
+      "url": "https://distrowatch.com/13070",
       "source": "DistroWatch",
       "cat": "distro",
       "kind": "post",
-      "published_at": "2026-12-13T02:14:19.679Z"
+      "published_at": "2026-12-13T02:17:31.769Z"
     },
     {
       "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
@@ -50,12 +50,12 @@
       "published_at": "2026-12-13T02:00:34Z"
     },
     {
-      "title": "BSD Release: MidnightBSD 4.1.0",
-      "url": "https://distrowatch.com/13070",
+      "title": "Distribution Release: Lightwhale 3.1.0",
+      "url": "https://distrowatch.com/13071",
       "source": "DistroWatch",
       "cat": "distro",
       "kind": "post",
-      "published_at": "2026-12-13T02:14:19.679Z"
+      "published_at": "2026-12-13T02:17:31.768Z"
     },
     {
       "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
