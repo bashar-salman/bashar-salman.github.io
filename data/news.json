@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:02:14.628Z",
+  "generated_at": "2026-12-15T00:07:27.987Z",
   "items": [
     {
       "title": "DistroWatch Weekly, Issue 1203",
@@ -8,52 +8,52 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T03:02:12.376Z"
+      "published_at": "2026-12-15T00:07:19.462Z"
     },
     {
-      "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
-      "url": "https://www.phoronix.com/news/PureDarwin-2026.12",
-      "source": "Phoronix",
+      "title": "llama.cpp b13298",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-14T01:41:55.000Z"
+      "kind": "release",
+      "published_at": "2026-12-14T23:58:06Z"
     },
     {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T23:45:15.000Z"
+      "published_at": "2026-12-14T23:52:55.000Z"
     },
     {
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T15:26:13.000Z"
+      "published_at": "2026-12-14T21:56:54.000Z"
     },
     {
-      "title": "CosmoQt: Compile a GUI app once, run it everywhere",
-      "url": "https://www.arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-once-run-it-everywhere/",
+      "title": "GCVE support in AppStream",
+      "url": "https://blog.tenstral.net/2026/12/gcve-support-in-appstream.html",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T22:44:36.000Z"
+      "published_at": "2026-12-14T11:38:00.000Z"
     },
     {
-      "title": "Quantum Shoebox: DIY and Open-Source Qubit",
-      "url": "https://github.com/mplavala/quantum-shoebox",
+      "title": "Released Lanemu 0.14.2 – Open-source alternative to Hamachi, Zero-tier, Radmin",
+      "url": "https://gitlab.com/Monsterovich/lanemu/-/releases/0.14.2",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-14T00:31:07Z"
+      "published_at": "2026-12-14T23:16:28Z"
     },
     {
       "title": "Distribution Release: Lightwhale 3.1.0",
@@ -62,52 +62,52 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T03:02:12.376Z"
+      "published_at": "2026-12-15T00:07:19.462Z"
     },
     {
-      "title": "Kernel prepatch 7.4-rc7",
-      "url": "https://lwn.net/Articles/1113256/",
-      "source": "LWN",
+      "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+      "url": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T23:42:38.000Z"
+      "published_at": "2026-12-14T21:56:02.000Z"
     },
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T22:16:51.000Z"
+      "published_at": "2026-12-14T23:01:10.000Z"
     },
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "source": "The Hacker News",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-13T06:14:43.000Z"
+      "published_at": "2026-12-14T20:59:49.000Z"
     },
     {
-      "title": "“Remote desktop on KDE… those madlads have finally done it”",
-      "url": "https://pointieststick.com/2026/12/12/remote-desktop-on-kde-those-madlads-have-finally-done-it/",
+      "title": "Daily Driving KDE Linux",
+      "url": "https://blog.broulik.de/2026/12/daily-driving-kde-linux/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T20:55:25.000Z"
+      "published_at": "2026-12-14T10:35:06.000Z"
     },
     {
-      "title": "I’m Leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
+      "title": "Era – An open-source atlas for longevity research",
+      "url": "https://github.com/Vera-Genetics/ERA",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-13T23:31:19Z"
+      "published_at": "2026-12-14T22:32:09Z"
     },
     {
       "title": "Monthly News – November 2026",
@@ -119,40 +119,40 @@
       "published_at": "2026-12-11T09:36:10.000Z"
     },
     {
-      "title": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
-      "url": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
-      "source": "Phoronix",
+      "title": "Ollama v0.40.23-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "source": "Ollama",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-13T22:45:12.000Z"
+      "kind": "release",
+      "published_at": "2026-12-14T20:48:44Z"
     },
     {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
       "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-11T00:00:00.000Z"
+      "published_at": "2026-12-14T21:49:44.000Z"
     },
     {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "source": "BleepingComputer",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-12T17:50:56.000Z"
+      "published_at": "2026-12-14T17:01:55.000Z"
     },
     {
-      "title": "Philipp Sauberzweig: Fellowship Update, 2026-11-06",
-      "url": "https://blogs.gnome.org/psauberz/2026/11/06/fellowship-update-2026-11-06/",
+      "title": "Luis Villa: How San Francisco's Republican voters voted on November 3, 2026",
+      "url": "https://lu.is/2026/11/sf-gop-voters/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-06T16:22:35.000Z"
+      "published_at": "2026-11-09T00:00:00.000Z"
     },
     {
       "title": "Introducing ipacta: A Lightweight Python Certificate Authority for FreeIPA",
@@ -164,58 +164,76 @@
       "published_at": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "تسريب يكشف سماعات Motorola بكاميرات مدمجة وتصميم مفتوح للأذن",
-      "url": "https://arabhardware.net/news/motorola-earbuds-built-in-cameras",
+      "title": "عشرون عامًا على iPhone: آبل تستعد لإطلاق أجهزة جديدة في 2027",
+      "url": "https://arabhardware.net/news/apple-2027-iphones-smart-glasses",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T17:35:32.000Z"
+      "published_at": "2026-12-14T14:25:15.000Z"
     },
     {
-      "title": "عطل في Azure Storage يوقف 12 خدمة على الأقل وMicrosoft ترجّح تغييراً برمجياً",
-      "url": "https://www.arageek.com/tech/%d8%b9%d8%b7%d9%84-%d9%81%d9%8a-azure-storage-%d9%8a%d9%88%d9%82%d9%81-12-%d8%ae%d8%af%d9%85%d8%a9-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d9%82%d9%84-%d9%88microsoft-%d8%aa%d8%b1%d8%ac%d9%91%d8%ad",
+      "title": "Cloudflare توقّع صفقة بأكثر من 8.6 مليار دولار مع شركة ذكاء اصطناعي لم تكشف اسمها",
+      "url": "https://www.arageek.com/tech/cloudflare-%d8%aa%d9%88%d9%82%d9%91%d8%b9-%d8%b5%d9%81%d9%82%d8%a9-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-8-6-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b9-%d8%b4",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T00:07:34.000Z"
+      "published_at": "2026-12-14T23:07:40.000Z"
     },
     {
-      "title": "جوجل تتيح إنشاء مهارات Gemini في Chrome بالمحادثة وتفعيلها تلقائيًا",
-      "url": "https://arabhardware.net/news/gemini-chrome-skills-automatic-update",
+      "title": "هاتف Armor 35 Pro ينطلق عالميًا بمقياس ليزر وبطارية ضخمة",
+      "url": "https://arabhardware.net/news/ulefone-armor-35-pro-launch",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T16:43:42.000Z"
+      "published_at": "2026-12-14T14:05:00.000Z"
     },
     {
-      "title": "Chapelwaite.. مسلسل رعب قوطي من ستيفن كينغ وأدريان برودي توقف بعد موسم واحد",
-      "url": "https://www.arageek.com/art/chapelwaite-%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%b1%d8%b9%d8%a8-%d9%82%d9%88%d8%b7%d9%8a-%d9%85%d9%86-%d8%b3%d8%aa%d9%8a%d9%81%d9%86-%d9%83%d9%8a%d9%86%d8%ba-%d9%88%d8%a3%d8%af%d8%b1%d9%8a%d8%a7%d9%86",
+      "title": "أليكس كورتزمان يغادر CBS Studios بعد 15 عاماً قاد فيها عالم Star Trek",
+      "url": "https://www.arageek.com/art/%d8%a3%d9%84%d9%8a%d9%83%d8%b3-%d9%83%d9%88%d8%b1%d8%aa%d8%b2%d9%85%d8%a7%d9%86-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-cbs-studios-%d8%a8%d8%b9%d8%af-15-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%82%d8%a7%d8%af",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T00:06:44.000Z"
+      "published_at": "2026-12-14T23:06:12.000Z"
     },
     {
-      "title": "خلل في مدير مهام ويندوز يعرض سرعة المعالج خطأً دون خفض الأداء",
-      "url": "https://arabhardware.net/news/windows-task-manager-cpu-speed-bug",
+      "title": "ثغرة Hotd0g غير مصححة تهدد كل أجهزة آيفون العاملة بـiOS!",
+      "url": "https://arabhardware.net/news/ios-hotd0g-zero-day-unpatched",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T15:01:56.000Z"
+      "published_at": "2026-12-14T13:47:00.000Z"
     },
     {
-      "title": "كيف تشاهد نموذج Mixture of Experts وهو يوزّع الكلمات على خبرائه بأداة MoE Lightup",
-      "url": "https://www.arageek.com/edu/%d9%83%d9%8a%d9%81-%d8%aa%d8%b4%d8%a7%d9%87%d8%af-%d9%86%d9%85%d9%88%d8%b0%d8%ac-mixture-of-experts-%d9%88%d9%87%d9%88-%d9%8a%d9%88%d8%b2%d9%91%d8%b9-%d8%a7%d9%84%d9%83%d9%84%d9%85%d8%a7%d8%aa-%d8%b9",
+      "title": "رحلة إيمان فيلاني مع Ms. Marvel من شاشة Disney+ إلى Avengers: Doomsday",
+      "url": "https://www.arageek.com/art/%d8%b1%d8%ad%d9%84%d8%a9-%d8%a5%d9%8a%d9%85%d8%a7%d9%86-%d9%81%d9%8a%d9%84%d8%a7%d9%86%d9%8a-%d9%85%d8%b9-ms-marvel-%d9%85%d9%86-%d8%b4%d8%a7%d8%b4%d8%a9-disney-%d8%a5%d9%84%d9%89-avengers-doomsday",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T00:06:34.000Z"
+      "published_at": "2026-12-14T22:06:43.000Z"
+    },
+    {
+      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
+      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-14T10:39:15.000Z"
+    },
+    {
+      "title": "Meta تعلن استعادة خدمات Facebook وInstagram وWhatsApp بعد انقطاع لساعات",
+      "url": "https://www.tech-wd.com/wd/2026/12/14/meta-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-facebook-%d9%88instagram-%d9%88whatsapp-%d8%a8%d8%b9%d8%af-%d8%a7%d9%86%d9%82%d8%b7%d8%a7%d8%b9/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-14T18:43:23.000Z"
     },
     {
       "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
@@ -227,13 +245,13 @@
       "published_at": "2026-12-13T06:30:50.000Z"
     },
     {
-      "title": "6 طرق غير متوقعة تجمع بها الشركات والمؤسسات بياناتك… وكيف تحد من ذلك",
-      "url": "https://www.tech-wd.com/wd/2026/12/13/6-%d8%b7%d8%b1%d9%82-%d8%ba%d9%8a%d8%b1-%d9%85%d8%aa%d9%88%d9%82%d8%b9%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-%d8%a8%d9%87%d8%a7-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%a4%d8%b3/",
+      "title": "رئيس Anthropic: لا نملك نماذج ذكاء اصطناعي “خطيرة أو غير متوقعة” لدرجة تمنع طرحها",
+      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%b1%d8%a6%d9%8a%d8%b3-anthropic-%d9%84%d8%a7-%d9%86%d9%85%d9%84%d9%83-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%ae%d8%b7%d9%8a%d8%b1/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T16:04:24.000Z"
+      "published_at": "2026-12-14T18:32:32.000Z"
     },
     {
       "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
@@ -245,31 +263,13 @@
       "published_at": "2026-12-13T03:16:02.000Z"
     },
     {
-      "title": "تسريب: آيفون Air 2 قد يكون الأخير ولا Air 3 في خطط أبل",
-      "url": "https://www.tech-wd.com/wd/2026/12/13/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a2%d9%8a%d9%81%d9%88%d9%86-air-2-%d9%82%d8%af-%d9%8a%d9%83%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%ae%d9%8a%d8%b1-%d9%88%d9%84%d8%a7-air-3-%d9%81%d9%8a-%d8%ae%d8%b7%d8%b7/",
+      "title": "خبر سار لعشاق الألعاب: LineageOS ينضم رسمياً لأجهزة Odin3 Portal وRetroid Pocket Duo",
+      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%ae%d8%a8%d8%b1-%d8%b3%d8%a7%d8%b1-%d9%84%d8%b9%d8%b4%d8%a7%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-lineageos-%d9%8a%d9%86%d8%b6%d9%85-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d8%a3/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T14:54:29.000Z"
-    },
-    {
-      "title": "قفل EZVIZ Y3000FVP Plus يجمع التعرّف على الوجه وأوردة الكف ومراقبة المدخل",
-      "url": "https://aitnews.com/2026/12/12/%d9%82%d9%81%d9%84-%d8%a7%d9%84%d8%aa%d8%b9%d8%b1%d9%81-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%ac%d9%87-%d9%88%d8%a3%d9%88%d8%b1%d8%af%d8%a9-%d8%a7%d9%84%d9%83%d9%81/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-11T23:40:49.000Z"
-    },
-    {
-      "title": "تحديث iOS 27.3 قادم الأسبوع المقبل على الأرجح.. أبرز مزايا آيفون الجديدة",
-      "url": "https://www.tech-wd.com/wd/2026/12/13/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-ios-27-3-%d9%82%d8%a7%d8%af%d9%85-%d8%a7%d9%84%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a3%d8%b1%d8%ac%d8%ad/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-13T14:45:50.000Z"
+      "published_at": "2026-12-14T17:08:22.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 6
     }
   ]
 }
