@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-16T16:34:49.017Z",
+  "generated_at": "2026-12-16T23:41:39.053Z",
   "items": [
     {
-      "title": "Distribution Release: Univention Corporate Server 5.2-8",
-      "url": "https://distrowatch.com/13074",
+      "title": "Distribution Release: CAINE 15.0",
+      "url": "https://distrowatch.com/13075",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T16:34:45.456Z"
+      "published_at": "2026-12-16T23:41:38.410Z"
     },
     {
-      "title": "Local AI Weekly #14: Keep It Local, Keep It Open",
-      "url": "https://feed.itsfoss.com/link/24361/17571233/local-ai-weekly-14",
-      "source": "It's FOSS",
+      "title": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
+      "url": "https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T15:54:14.000Z"
+      "published_at": "2026-12-16T23:31:02.000Z"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T16:00:00.000Z"
+      "published_at": "2026-12-16T22:17:40.000Z"
     },
     {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T15:28:51.000Z"
+      "published_at": "2026-12-16T22:32:21.000Z"
     },
     {
       "title": "Clate 0.7 Beta Released",
@@ -47,49 +47,49 @@
       "published_at": "2026-12-15T09:47:05.000Z"
     },
     {
-      "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
-      "url": "https://relayhttp.com",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-16T16:01:11Z"
+      "published_at": "2026-12-16T23:16:54Z"
     },
     {
-      "title": "BSD Release: FreeBSD 15.2",
-      "url": "https://distrowatch.com/13073",
+      "title": "Distribution Release: Univention Corporate Server 5.2-8",
+      "url": "https://distrowatch.com/13074",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T16:34:45.456Z"
+      "published_at": "2026-12-16T23:41:38.410Z"
     },
     {
-      "title": "[$] Late-bound argument defaults for Python",
-      "url": "https://lwn.net/Articles/1112333/",
-      "source": "LWN",
+      "title": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
+      "url": "https://9to5linux.com/linux-mint-27-adrien-is-now-available-for-download-heres-whats-new",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T15:53:02.000Z"
+      "published_at": "2026-12-16T19:27:57.000Z"
     },
     {
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T12:20:44.000Z"
+      "published_at": "2026-12-16T16:35:00.000Z"
     },
     {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T15:00:10.000Z"
+      "published_at": "2026-12-16T21:37:40.000Z"
     },
     {
       "title": "Kdenlive 26.12.0 released",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-15T07:40:00.000Z"
     },
     {
-      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
+      "url": "https://github.com/Mudb0y/clarus",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-16T15:19:06Z"
+      "published_at": "2026-12-16T22:55:11Z"
     },
     {
       "title": "Ubuntu Summit 26.10 is a wrap. Here&#8217;s to 27.04!",
@@ -119,31 +119,31 @@
       "published_at": "2026-12-16T09:56:33.000Z"
     },
     {
-      "title": "Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project",
-      "url": "https://9to5linux.com/xwayland-26-1-x11-compatibility-layer-for-wayland-released-as-a-standalone-project",
-      "source": "9to5Linux",
+      "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+      "url": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T15:40:56.000Z"
+      "published_at": "2026-12-16T19:14:22.000Z"
     },
     {
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T05:30:37.000Z"
+      "published_at": "2026-12-16T16:00:00.000Z"
     },
     {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T12:54:08.000Z"
+      "published_at": "2026-12-16T19:26:51.000Z"
     },
     {
       "title": "This Week in GNOME: #274 Fancy Statistics",
@@ -164,67 +164,58 @@
       "published_at": "2026-12-16T08:00:00.000Z"
     },
     {
-      "title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
-      "url": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
+      "title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
+      "url": "https://arabhardware.net/news/apple-micron-memory-deal",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T14:06:27.000Z"
+      "published_at": "2026-12-16T22:08:58.000Z"
     },
     {
-      "title": "Apple تضع حداً يومياً لـSiri الذكي وتربط المزيد باشتراكات iCloud+",
-      "url": "https://www.arageek.com/tech/apple-%d8%aa%d8%b6%d8%b9-%d8%ad%d8%af%d8%a7%d9%8b-%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d9%80siri-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-%d9%88%d8%aa%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%85%d8%b2%d9%8a",
+      "title": "OpenAI تحذّر من ذكاء اصطناعي يسلب البشر قدرتهم على الحكم وتدعو لتقدم أبطأ",
+      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b3%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%82%d8%af%d8%b1%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T16:07:15.000Z"
+      "published_at": "2026-12-16T23:07:48.000Z"
     },
     {
-      "title": "لعبة Path of Exile 2 تقترب من مليون لاعب متزامن مع إصدار 1.0",
-      "url": "https://arabhardware.net/news/path-of-exile-2-nearly-1-million-concurrent-players",
+      "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
+      "url": "https://arabhardware.net/news/apple-home-collection-on-sale",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T14:04:20.000Z"
+      "published_at": "2026-12-16T21:08:51.000Z"
     },
     {
-      "title": "Apple TV تجدد Stick لموسم ثالث قبل أن يختتم أوين ويلسون موسمه الثاني",
-      "url": "https://www.arageek.com/art/apple-tv-%d8%aa%d8%ac%d8%af%d8%af-stick-%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%ab%d8%a7%d9%84%d8%ab-%d9%82%d8%a8%d9%84-%d8%a3%d9%86-%d9%8a%d8%ae%d8%aa%d8%aa%d9%85-%d8%a3%d9%88%d9%8a%d9%86-%d9%88%d9%8a",
+      "title": "مسلسل Harry Potter يفتتح عرضه العالمي الأول في لندن وسناب يسرق الأضواء",
+      "url": "https://www.arageek.com/art/%d9%85%d8%b3%d9%84%d8%b3%d9%84-harry-potter-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d8%b9%d8%b1%d8%b6%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%81%d9%8a-%d9%84%d9%86",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T16:05:43.000Z"
+      "published_at": "2026-12-16T23:05:56.000Z"
     },
     {
-      "title": "تفاصيل جديدة عن شريرة The Witcher 4 | بطولة ليدي غاغا",
-      "url": "https://arabhardware.net/news/aurelia-vanderhoff-the-witcher-4-details",
+      "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
+      "url": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T13:45:05.000Z"
+      "published_at": "2026-12-16T20:09:13.000Z"
     },
     {
-      "title": "بعد 14 عاماً من غيابها.. أيقونة YouTube الكلاسيكية تعود إلى هواتف مشتركي Premium",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-14-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%85%d9%86-%d8%ba%d9%8a%d8%a7%d8%a8%d9%87%d8%a7-%d8%a3%d9%8a%d9%82%d9%88%d9%86%d8%a9-youtube-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83",
+      "title": "بعد سقوط بروس واين: الجزء الثاني من Batman: Knightfall يقدّم باتمان جديداً",
+      "url": "https://www.arageek.com/art/%d8%a8%d8%b9%d8%af-%d8%b3%d9%82%d9%88%d8%b7-%d8%a8%d8%b1%d9%88%d8%b3-%d9%88%d8%a7%d9%8a%d9%86-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%85%d9%86-batman-knightfall",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T16:03:22.000Z"
-    },
-    {
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-16T06:16:21.000Z"
+      "published_at": "2026-12-16T22:05:59.000Z"
     },
     {
       "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
@@ -236,15 +227,6 @@
       "published_at": "2026-12-16T15:08:01.000Z"
     },
     {
-      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-16T06:07:36.000Z"
-    },
-    {
       "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
       "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
       "source": "عالم التقنية",
@@ -252,15 +234,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-16T14:30:38.000Z"
-    },
-    {
-      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
-      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-15T13:08:10.000Z"
     },
     {
       "title": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
@@ -395,8 +368,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "أراجيك",
