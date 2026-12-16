@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:48:40.691Z",
+  "generated_at": "2026-12-16T16:34:49.017Z",
   "items": [
     {
       "title": "Distribution Release: Univention Corporate Server 5.2-8",
@@ -8,34 +8,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T01:48:38.813Z"
+      "published_at": "2026-12-16T16:34:45.456Z"
     },
     {
-      "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
-      "url": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
-      "source": "Phoronix",
+      "title": "Local AI Weekly #14: Keep It Local, Keep It Open",
+      "url": "https://feed.itsfoss.com/link/24361/17571233/local-ai-weekly-14",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T01:32:42.000Z"
+      "published_at": "2026-12-16T15:54:14.000Z"
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "source": "Simon Willison",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T23:54:07.000Z"
+      "published_at": "2026-12-16T16:00:00.000Z"
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T20:53:52.000Z"
+      "published_at": "2026-12-16T15:28:51.000Z"
     },
     {
       "title": "Clate 0.7 Beta Released",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-15T09:47:05.000Z"
     },
     {
-      "title": "Google Open Source Blog on the Atmosphere",
-      "url": "https://bsky.app/profile/opensource.google/post/3n4qlehmy4q2s",
+      "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+      "url": "https://relayhttp.com",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-16T01:40:10Z"
+      "published_at": "2026-12-16T16:01:11Z"
     },
     {
       "title": "BSD Release: FreeBSD 15.2",
@@ -62,34 +62,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T01:48:38.813Z"
+      "published_at": "2026-12-16T16:34:45.456Z"
     },
     {
-      "title": "llama.cpp b13358",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
-      "source": "llama.cpp",
+      "title": "[$] Late-bound argument defaults for Python",
+      "url": "https://lwn.net/Articles/1112333/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-15T23:19:42Z"
+      "kind": "post",
+      "published_at": "2026-12-16T15:53:02.000Z"
     },
     {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T22:58:14.000Z"
+      "published_at": "2026-12-16T12:20:44.000Z"
     },
     {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T20:00:03.000Z"
+      "published_at": "2026-12-16T15:00:10.000Z"
     },
     {
       "title": "Kdenlive 26.12.0 released",
@@ -101,121 +101,157 @@
       "published_at": "2026-12-15T07:40:00.000Z"
     },
     {
-      "title": "Open Source GPT Skydive",
-      "url": "https://github.com/castor639/airglide",
+      "title": "Opensky – The best open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-16T01:15:52Z"
+      "published_at": "2026-12-16T15:19:06Z"
     },
     {
-      "title": "Monthly News – November 2026",
-      "url": "https://blog.linuxmint.com/?p=5126",
-      "source": "Linux Mint",
+      "title": "Ubuntu Summit 26.10 is a wrap. Here&#8217;s to 27.04!",
+      "url": "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04",
+      "source": "Ubuntu",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-11T09:36:10.000Z"
+      "published_at": "2026-12-16T09:56:33.000Z"
     },
     {
-      "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
-      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
-      "source": "Phoronix",
+      "title": "Xwayland 26.1 X11 Compatibility Layer for Wayland Released as a Standalone Project",
+      "url": "https://9to5linux.com/xwayland-26-1-x11-compatibility-layer-for-wayland-released-as-a-standalone-project",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T21:11:31.000Z"
+      "published_at": "2026-12-16T15:40:56.000Z"
     },
     {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T18:00:53.000Z"
+      "published_at": "2026-12-16T05:30:37.000Z"
     },
     {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T16:22:43.000Z"
+      "published_at": "2026-12-16T12:54:08.000Z"
     },
     {
-      "title": "Justin Wheeler: Copr, explained: the sandbox where Fedora packaging starts",
-      "url": "https://jwheel.org/blog/2026/11/fedora-copr-intro/",
+      "title": "This Week in GNOME: #274 Fancy Statistics",
+      "url": "https://thisweek.gnome.org/posts/2026/11/twig-274/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-10T08:00:00.000Z"
+      "published_at": "2026-11-13T20:22:41.000Z"
     },
     {
-      "title": "Introducing ipacta: A Lightweight Python Certificate Authority for FreeIPA",
-      "url": "https://fedoramagazine.org/introducing-ipacta-a-lightweight-python-certificate-authority-for-freeipa/",
+      "title": "Stay logged in to Fedora from KDE Plasma with kaccounts-fedora",
+      "url": "https://fedoramagazine.org/stay-logged-in-to-fedora-from-kde-plasma-with-kaccounts-fedora/",
       "source": "Fedora",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-11T08:00:00.000Z"
+      "published_at": "2026-12-16T08:00:00.000Z"
     },
     {
-      "title": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
-      "url": "https://arabhardware.net/news/perplexity-35b-valuation-nvidia",
+      "title": "تحديث iOS 27.3 يعيد ثغرة تسريب عنوان IP رغم تفعيل Private Relay",
+      "url": "https://arabhardware.net/news/icloud-private-relay-ip-leak",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-15T23:48:35.000Z"
+      "published_at": "2026-12-16T14:06:27.000Z"
     },
     {
-      "title": "شريحة OpenAI الخاصة تتفوق على Nvidia في اختبار الوكلاء الذكية بكفاءة تصل إلى 17 ضعفاً",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-openai-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-nvidia-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d9%88",
+      "title": "Apple تضع حداً يومياً لـSiri الذكي وتربط المزيد باشتراكات iCloud+",
+      "url": "https://www.arageek.com/tech/apple-%d8%aa%d8%b6%d8%b9-%d8%ad%d8%af%d8%a7%d9%8b-%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d9%80siri-%d8%a7%d9%84%d8%b0%d9%83%d9%8a-%d9%88%d8%aa%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%85%d8%b2%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T00:06:50.000Z"
+      "published_at": "2026-12-16T16:07:15.000Z"
     },
     {
-      "title": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
-      "url": "https://arabhardware.net/news/xbox-disc-to-digital-bandai-namco",
+      "title": "لعبة Path of Exile 2 تقترب من مليون لاعب متزامن مع إصدار 1.0",
+      "url": "https://arabhardware.net/news/path-of-exile-2-nearly-1-million-concurrent-players",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-15T22:48:36.000Z"
+      "published_at": "2026-12-16T14:04:20.000Z"
     },
     {
-      "title": "مفارقة صانع الأقفال: لماذا يبدو عمل الخبير أقل قيمة كلما أتقنه؟",
-      "url": "https://www.arageek.com/edu/%d9%85%d9%81%d8%a7%d8%b1%d9%82%d8%a9-%d8%b5%d8%a7%d9%86%d8%b9-%d8%a7%d9%84%d8%a3%d9%82%d9%81%d8%a7%d9%84-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%a8%d8%af%d9%88-%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%ae",
+      "title": "Apple TV تجدد Stick لموسم ثالث قبل أن يختتم أوين ويلسون موسمه الثاني",
+      "url": "https://www.arageek.com/art/apple-tv-%d8%aa%d8%ac%d8%af%d8%af-stick-%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%ab%d8%a7%d9%84%d8%ab-%d9%82%d8%a8%d9%84-%d8%a3%d9%86-%d9%8a%d8%ae%d8%aa%d8%aa%d9%85-%d8%a3%d9%88%d9%8a%d9%86-%d9%88%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T00:06:37.000Z"
+      "published_at": "2026-12-16T16:05:43.000Z"
     },
     {
-      "title": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
-      "url": "https://arabhardware.net/news/syria-starlink-license",
+      "title": "تفاصيل جديدة عن شريرة The Witcher 4 | بطولة ليدي غاغا",
+      "url": "https://arabhardware.net/news/aurelia-vanderhoff-the-witcher-4-details",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-15T21:55:38.000Z"
+      "published_at": "2026-12-16T13:45:05.000Z"
     },
     {
-      "title": "القوائم القصيرة لأوسكار 2027: The Odyssey يتصدر وSpider-Man وWildwood يدخلان السباق",
-      "url": "https://www.arageek.com/art/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%a3%d9%88%d8%b3%d9%83%d8%a7%d8%b1-2027-the-odyssey-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d9%88spider-man",
+      "title": "بعد 14 عاماً من غيابها.. أيقونة YouTube الكلاسيكية تعود إلى هواتف مشتركي Premium",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-14-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%85%d9%86-%d8%ba%d9%8a%d8%a7%d8%a8%d9%87%d8%a7-%d8%a3%d9%8a%d9%82%d9%88%d9%86%d8%a9-youtube-%d8%a7%d9%84%d9%83%d9%84%d8%a7%d8%b3%d9%8a%d9%83",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T00:05:54.000Z"
+      "published_at": "2026-12-16T16:03:22.000Z"
+    },
+    {
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T06:16:21.000Z"
+    },
+    {
+      "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
+      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-redmi-pad-3-%d8%b4%d8%a7%d8%b4%d8%a9-11-%d8%a8%d9%88%d8%b5%d8%a9-2-5k-%d9%88%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T15:08:01.000Z"
+    },
+    {
+      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
+      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T06:07:36.000Z"
+    },
+    {
+      "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
+      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T14:30:38.000Z"
     },
     {
       "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
@@ -227,49 +263,13 @@
       "published_at": "2026-12-15T13:08:10.000Z"
     },
     {
-      "title": "Google Gemini يحصل على قدرات وكيل ذكي لإجراء المهام الصعبة على آيفون",
-      "url": "https://www.tech-wd.com/wd/2026/12/15/google-gemini-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d9%8a-%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%87%d8%a7/",
+      "title": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
+      "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b3%d9%84%d8%b3%d9%84%d8%a9-redmi-note-18-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d9%85%d8%b9-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-%d8%b6%d8%ae%d9%85/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-15T09:52:19.000Z"
-    },
-    {
-      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
-      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-15T08:57:53.000Z"
-    },
-    {
-      "title": "Claude يتيح إنشاء ويدجت مخصصة للآيفون والآيباد بالأوامر النصية",
-      "url": "https://www.tech-wd.com/wd/2026/12/15/claude-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d9%88%d9%8a%d8%af%d8%ac%d8%aa-%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d9%84%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d9%88%d8%a7%d9%84%d8%a2%d9%8a/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-15T09:47:50.000Z"
-    },
-    {
-      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
-      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-15T06:33:58.000Z"
-    },
-    {
-      "title": "OpenAI تطلق Skydive: ذكاء اصطناعي ينفذ أوامرك فورياً على الماك",
-      "url": "https://www.tech-wd.com/wd/2026/12/15/openai-%d8%aa%d8%b7%d9%84%d9%82-skydive-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%88%d8%a7%d9%85%d8%b1%d9%83-%d9%81%d9%88%d8%b1%d9%8a/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-15T09:42:59.000Z"
+      "published_at": "2026-12-16T14:16:12.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ]
 }
