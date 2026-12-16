@@ -1,113 +1,113 @@
 {
-  "generated_at": "2026-12-15T00:07:27.987Z",
+  "generated_at": "2026-12-16T01:48:40.691Z",
   "items": [
     {
-      "title": "DistroWatch Weekly, Issue 1203",
-      "url": "https://distrowatch.com/13072",
+      "title": "Distribution Release: Univention Corporate Server 5.2-8",
+      "url": "https://distrowatch.com/13074",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T00:07:19.462Z"
+      "published_at": "2026-12-16T01:48:38.813Z"
     },
     {
-      "title": "llama.cpp b13298",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
-      "source": "llama.cpp",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-14T23:58:06Z"
-    },
-    {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-14T23:52:55.000Z"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "source": "BleepingComputer",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-14T21:56:54.000Z"
-    },
-    {
-      "title": "GCVE support in AppStream",
-      "url": "https://blog.tenstral.net/2026/12/gcve-support-in-appstream.html",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-14T11:38:00.000Z"
-    },
-    {
-      "title": "Released Lanemu 0.14.2 – Open-source alternative to Hamachi, Zero-tier, Radmin",
-      "url": "https://gitlab.com/Monsterovich/lanemu/-/releases/0.14.2",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-14T23:16:28Z"
-    },
-    {
-      "title": "Distribution Release: Lightwhale 3.1.0",
-      "url": "https://distrowatch.com/13071",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-15T00:07:19.462Z"
-    },
-    {
-      "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
-      "url": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+      "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
+      "url": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T21:56:02.000Z"
+      "published_at": "2026-12-16T01:32:42.000Z"
     },
     {
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T23:01:10.000Z"
+      "published_at": "2026-12-15T23:54:07.000Z"
     },
     {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T20:59:49.000Z"
+      "published_at": "2026-12-15T20:53:52.000Z"
     },
     {
-      "title": "Daily Driving KDE Linux",
-      "url": "https://blog.broulik.de/2026/12/daily-driving-kde-linux/",
+      "title": "Clate 0.7 Beta Released",
+      "url": "https://www.qt.io/blog/clate-0.7-beta-released",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T10:35:06.000Z"
+      "published_at": "2026-12-15T09:47:05.000Z"
     },
     {
-      "title": "Era – An open-source atlas for longevity research",
-      "url": "https://github.com/Vera-Genetics/ERA",
+      "title": "Google Open Source Blog on the Atmosphere",
+      "url": "https://bsky.app/profile/opensource.google/post/3n4qlehmy4q2s",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-14T22:32:09Z"
+      "published_at": "2026-12-16T01:40:10Z"
+    },
+    {
+      "title": "BSD Release: FreeBSD 15.2",
+      "url": "https://distrowatch.com/13073",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-16T01:48:38.813Z"
+    },
+    {
+      "title": "llama.cpp b13358",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+      "source": "llama.cpp",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "release",
+      "published_at": "2026-12-15T23:19:42Z"
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-15T22:58:14.000Z"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-15T20:00:03.000Z"
+    },
+    {
+      "title": "Kdenlive 26.12.0 released",
+      "url": "https://kdenlive.org/news/releases/26.12.0/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-15T07:40:00.000Z"
+    },
+    {
+      "title": "Open Source GPT Skydive",
+      "url": "https://github.com/castor639/airglide",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-16T01:15:52Z"
     },
     {
       "title": "Monthly News – November 2026",
@@ -119,40 +119,40 @@
       "published_at": "2026-12-11T09:36:10.000Z"
     },
     {
-      "title": "Ollama v0.40.23-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-      "source": "Ollama",
+      "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
+      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-14T20:48:44Z"
+      "kind": "post",
+      "published_at": "2026-12-15T21:11:31.000Z"
     },
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T21:49:44.000Z"
+      "published_at": "2026-12-15T18:00:53.000Z"
     },
     {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-14T17:01:55.000Z"
+      "published_at": "2026-12-15T16:22:43.000Z"
     },
     {
-      "title": "Luis Villa: How San Francisco's Republican voters voted on November 3, 2026",
-      "url": "https://lu.is/2026/11/sf-gop-voters/",
+      "title": "Justin Wheeler: Copr, explained: the sandbox where Fedora packaging starts",
+      "url": "https://jwheel.org/blog/2026/11/fedora-copr-intro/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-09T00:00:00.000Z"
+      "published_at": "2026-11-10T08:00:00.000Z"
     },
     {
       "title": "Introducing ipacta: A Lightweight Python Certificate Authority for FreeIPA",
@@ -164,112 +164,112 @@
       "published_at": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "عشرون عامًا على iPhone: آبل تستعد لإطلاق أجهزة جديدة في 2027",
-      "url": "https://arabhardware.net/news/apple-2027-iphones-smart-glasses",
+      "title": "Perplexity تغلق جولة تمويلية عند تقييم 35 مليار دولار بدعم من NVIDIA",
+      "url": "https://arabhardware.net/news/perplexity-35b-valuation-nvidia",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T14:25:15.000Z"
+      "published_at": "2026-12-15T23:48:35.000Z"
     },
     {
-      "title": "Cloudflare توقّع صفقة بأكثر من 8.6 مليار دولار مع شركة ذكاء اصطناعي لم تكشف اسمها",
-      "url": "https://www.arageek.com/tech/cloudflare-%d8%aa%d9%88%d9%82%d9%91%d8%b9-%d8%b5%d9%81%d9%82%d8%a9-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-8-6-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%85%d8%b9-%d8%b4",
+      "title": "شريحة OpenAI الخاصة تتفوق على Nvidia في اختبار الوكلاء الذكية بكفاءة تصل إلى 17 ضعفاً",
+      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-openai-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-nvidia-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d9%88",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T23:07:40.000Z"
+      "published_at": "2026-12-16T00:06:50.000Z"
     },
     {
-      "title": "هاتف Armor 35 Pro ينطلق عالميًا بمقياس ليزر وبطارية ضخمة",
-      "url": "https://arabhardware.net/news/ulefone-armor-35-pro-launch",
+      "title": "Xbox تضيف Elden Ring وسلسلة Dark Souls إلى ميزة Disc-to-Digital!",
+      "url": "https://arabhardware.net/news/xbox-disc-to-digital-bandai-namco",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T14:05:00.000Z"
+      "published_at": "2026-12-15T22:48:36.000Z"
     },
     {
-      "title": "أليكس كورتزمان يغادر CBS Studios بعد 15 عاماً قاد فيها عالم Star Trek",
-      "url": "https://www.arageek.com/art/%d8%a3%d9%84%d9%8a%d9%83%d8%b3-%d9%83%d9%88%d8%b1%d8%aa%d8%b2%d9%85%d8%a7%d9%86-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-cbs-studios-%d8%a8%d8%b9%d8%af-15-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d9%82%d8%a7%d8%af",
+      "title": "مفارقة صانع الأقفال: لماذا يبدو عمل الخبير أقل قيمة كلما أتقنه؟",
+      "url": "https://www.arageek.com/edu/%d9%85%d9%81%d8%a7%d8%b1%d9%82%d8%a9-%d8%b5%d8%a7%d9%86%d8%b9-%d8%a7%d9%84%d8%a3%d9%82%d9%81%d8%a7%d9%84-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%a8%d8%af%d9%88-%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d8%ae",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T23:06:12.000Z"
+      "published_at": "2026-12-16T00:06:37.000Z"
     },
     {
-      "title": "ثغرة Hotd0g غير مصححة تهدد كل أجهزة آيفون العاملة بـiOS!",
-      "url": "https://arabhardware.net/news/ios-hotd0g-zero-day-unpatched",
+      "title": "سوريا تمنح SpaceX ترخيص ستارلينك | الشركات أولًا والأفراد بعد عام",
+      "url": "https://arabhardware.net/news/syria-starlink-license",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T13:47:00.000Z"
+      "published_at": "2026-12-15T21:55:38.000Z"
     },
     {
-      "title": "رحلة إيمان فيلاني مع Ms. Marvel من شاشة Disney+ إلى Avengers: Doomsday",
-      "url": "https://www.arageek.com/art/%d8%b1%d8%ad%d9%84%d8%a9-%d8%a5%d9%8a%d9%85%d8%a7%d9%86-%d9%81%d9%8a%d9%84%d8%a7%d9%86%d9%8a-%d9%85%d8%b9-ms-marvel-%d9%85%d9%86-%d8%b4%d8%a7%d8%b4%d8%a9-disney-%d8%a5%d9%84%d9%89-avengers-doomsday",
+      "title": "القوائم القصيرة لأوسكار 2027: The Odyssey يتصدر وSpider-Man وWildwood يدخلان السباق",
+      "url": "https://www.arageek.com/art/%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d9%82%d8%b5%d9%8a%d8%b1%d8%a9-%d9%84%d8%a3%d9%88%d8%b3%d9%83%d8%a7%d8%b1-2027-the-odyssey-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d9%88spider-man",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T22:06:43.000Z"
+      "published_at": "2026-12-16T00:05:54.000Z"
     },
     {
-      "title": "ArabyAds تتيح إدارة إعلانات ChatGPT للعلامات التجارية",
-      "url": "https://aitnews.com/2026/12/14/%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
+      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T10:39:15.000Z"
+      "published_at": "2026-12-15T13:08:10.000Z"
     },
     {
-      "title": "Meta تعلن استعادة خدمات Facebook وInstagram وWhatsApp بعد انقطاع لساعات",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/meta-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-facebook-%d9%88instagram-%d9%88whatsapp-%d8%a8%d8%b9%d8%af-%d8%a7%d9%86%d9%82%d8%b7%d8%a7%d8%b9/",
+      "title": "Google Gemini يحصل على قدرات وكيل ذكي لإجراء المهام الصعبة على آيفون",
+      "url": "https://www.tech-wd.com/wd/2026/12/15/google-gemini-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d9%88%d9%83%d9%8a%d9%84-%d8%b0%d9%83%d9%8a-%d9%84%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%87%d8%a7/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T18:43:23.000Z"
+      "published_at": "2026-12-15T09:52:19.000Z"
     },
     {
-      "title": "كل ما تود معرفته عن GPT‑6.3 Astra: القدرات والأسعار والقيود",
-      "url": "https://aitnews.com/2026/12/13/gpt-63-astra-guide/",
+      "title": "تقرير تيك توك 2027 يرصد ثلاثة اتجاهات للمحتوى والتسويق",
+      "url": "https://aitnews.com/2026/12/15/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%aa%d9%8a%d9%83-%d8%aa%d9%88%d9%83-2027-%d8%a7%d9%84%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%88%d8%a7%d9%84%d8%aa%d8%b3%d9%88%d9%8a%d9%82/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T06:30:50.000Z"
+      "published_at": "2026-12-15T08:57:53.000Z"
     },
     {
-      "title": "رئيس Anthropic: لا نملك نماذج ذكاء اصطناعي “خطيرة أو غير متوقعة” لدرجة تمنع طرحها",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%b1%d8%a6%d9%8a%d8%b3-anthropic-%d9%84%d8%a7-%d9%86%d9%85%d9%84%d9%83-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%ae%d8%b7%d9%8a%d8%b1/",
+      "title": "Claude يتيح إنشاء ويدجت مخصصة للآيفون والآيباد بالأوامر النصية",
+      "url": "https://www.tech-wd.com/wd/2026/12/15/claude-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a5%d9%86%d8%b4%d8%a7%d8%a1-%d9%88%d9%8a%d8%af%d8%ac%d8%aa-%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d9%84%d8%a2%d9%8a%d9%81%d9%88%d9%86-%d9%88%d8%a7%d9%84%d8%a2%d9%8a/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T18:32:32.000Z"
+      "published_at": "2026-12-15T09:47:50.000Z"
     },
     {
-      "title": "كلاودفلير تستبدل أكثر من 100 مليون شهادة أمان بحلول يناير 2027",
-      "url": "https://aitnews.com/2026/12/13/cloudflare-certificate-upgrade/",
+      "title": "اتفاقية ثلاثية في الأردن لبناء بنية بيانات لتدريب الروبوتات",
+      "url": "https://aitnews.com/2026/12/15/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-13T03:16:02.000Z"
+      "published_at": "2026-12-15T06:33:58.000Z"
     },
     {
-      "title": "خبر سار لعشاق الألعاب: LineageOS ينضم رسمياً لأجهزة Odin3 Portal وRetroid Pocket Duo",
-      "url": "https://www.tech-wd.com/wd/2026/12/14/%d8%ae%d8%a8%d8%b1-%d8%b3%d8%a7%d8%b1-%d9%84%d8%b9%d8%b4%d8%a7%d9%82-%d8%a7%d9%84%d8%a3%d9%84%d8%b9%d8%a7%d8%a8-lineageos-%d9%8a%d9%86%d8%b6%d9%85-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d9%84%d8%a3/",
+      "title": "OpenAI تطلق Skydive: ذكاء اصطناعي ينفذ أوامرك فورياً على الماك",
+      "url": "https://www.tech-wd.com/wd/2026/12/15/openai-%d8%aa%d8%b7%d9%84%d9%82-skydive-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%86%d9%81%d8%b0-%d8%a3%d9%88%d8%a7%d9%85%d8%b1%d9%83-%d9%81%d9%88%d8%b1%d9%8a/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-14T17:08:22.000Z"
+      "published_at": "2026-12-15T09:42:59.000Z"
     }
   ],
   "sources": [
