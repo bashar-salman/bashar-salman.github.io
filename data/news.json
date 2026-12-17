@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:11:21.273Z",
+  "generated_at": "2026-12-17T12:12:51.022Z",
   "items": [
     {
       "title": "Distribution Release: CAINE 15.0",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T04:11:13.717Z"
+      "published_at": "2026-12-17T12:12:49.435Z"
     },
     {
-      "title": "llama.cpp b13407",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
+      "title": "llama.cpp b13415",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-17T03:55:05Z"
+      "published_at": "2026-12-17T12:11:59Z"
     },
     {
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -29,31 +29,31 @@
       "published_at": "2026-12-16T23:54:15.000Z"
     },
     {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T01:34:34.000Z"
+      "published_at": "2026-12-17T11:19:46.000Z"
     },
     {
-      "title": "Two Recent Apps: kwBookTrack and Gather",
-      "url": "https://tellico-project.org/kwbooktrack-and-gather/",
+      "title": "Figma to Qt 1.2: Set up once, connect design everywhere",
+      "url": "https://www.qt.io/blog/figma-to-qt-1.2-set-up-once-connect-design-everywhere",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T01:10:08.000Z"
+      "published_at": "2026-12-17T07:32:53.000Z"
     },
     {
-      "title": "Show HN: Rebrab – A free, open-source menu bar manager for Mac",
-      "url": "https://rebrab.app/",
+      "title": "Show HN: New Day – open-source ERP built for AI agents, deterministic ledger",
+      "url": "https://github.com/integrated-ee/newday-erp",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-17T03:53:04Z"
+      "published_at": "2026-12-17T11:30:25Z"
     },
     {
       "title": "Distribution Release: Univention Corporate Server 5.2-8",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T04:11:13.717Z"
+      "published_at": "2026-12-17T12:12:49.435Z"
     },
     {
-      "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
-      "source": "Phoronix",
+      "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
+      "url": "https://9to5linux.com/debian-based-bunsenlabs-carbon-2-released-with-out-of-the-box-wayland-support",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T01:58:21.000Z"
+      "published_at": "2026-12-17T11:48:43.000Z"
     },
     {
       "title": "xkcd 3338: Internet Friends",
@@ -83,49 +83,49 @@
       "published_at": "2026-12-16T22:17:40.000Z"
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T22:32:21.000Z"
+      "published_at": "2026-12-17T10:00:00.000Z"
     },
     {
-      "title": "Clate 0.7 Beta Released",
-      "url": "https://www.qt.io/blog/clate-0.7-beta-released",
+      "title": "Two Recent Apps: kwBookTrack and Gather",
+      "url": "https://tellico-project.org/kwbooktrack-and-gather/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-15T09:47:05.000Z"
+      "published_at": "2026-12-17T01:10:08.000Z"
     },
     {
-      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-      "url": "https://collectivvsa.com/",
+      "title": "Show HN: DropDM – Open-Source Instagram DM Automation on Cloudflare Workers",
+      "url": "https://github.com/hasanyahsitr/dropdm",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-17T01:06:30Z"
+      "published_at": "2026-12-17T10:51:55Z"
     },
     {
-      "title": "Ubuntu Summit 26.10 is a wrap. Here&#8217;s to 27.04!",
-      "url": "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04",
+      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
+      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
       "source": "Ubuntu",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T09:56:33.000Z"
+      "published_at": "2026-12-17T07:57:26.000Z"
     },
     {
-      "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
-      "url": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T00:33:41.000Z"
+      "published_at": "2026-12-17T11:21:08.000Z"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -137,94 +137,94 @@
       "published_at": "2026-12-16T16:00:00.000Z"
     },
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T19:26:51.000Z"
+      "published_at": "2026-12-17T08:47:35.000Z"
     },
     {
-      "title": "This Week in GNOME: #274 Fancy Statistics",
-      "url": "https://thisweek.gnome.org/posts/2026/11/twig-274/",
+      "title": "Sam Thursfield: 16th November 2026",
+      "url": "https://samthursfield.wordpress.com/2026/11/16/16th-november-2026/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-13T20:22:41.000Z"
+      "published_at": "2026-11-16T12:17:54.000Z"
     },
     {
-      "title": "Stay logged in to Fedora from KDE Plasma with kaccounts-fedora",
-      "url": "https://fedoramagazine.org/stay-logged-in-to-fedora-from-kde-plasma-with-kaccounts-fedora/",
-      "source": "Fedora",
+      "title": "Ubuntu Summit 26.10 is a wrap. Here&#8217;s to 27.04!",
+      "url": "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04",
+      "source": "Ubuntu",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T08:00:00.000Z"
+      "published_at": "2026-12-16T09:56:33.000Z"
     },
     {
-      "title": "آبل تشتري ذاكرة LPDDR5X من Micron | 8.5 مليار دولار لمودم الجيل الخامس",
-      "url": "https://arabhardware.net/news/apple-micron-memory-deal",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-16T22:08:58.000Z"
-    },
-    {
-      "title": "Meta تفرض ميزانيات شهرية للذكاء الاصطناعي على موظفيها بدءاً من يناير",
-      "url": "https://www.arageek.com/tech/meta-%d8%aa%d9%81%d8%b1%d8%b6-%d9%85%d9%8a%d8%b2%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d8%b4%d9%87%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T00:08:18.000Z"
-    },
-    {
-      "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
-      "url": "https://arabhardware.net/news/apple-home-collection-on-sale",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-16T21:08:51.000Z"
-    },
-    {
-      "title": "Llama أم Qwen أم Phi-3؟ تجربة عملية لتصنيف النصوص بنماذج ذكاء اصطناعي مجانية على حاسوبك",
-      "url": "https://www.arageek.com/edu/llama-%d8%a3%d9%85-qwen-%d8%a3%d9%85-phi-3%d8%9f-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d9%84%d8%aa%d8%b5%d9%86%d9%8a%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d9%88%d8%b5-%d8%a8%d9%86",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T00:06:34.000Z"
-    },
-    {
-      "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
-      "url": "https://arabhardware.net/news/pif-savvy-entertainment-ea",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-16T20:09:13.000Z"
-    },
-    {
-      "title": "صنّاع Cobra Kai يكتبون فيلم BadAsstronauts لـParamount وجوش هيلد يخرجه",
-      "url": "https://www.arageek.com/art/%d8%b5%d9%86%d9%91%d8%a7%d8%b9-cobra-kai-%d9%8a%d9%83%d8%aa%d8%a8%d9%88%d9%86-%d9%81%d9%8a%d9%84%d9%85-badasstronauts-%d9%84%d9%80paramount-%d9%88%d8%ac%d9%88%d8%b4-%d9%87%d9%8a%d9%84%d8%af-%d9%8a",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T00:05:35.000Z"
-    },
-    {
-      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
-      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
+      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
+      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T06:16:21.000Z"
+      "published_at": "2026-12-17T11:56:51.000Z"
+    },
+    {
+      "title": "غرامة أوروبية قياسية على TikTok بسبب تصميمها الإدماني: 1.91 مليار يورو",
+      "url": "https://www.arageek.com/tech/%d8%ba%d8%b1%d8%a7%d9%85%d8%a9-%d8%a3%d9%88%d8%b1%d9%88%d8%a8%d9%8a%d8%a9-%d9%82%d9%8a%d8%a7%d8%b3%d9%8a%d8%a9-%d8%b9%d9%84%d9%89-tiktok-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%aa%d8%b5%d9%85%d9%8a%d9%85%d9%87",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T12:08:23.000Z"
+    },
+    {
+      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
+      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T11:01:50.000Z"
+    },
+    {
+      "title": "The Odyssey يتصدر ترشيحات جوائز دائرة نقاد لندن السينمائية بسبعة ترشيحات",
+      "url": "https://www.arageek.com/art/the-odyssey-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d8%aa%d8%b1%d8%b4%d9%8a%d8%ad%d8%a7%d8%aa-%d8%ac%d9%88%d8%a7%d8%a6%d8%b2-%d8%af%d8%a7%d8%a6%d8%b1%d8%a9-%d9%86%d9%82%d8%a7%d8%af-%d9%84%d9%86%d8%af%d9%86",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T12:06:08.000Z"
+    },
+    {
+      "title": "خزنة تستكمل تمويلًا يصل إلى 4.9 مليارات درهم لتطوير مراكز البيانات في الإمارات",
+      "url": "https://aitnews.com/2026/12/17/%d8%ae%d8%b2%d9%86%d8%a9-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T10:52:05.000Z"
+    },
+    {
+      "title": "Gmail على الويب يوقف استقبال بريد Outlook وYahoo بدءاً من يناير 2027",
+      "url": "https://www.arageek.com/tech/gmail-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d9%88%d9%8a%d8%a8-%d9%8a%d9%88%d9%82%d9%81-%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d8%a8%d8%b1%d9%8a%d8%af-outlook-%d9%88yahoo-%d8%a8%d8%af%d8%a1%d8%a7%d9%8b",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T12:03:42.000Z"
+    },
+    {
+      "title": "سامسونج ترفع استثمارها في تكساس بما يصل إلى 133 مليار دولار للرقائق!",
+      "url": "https://arabhardware.net/news/samsung-texas-133-billion",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T09:42:10.000Z"
     },
     {
       "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
@@ -236,13 +236,13 @@
       "published_at": "2026-12-16T15:08:01.000Z"
     },
     {
-      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
-      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
-      "source": "البوابة التقنية",
+      "title": "ميتا تطلق Muse Video 2 وMuse Image 2 بمقاطع 30 ثانية وصوت متزامن",
+      "url": "https://arabhardware.net/news/meta-muse-video-2-image-2",
+      "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T06:07:36.000Z"
+      "published_at": "2026-12-17T09:39:57.000Z"
     },
     {
       "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
@@ -254,13 +254,13 @@
       "published_at": "2026-12-16T14:30:38.000Z"
     },
     {
-      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
-      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
-      "source": "البوابة التقنية",
+      "title": "جوجل تطلق Gemini Titanium | نموذج مخصص بالكامل للأمن السيبراني",
+      "url": "https://arabhardware.net/news/gemini-titanium-cyber-defense",
+      "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-15T13:08:10.000Z"
+      "published_at": "2026-12-17T09:34:39.000Z"
     },
     {
       "title": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 8
     }
   ]
 }
