@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:41:39.053Z",
+  "generated_at": "2026-12-17T04:11:21.273Z",
   "items": [
     {
       "title": "Distribution Release: CAINE 15.0",
@@ -8,16 +8,70 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T23:41:38.410Z"
+      "published_at": "2026-12-17T04:11:13.717Z"
     },
     {
-      "title": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
-      "url": "https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes",
-      "source": "9to5Linux",
+      "title": "llama.cpp b13407",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
+      "source": "llama.cpp",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "release",
+      "published_at": "2026-12-17T03:55:05Z"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-16T23:54:15.000Z"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-17T01:34:34.000Z"
+    },
+    {
+      "title": "Two Recent Apps: kwBookTrack and Gather",
+      "url": "https://tellico-project.org/kwbooktrack-and-gather/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-17T01:10:08.000Z"
+    },
+    {
+      "title": "Show HN: Rebrab – A free, open-source menu bar manager for Mac",
+      "url": "https://rebrab.app/",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-17T03:53:04Z"
+    },
+    {
+      "title": "Distribution Release: Univention Corporate Server 5.2-8",
+      "url": "https://distrowatch.com/13074",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-17T04:11:13.717Z"
+    },
+    {
+      "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T23:31:02.000Z"
+      "published_at": "2026-12-17T01:58:21.000Z"
     },
     {
       "title": "xkcd 3338: Internet Friends",
@@ -47,67 +101,13 @@
       "published_at": "2026-12-15T09:47:05.000Z"
     },
     {
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "url": "https://collectivvsa.com/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-16T23:16:54Z"
-    },
-    {
-      "title": "Distribution Release: Univention Corporate Server 5.2-8",
-      "url": "https://distrowatch.com/13074",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-16T23:41:38.410Z"
-    },
-    {
-      "title": "Linux Mint 27 “Adrien” Is Now Available for Download, Here’s What’s New",
-      "url": "https://9to5linux.com/linux-mint-27-adrien-is-now-available-for-download-heres-whats-new",
-      "source": "9to5Linux",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-16T19:27:57.000Z"
-    },
-    {
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-16T16:35:00.000Z"
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-16T21:37:40.000Z"
-    },
-    {
-      "title": "Kdenlive 26.12.0 released",
-      "url": "https://kdenlive.org/news/releases/26.12.0/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-15T07:40:00.000Z"
-    },
-    {
-      "title": "Show HN: An open-source speech synthesizer that sounds like IBM TTS / Eloquence",
-      "url": "https://github.com/Mudb0y/clarus",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-16T22:55:11Z"
+      "published_at": "2026-12-17T01:06:30Z"
     },
     {
       "title": "Ubuntu Summit 26.10 is a wrap. Here&#8217;s to 27.04!",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-16T09:56:33.000Z"
     },
     {
-      "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
-      "url": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+      "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
+      "url": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-16T19:14:22.000Z"
+      "published_at": "2026-12-17T00:33:41.000Z"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -173,13 +173,13 @@
       "published_at": "2026-12-16T22:08:58.000Z"
     },
     {
-      "title": "OpenAI تحذّر من ذكاء اصطناعي يسلب البشر قدرتهم على الحكم وتدعو لتقدم أبطأ",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%ad%d8%b0%d9%91%d8%b1-%d9%85%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%b3%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b4%d8%b1-%d9%82%d8%af%d8%b1%d8%aa",
+      "title": "Meta تفرض ميزانيات شهرية للذكاء الاصطناعي على موظفيها بدءاً من يناير",
+      "url": "https://www.arageek.com/tech/meta-%d8%aa%d9%81%d8%b1%d8%b6-%d9%85%d9%8a%d8%b2%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d8%b4%d9%87%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T23:07:48.000Z"
+      "published_at": "2026-12-17T00:08:18.000Z"
     },
     {
       "title": "آبل تطرح ملحقات Apple Home Collection بأسعار تبدأ من 39.95 دولار",
@@ -191,13 +191,13 @@
       "published_at": "2026-12-16T21:08:51.000Z"
     },
     {
-      "title": "مسلسل Harry Potter يفتتح عرضه العالمي الأول في لندن وسناب يسرق الأضواء",
-      "url": "https://www.arageek.com/art/%d9%85%d8%b3%d9%84%d8%b3%d9%84-harry-potter-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d8%b9%d8%b1%d8%b6%d9%87-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85%d9%8a-%d8%a7%d9%84%d8%a3%d9%88%d9%84-%d9%81%d9%8a-%d9%84%d9%86",
+      "title": "Llama أم Qwen أم Phi-3؟ تجربة عملية لتصنيف النصوص بنماذج ذكاء اصطناعي مجانية على حاسوبك",
+      "url": "https://www.arageek.com/edu/llama-%d8%a3%d9%85-qwen-%d8%a3%d9%85-phi-3%d8%9f-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-%d9%84%d8%aa%d8%b5%d9%86%d9%8a%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d9%88%d8%b5-%d8%a8%d9%86",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T23:05:56.000Z"
+      "published_at": "2026-12-17T00:06:34.000Z"
     },
     {
       "title": "صندوق الاستثمارات العامة يطلق Savvy Entertainment ويخطط لضم EA إليها",
@@ -209,13 +209,22 @@
       "published_at": "2026-12-16T20:09:13.000Z"
     },
     {
-      "title": "بعد سقوط بروس واين: الجزء الثاني من Batman: Knightfall يقدّم باتمان جديداً",
-      "url": "https://www.arageek.com/art/%d8%a8%d8%b9%d8%af-%d8%b3%d9%82%d9%88%d8%b7-%d8%a8%d8%b1%d9%88%d8%b3-%d9%88%d8%a7%d9%8a%d9%86-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d8%a7%d9%86%d9%8a-%d9%85%d9%86-batman-knightfall",
+      "title": "صنّاع Cobra Kai يكتبون فيلم BadAsstronauts لـParamount وجوش هيلد يخرجه",
+      "url": "https://www.arageek.com/art/%d8%b5%d9%86%d9%91%d8%a7%d8%b9-cobra-kai-%d9%8a%d9%83%d8%aa%d8%a8%d9%88%d9%86-%d9%81%d9%8a%d9%84%d9%85-badasstronauts-%d9%84%d9%80paramount-%d9%88%d8%ac%d9%88%d8%b4-%d9%87%d9%8a%d9%84%d8%af-%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-16T22:05:59.000Z"
+      "published_at": "2026-12-17T00:05:35.000Z"
+    },
+    {
+      "title": "آبل توسّع مهام Siri AI وتعيد تصميم تطبيق الصحة مع التحدثيات الجديدة",
+      "url": "https://aitnews.com/2026/12/16/%d8%a2%d8%a8%d9%84-%d8%aa%d9%88%d8%b3%d9%91%d8%b9-%d9%85%d9%87%d8%a7%d9%85-siri-ai-%d9%88%d8%aa%d8%b9%d9%8a%d8%af-%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%ad/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T06:16:21.000Z"
     },
     {
       "title": "شاومي تكشف تفاصيل REDMI Pad 3: شاشة 11 بوصة 2.5K وبطارية تدوم حتى 13 ساعة للفيديو",
@@ -227,6 +236,15 @@
       "published_at": "2026-12-16T15:08:01.000Z"
     },
     {
+      "title": "OpenAI تطلق Skydive للتحكم في الحاسوب صوتيًا عبر ChatGPT",
+      "url": "https://aitnews.com/2026/12/16/%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a8%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d9%88%d8%a8-%d8%b5%d9%88%d8%aa%d9%8a%d8%a7/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-16T06:07:36.000Z"
+    },
+    {
       "title": "رصد نسخة SU7L من شاومي مع قاعدة عجلات أطول",
       "url": "https://www.tech-wd.com/wd/2026/12/16/%d8%b1%d8%b5%d8%af-%d9%86%d8%b3%d8%ae%d8%a9-su7l-%d9%85%d9%86-%d8%b4%d8%a7%d9%88%d9%85%d9%8a-%d9%85%d8%b9-%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%b9%d8%ac%d9%84%d8%a7%d8%aa-%d8%a3%d8%b7%d9%88%d9%84/",
       "source": "عالم التقنية",
@@ -234,6 +252,15 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-16T14:30:38.000Z"
+    },
+    {
+      "title": "هواوي تطوّر Stellar AI Fabric لرفع كفاءة شبكات مراكز البيانات",
+      "url": "https://aitnews.com/2026/12/15/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d9%83%d9%81%d8%a7%d8%a1%d8%a9-%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%83%d8%b2-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-15T13:08:10.000Z"
     },
     {
       "title": "سلسلة REDMI Note 18 تصل الصين قريباً مع بطارية ضخمة وكاميرا 50MP",
@@ -368,8 +395,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "أراجيك",
@@ -379,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 6
     }
   ]
 }
