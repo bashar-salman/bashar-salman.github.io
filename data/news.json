@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:41:04.028Z",
+  "generated_at": "2026-12-18T03:32:08.034Z",
   "items": [
     {
       "title": "Distribution Release: CAINE 15.0",
@@ -8,25 +8,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T21:41:02.796Z"
+      "published_at": "2026-12-18T03:32:06.222Z"
     },
     {
-      "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
-      "url": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+      "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+      "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T21:13:21.000Z"
+      "published_at": "2026-12-18T01:56:46.000Z"
     },
     {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T21:14:21.000Z"
+      "published_at": "2026-12-18T00:27:27.000Z"
     },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-17T11:30:59.000Z"
     },
     {
-      "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
-      "url": "https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension",
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "url": "https://hemanth1999k.github.io/ai-code-review/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-17T21:24:18Z"
+      "published_at": "2026-12-18T02:37:38Z"
     },
     {
       "title": "Distribution Release: Univention Corporate Server 5.2-8",
@@ -62,25 +62,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T21:41:02.796Z"
+      "published_at": "2026-12-18T03:32:06.222Z"
     },
     {
-      "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
-      "url": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
-      "source": "Phoronix",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T19:43:26.000Z"
+      "published_at": "2026-12-17T23:34:10.000Z"
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T19:24:18.000Z"
+      "published_at": "2026-12-17T22:51:03.000Z"
     },
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-17T07:32:53.000Z"
     },
     {
-      "title": "Surfshark open-sources its post-quantum VPN protocol Dausos",
-      "url": "https://cyberinsider.com/surfshark-dausos-vpn-protocol-open-source-post-quantum/",
+      "title": "Feega – an open-source tool for the agentic era",
+      "url": "https://www.feega.app/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-17T21:17:37Z"
+      "published_at": "2026-12-17T23:13:57Z"
     },
     {
       "title": "Monthly News – December 2026",
@@ -119,22 +119,22 @@
       "published_at": "2026-12-17T14:07:25.000Z"
     },
     {
-      "title": "llama.cpp b13435",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-      "source": "llama.cpp",
+      "title": "Ollama v0.40.24-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "source": "Ollama",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-17T19:03:14Z"
+      "published_at": "2026-12-17T22:05:01Z"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-17T17:52:43.000Z"
+      "published_at": "2026-12-17T22:32:19.000Z"
     },
     {
       "title": "Redis suffers security breach exposing customer database backups",
@@ -164,6 +164,24 @@
       "published_at": "2026-12-17T07:57:26.000Z"
     },
     {
+      "title": "مراجعة لوحة المفاتيح Steel series APEX Pro TKL Gen 3",
+      "url": "https://arabhardware.net/reviews/apex-pro-gen-3-in-cyber-color-review",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T22:59:00.000Z"
+    },
+    {
+      "title": "باحثون: شركة تجسس استعانت بالذكاء الاصطناعي لبناء هجوم بلا نقرة على WeChat",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%a7%d8%ad%d8%ab%d9%88%d9%86-%d8%b4%d8%b1%d9%83%d8%a9-%d8%aa%d8%ac%d8%b3%d8%b3-%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d9%86%d8%aa-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-18T00:07:00.000Z"
+    },
+    {
       "title": "CES 2027: شاشة LG UltraGear evo GX9 بسطوع 1700 شمعة ومساعد ذكي",
       "url": "https://arabhardware.net/news/lg-ultragear-evo-gx9-45gx950c-ces2027",
       "source": "عرب هاردوير",
@@ -173,13 +191,13 @@
       "published_at": "2026-12-17T15:25:10.000Z"
     },
     {
-      "title": "Mercor تعترف بحادث أمني دفع عملاء بارزين إلى تجميد مشاريعهم معها",
-      "url": "https://www.arageek.com/tech/mercor-%d8%aa%d8%b9%d8%aa%d8%b1%d9%81-%d8%a8%d8%ad%d8%a7%d8%af%d8%ab-%d8%a3%d9%85%d9%86%d9%8a-%d8%af%d9%81%d8%b9-%d8%b9%d9%85%d9%84%d8%a7%d8%a1-%d8%a8%d8%a7%d8%b1%d8%b2%d9%8a%d9%86-%d8%a5%d9%84%d9%89",
+      "title": "ماذا لو انكسر تشفير RSA؟ درس مجاني من freeCodeCamp يشرح القصة كاملة",
+      "url": "https://www.arageek.com/edu/%d9%85%d8%a7%d8%b0%d8%a7-%d9%84%d9%88-%d8%a7%d9%86%d9%83%d8%b3%d8%b1-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-rsa%d8%9f-%d8%af%d8%b1%d8%b3-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%85%d9%86-freecodecamp-%d9%8a%d8%b4",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T21:07:51.000Z"
+      "published_at": "2026-12-18T00:06:12.000Z"
     },
     {
       "title": "OnePlus تطلق هاتفي Turbo 7 و Turbo 7 Pro | تبريد بمروحة وبطارية ضخمة!",
@@ -191,13 +209,13 @@
       "published_at": "2026-12-17T14:25:36.000Z"
     },
     {
-      "title": "خوان أنطونيو بايونا يخرج فيلم Attack on Titan لصالح Warner Bros",
-      "url": "https://www.arageek.com/art/%d8%ae%d9%88%d8%a7%d9%86-%d8%a3%d9%86%d8%b7%d9%88%d9%86%d9%8a%d9%88-%d8%a8%d8%a7%d9%8a%d9%88%d9%86%d8%a7-%d9%8a%d8%ae%d8%b1%d8%ac-%d9%81%d9%8a%d9%84%d9%85-attack-on-titan-%d9%84%d8%b5%d8%a7%d9%84",
+      "title": "The Gilded Age يسجل أعلى مشاهدة في تاريخه قبل حلقة ختام الموسم الرابع",
+      "url": "https://www.arageek.com/art/the-gilded-age-%d9%8a%d8%b3%d8%ac%d9%84-%d8%a3%d8%b9%d9%84%d9%89-%d9%85%d8%b4%d8%a7%d9%87%d8%af%d8%a9-%d9%81%d9%8a-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%87-%d9%82%d8%a8%d9%84-%d8%ad%d9%84%d9%82%d8%a9",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T21:06:03.000Z"
+      "published_at": "2026-12-18T00:05:56.000Z"
     },
     {
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
@@ -207,24 +225,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-17T14:06:33.000Z"
-    },
-    {
-      "title": "Gemini Live يتيح الآن تسريع صوته حتى الضعف أو إبطاءه على Android وiOS",
-      "url": "https://www.arageek.com/tech/gemini-live-%d9%8a%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d8%a2%d9%86-%d8%aa%d8%b3%d8%b1%d9%8a%d8%b9-%d8%b5%d9%88%d8%aa%d9%87-%d8%ad%d8%aa%d9%89-%d8%a7%d9%84%d8%b6%d8%b9%d9%81-%d8%a3%d9%88-%d8%a5%d8%a8%d8%b7",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T21:03:49.000Z"
-    },
-    {
-      "title": "Remedy تطلق نسخة تجريبية مجانية من لعبة CONTROL Resonant",
-      "url": "https://arabhardware.net/news/control-resonant-demo-where-winds-meet",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T14:00:00.000Z"
     },
     {
       "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 8
     }
   ]
 }
