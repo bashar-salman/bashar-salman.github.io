@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-18T17:13:55.783Z",
+  "generated_at": "2026-12-18T21:29:22.702Z",
   "items": [
+    {
+      "title": "Distribution Release: Nura 26.12",
+      "url": "https://distrowatch.com/13078",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T21:29:03.541Z"
+    },
+    {
+      "title": "Nocera: BlueZ news 2026",
+      "url": "https://lwn.net/Articles/1115151/",
+      "source": "LWN",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T19:36:24.000Z"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T21:11:31.000Z"
+    },
+    {
+      "title": "Fixing Multi-GPU performance, part 2",
+      "url": "https://zamundaaa.github.io/wayland/2026/12/18/fixing-multi-gpu-2.html",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-18T21:21:26Z"
+    },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
       "url": "https://distrowatch.com/13077",
@@ -8,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T17:13:36.476Z"
+      "published_at": "2026-12-18T21:29:03.541Z"
     },
     {
-      "title": "llama.cpp b13465",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
-      "source": "llama.cpp",
+      "title": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
+      "url": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-18T16:37:13Z"
+      "kind": "post",
+      "published_at": "2026-12-18T19:00:37.000Z"
     },
     {
       "title": "Quoting Hang Xu",
@@ -29,13 +83,13 @@
       "published_at": "2026-12-18T08:03:51.000Z"
     },
     {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T15:00:10.000Z"
+      "published_at": "2026-12-18T20:12:09.000Z"
     },
     {
       "title": "Web Review, Week 2026-51",
@@ -47,67 +101,13 @@
       "published_at": "2026-12-18T15:38:10.000Z"
     },
     {
-      "title": "Show HN: Kitewake – The open-source computer agent for Windows",
-      "url": "https://github.com/Aafimalek/kitewake/releases/tag/desktop-v0.6.3",
+      "title": "Widelands: Free, open source Settlers II",
+      "url": "https://github.com/widelands/widelands",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-18T17:00:47Z"
-    },
-    {
-      "title": "Distribution Release: Linux Mint 27",
-      "url": "https://distrowatch.com/13076",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T17:13:36.476Z"
-    },
-    {
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "source": "GitHub",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T07:10:13.000Z"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T12:02:23.000Z"
-    },
-    {
-      "title": "Own Your Phone …",
-      "url": "https://blog.bembel.net/2026/12/own-your-phone/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T15:01:27.000Z"
-    },
-    {
-      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
-      "url": "https://github.com/benkilcoyne10-dev/tactwell",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-18T16:25:41Z"
+      "published_at": "2026-12-18T20:13:15Z"
     },
     {
       "title": "Linux Mint 27 “Adrien” released!",
@@ -119,31 +119,31 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
-      "url": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
-      "source": "Phoronix",
+      "title": "llama.cpp b13467",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T15:58:03.000Z"
+      "kind": "release",
+      "published_at": "2026-12-18T18:56:35Z"
     },
     {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T05:00:13.000Z"
+      "published_at": "2026-12-18T07:10:13.000Z"
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T11:37:38.000Z"
+      "published_at": "2026-12-18T17:45:31.000Z"
     },
     {
       "title": "Sam Thursfield: 16th November 2026",
@@ -164,13 +164,13 @@
       "published_at": "2026-12-18T08:00:00.000Z"
     },
     {
-      "title": "ملخص الأسبوع | نموذج جديد من GPT وليدي غاغا شخصية في لعبة",
-      "url": "https://arabhardware.net/articles/weekly-news-third-december-2026",
+      "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
+      "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T12:42:59.000Z"
+      "published_at": "2026-12-18T19:39:39.000Z"
     },
     {
       "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
@@ -182,13 +182,13 @@
       "published_at": "2026-12-17T14:50:53.000Z"
     },
     {
-      "title": "هواوي تكشف تفاصيل متانة هاتف HUAWEI Pura X Max القابل للطي",
-      "url": "https://arabhardware.net/news/huawei-pura-x-max-durability",
+      "title": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
+      "url": "https://arabhardware.net/news/google-search-family-link-ai",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T12:27:30.000Z"
+      "published_at": "2026-12-18T18:20:00.000Z"
     },
     {
       "title": "سامسونج تطلق تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12",
@@ -200,13 +200,13 @@
       "published_at": "2026-12-17T14:38:10.000Z"
     },
     {
-      "title": "مايكروسوفت تحذر من خلل في تحديث ويندوز 11 قد يتطلب إعادة تثبيته",
-      "url": "https://arabhardware.net/news/windows-11-update-reinstall-fix",
+      "title": "تحديث Chrome 159 يصلح 16 ثغرة أخرى بعد يومين من الإصدار السابق",
+      "url": "https://arabhardware.net/news/chrome-159-december-17-fixes",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T10:19:29.000Z"
+      "published_at": "2026-12-18T18:11:54.000Z"
     },
     {
       "title": "تسريب: أربعة فلاتر سينمائية جديدة لتصوير الفيديو في تحديث One UI 9.5",
@@ -379,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 7
     }
   ]
 }
