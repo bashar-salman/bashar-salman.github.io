@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:19:56.940Z",
+  "generated_at": "2026-12-19T16:23:02.846Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T11:19:55.930Z"
+      "published_at": "2026-12-19T16:23:00.811Z"
     },
     {
-      "title": "GNOME Settings Finally Has An Option For Setting Default Terminal",
-      "url": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
-      "source": "Phoronix",
+      "title": "llama.cpp b13518",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-19T11:10:26.000Z"
+      "kind": "release",
+      "published_at": "2026-12-19T16:01:37Z"
     },
     {
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -29,31 +29,31 @@
       "published_at": "2026-12-18T21:31:00.000Z"
     },
     {
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "source": "The Hacker News",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T07:23:54.000Z"
+      "published_at": "2026-12-19T15:26:32.000Z"
     },
     {
-      "title": "This Week in Plasma: End-of-Year Goodies",
-      "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/",
+      "title": "KAIChat and friends: December news",
+      "url": "https://famillemontel.org/kaichat-and-friends-december-news/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T00:00:01.000Z"
+      "published_at": "2026-12-19T12:00:00.000Z"
     },
     {
-      "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
-      "url": "https://github.com/elreco/opendive",
+      "title": "Show HN: ClimaGrid – Open-source weather risk analysis for power grids",
+      "url": "https://climagrid-demo.fly.dev",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T10:23:48Z"
+      "published_at": "2026-12-19T16:12:57Z"
     },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T11:19:55.930Z"
+      "published_at": "2026-12-19T16:23:00.811Z"
     },
     {
-      "title": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+      "url": "https://www.phoronix.com/news/SVT-AV2-Available",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T11:02:00.000Z"
+      "published_at": "2026-12-19T14:39:05.000Z"
     },
     {
       "title": "datasette-import-from-url 0.1a1",
@@ -83,49 +83,49 @@
       "published_at": "2026-12-18T19:58:31.000Z"
     },
     {
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "source": "The Hacker News",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T06:57:04.000Z"
+      "published_at": "2026-12-19T15:17:34.000Z"
     },
     {
-      "title": "Fixing Multi-GPU performance, part 2",
-      "url": "https://zamundaaa.github.io/wayland/2026/12/18/fixing-multi-gpu-2.html",
+      "title": "This Week in Plasma: End-of-Year Goodies",
+      "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T16:00:00.000Z"
+      "published_at": "2026-12-19T00:00:01.000Z"
     },
     {
-      "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "title": "Wednesday, a self-hosted, open-source alternative to monday.com",
+      "url": "https://github.com/InaGavazova/wednesday",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T10:12:16Z"
+      "published_at": "2026-12-19T15:36:26Z"
     },
     {
-      "title": "Linux Mint 27 “Adrien” released!",
-      "url": "https://blog.linuxmint.com/?p=5131",
+      "title": "How to upgrade to Linux Mint 27",
+      "url": "https://blog.linuxmint.com/?p=5132",
       "source": "Linux Mint",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T12:20:34.000Z"
+      "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "llama.cpp b13504",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504",
-      "source": "llama.cpp",
+      "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
+      "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-19T10:06:15Z"
+      "kind": "post",
+      "published_at": "2026-12-19T13:42:27.000Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-18T16:00:00.000Z"
     },
     {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T22:41:27.000Z"
+      "published_at": "2026-12-19T07:23:54.000Z"
     },
     {
       "title": "GNOME Foundation News: Let’s Build the Future of GNOME Together",
@@ -155,67 +155,67 @@
       "published_at": "2026-11-18T16:44:01.000Z"
     },
     {
-      "title": "Snow and Santa on Fedora Linux: Installing Xsnow and Gnomelets",
-      "url": "https://fedoramagazine.org/snow-and-santa-on-fedora-linux-installing-xsnow-and-gnomelets/",
-      "source": "Fedora",
+      "title": "Linux Mint 27 “Adrien” released!",
+      "url": "https://blog.linuxmint.com/?p=5131",
+      "source": "Linux Mint",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T08:00:00.000Z"
+      "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
-      "url": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
+      "title": "مايكروسوفت تقدّم موعدها للتشفير المقاوم للحوسبة الكمية إلى نهاية 2027",
+      "url": "https://arabhardware.net/news/microsoft-post-quantum-cryptography-2027",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T02:00:11.000Z"
+      "published_at": "2026-12-19T13:20:02.000Z"
     },
     {
-      "title": "Microsoft تقدّم موعد تشفير ما بعد الكم إلى 2027 مع تسارع الذكاء الاصطناعي",
-      "url": "https://www.arageek.com/tech/microsoft-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d9%85%d9%88%d8%b9%d8%af-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85-%d8%a5%d9%84%d9%89-2027-%d9%85%d8%b9-%d8%aa",
+      "title": "سرقات العملات المشفرة تتجاوز 10 مليارات دولار في 2026.. رقم قياسي تقوده ضربة Binance",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%b1%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T11:08:06.000Z"
+      "published_at": "2026-12-19T16:08:42.000Z"
     },
     {
-      "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
-      "url": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
+      "title": "Xbox وSkydance تحولان Halo إلى فيلم سينمائي وWarcraft إلى مسلسل",
+      "url": "https://arabhardware.net/news/xbox-skydance-halo-film-warcraft-series",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T00:59:48.000Z"
+      "published_at": "2026-12-19T12:20:30.000Z"
     },
     {
-      "title": "Galaxy Store يستعد لرسائل أوضح عن التطبيقات القادمة من مطوّرين غير موثّقين",
-      "url": "https://www.arageek.com/tech/galaxy-store-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a3%d9%88%d8%b6%d8%ad-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%a7",
+      "title": "كيف تجعل سير العمل في n8n يصمد أمام الأخطاء؟ دليل عملي لإعادة المحاولة",
+      "url": "https://www.arageek.com/edu/%d9%83%d9%8a%d9%81-%d8%aa%d8%ac%d8%b9%d9%84-%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%81%d9%8a-n8n-%d9%8a%d8%b5%d9%85%d8%af-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d8%ae%d8%b7%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T11:03:23.000Z"
+      "published_at": "2026-12-19T16:06:42.000Z"
     },
     {
-      "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
-      "url": "https://arabhardware.net/news/gemini-helium-launch",
+      "title": "OpenAI تطلق GPT-Live-1.2 | ChatGPT يرى بالكاميرا ويتحدث في الوقت نفسه",
+      "url": "https://arabhardware.net/news/openai-gpt-live-1-2",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T23:59:40.000Z"
+      "published_at": "2026-12-19T11:20:11.000Z"
     },
     {
-      "title": "أفضل تابلت سامسونج في 2026: من Galaxy Tab S12 Ultra إلى Tab A11+.. أيها يناسبك؟",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d9%81%d9%8a-2026-%d9%85%d9%86-galaxy-tab-s12-ultra-%d8%a5%d9%84%d9%89-tab-a11-%d8%a3%d9%8a%d9%87",
+      "title": "هانا براون تحسم الموسم الثامن من The Circle على Hulu وتفوز بمئة ألف دولار",
+      "url": "https://www.arageek.com/art/%d9%87%d8%a7%d9%86%d8%a7-%d8%a8%d8%b1%d8%a7%d9%88%d9%86-%d8%aa%d8%ad%d8%b3%d9%85-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%85%d9%86-%d9%85%d9%86-the-circle-%d8%b9%d9%84%d9%89-hu",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T11:01:22.000Z"
+      "published_at": "2026-12-19T16:05:49.000Z"
     },
     {
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
