@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:27:45.723Z",
+  "generated_at": "2026-12-19T11:19:56.940Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T03:27:43.855Z"
+      "published_at": "2026-12-19T11:19:55.930Z"
     },
     {
-      "title": "llama.cpp b13494",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
-      "source": "llama.cpp",
+      "title": "GNOME Settings Finally Has An Option For Setting Default Terminal",
+      "url": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-19T02:29:50Z"
+      "kind": "post",
+      "published_at": "2026-12-19T11:10:26.000Z"
     },
     {
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -29,13 +29,13 @@
       "published_at": "2026-12-18T21:31:00.000Z"
     },
     {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T22:41:27.000Z"
+      "published_at": "2026-12-19T07:23:54.000Z"
     },
     {
       "title": "This Week in Plasma: End-of-Year Goodies",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-19T00:00:01.000Z"
     },
     {
-      "title": "FerrisLM – Run a local LLM in the browser (open source)",
-      "url": "https://dmnk.co/ferrislm/app/",
+      "title": "Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver",
+      "url": "https://github.com/elreco/opendive",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T01:57:31Z"
+      "published_at": "2026-12-19T10:23:48Z"
     },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T03:27:43.855Z"
+      "published_at": "2026-12-19T11:19:55.930Z"
     },
     {
-      "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
-      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+      "title": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T01:51:12.000Z"
+      "published_at": "2026-12-19T11:02:00.000Z"
     },
     {
       "title": "datasette-import-from-url 0.1a1",
@@ -83,13 +83,13 @@
       "published_at": "2026-12-18T19:58:31.000Z"
     },
     {
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source": "BleepingComputer",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T21:11:31.000Z"
+      "published_at": "2026-12-19T06:57:04.000Z"
     },
     {
       "title": "Fixing Multi-GPU performance, part 2",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-18T16:00:00.000Z"
     },
     {
-      "title": "Free email sending for open source projects",
-      "url": "https://loops.so/open-source",
+      "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
+      "url": "https://github.com/NVIDIA/NOCA",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T01:17:46Z"
+      "published_at": "2026-12-19T10:12:16Z"
     },
     {
       "title": "Linux Mint 27 “Adrien” released!",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
-      "url": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
-      "source": "Phoronix",
+      "title": "llama.cpp b13504",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T23:55:18.000Z"
+      "kind": "release",
+      "published_at": "2026-12-19T10:06:15Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-18T16:00:00.000Z"
     },
     {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T17:45:31.000Z"
+      "published_at": "2026-12-18T22:41:27.000Z"
     },
     {
       "title": "GNOME Foundation News: Let’s Build the Future of GNOME Together",
@@ -173,13 +173,13 @@
       "published_at": "2026-12-19T02:00:11.000Z"
     },
     {
-      "title": "بعد استثناء المدارس.. EFF تطالب Google بزر يطفئ الذكاء الاصطناعي في البحث للجميع",
-      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3-eff-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-google-%d8%a8%d8%b2%d8%b1-%d9%8a%d8%b7%d9%81%d8%a6-%d8%a7",
+      "title": "Microsoft تقدّم موعد تشفير ما بعد الكم إلى 2027 مع تسارع الذكاء الاصطناعي",
+      "url": "https://www.arageek.com/tech/microsoft-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d9%85%d9%88%d8%b9%d8%af-%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85-%d8%a5%d9%84%d9%89-2027-%d9%85%d8%b9-%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T00:08:47.000Z"
+      "published_at": "2026-12-19T11:08:06.000Z"
     },
     {
       "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
@@ -191,13 +191,13 @@
       "published_at": "2026-12-19T00:59:48.000Z"
     },
     {
-      "title": "من فصل دراسي مرهق إلى MIT Sloan.. معلّمة تاريخ تبني مسارها الجديد في تقنيات التعليم",
-      "url": "https://www.arageek.com/edu/%d9%85%d9%86-%d9%81%d8%b5%d9%84-%d8%af%d8%b1%d8%a7%d8%b3%d9%8a-%d9%85%d8%b1%d9%87%d9%82-%d8%a5%d9%84%d9%89-mit-sloan-%d9%85%d8%b9%d9%84%d9%91%d9%85%d8%a9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%aa%d8%a8",
+      "title": "Galaxy Store يستعد لرسائل أوضح عن التطبيقات القادمة من مطوّرين غير موثّقين",
+      "url": "https://www.arageek.com/tech/galaxy-store-%d9%8a%d8%b3%d8%aa%d8%b9%d8%af-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84-%d8%a3%d9%88%d8%b6%d8%ad-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T00:07:19.000Z"
+      "published_at": "2026-12-19T11:03:23.000Z"
     },
     {
       "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
@@ -209,13 +209,13 @@
       "published_at": "2026-12-18T23:59:40.000Z"
     },
     {
-      "title": "شهادة الوفاة تكشف سبب رحيل تشي ماكبرايد نجم Hawaii Five-0 وBoston Public",
-      "url": "https://www.arageek.com/art/%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d9%88%d9%81%d8%a7%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%b3%d8%a8%d8%a8-%d8%b1%d8%ad%d9%8a%d9%84-%d8%aa%d8%b4%d9%8a-%d9%85%d8%a7%d9%83%d8%a8%d8%b1%d8%a7%d9%8a",
+      "title": "أفضل تابلت سامسونج في 2026: من Galaxy Tab S12 Ultra إلى Tab A11+.. أيها يناسبك؟",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%81%d8%b6%d9%84-%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d9%81%d9%8a-2026-%d9%85%d9%86-galaxy-tab-s12-ultra-%d8%a5%d9%84%d9%89-tab-a11-%d8%a3%d9%8a%d9%87",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T00:05:57.000Z"
+      "published_at": "2026-12-19T11:01:22.000Z"
     },
     {
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
