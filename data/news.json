@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:23:02.846Z",
+  "generated_at": "2026-12-19T20:46:56.594Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T16:23:00.811Z"
+      "published_at": "2026-12-19T20:46:55.418Z"
     },
     {
-      "title": "llama.cpp b13518",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
-      "source": "llama.cpp",
+      "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+      "url": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-19T16:01:37Z"
+      "kind": "post",
+      "published_at": "2026-12-19T20:35:02.000Z"
     },
     {
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -29,8 +29,8 @@
       "published_at": "2026-12-18T21:31:00.000Z"
     },
     {
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-19T12:00:00.000Z"
     },
     {
-      "title": "Show HN: ClimaGrid – Open-source weather risk analysis for power grids",
-      "url": "https://climagrid-demo.fly.dev",
+      "title": "An open-source desktop workspace for managing local web projects",
+      "url": "https://github.com/Jihedbz/Locally-source",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T16:12:57Z"
+      "published_at": "2026-12-19T19:34:17Z"
     },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T16:23:00.811Z"
+      "published_at": "2026-12-19T20:46:55.418Z"
     },
     {
-      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
-      "url": "https://www.phoronix.com/news/SVT-AV2-Available",
-      "source": "Phoronix",
+      "title": "Stable kernels for Saturday",
+      "url": "https://lwn.net/Articles/1115166/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T14:39:05.000Z"
+      "published_at": "2026-12-19T20:00:46.000Z"
     },
     {
       "title": "datasette-import-from-url 0.1a1",
@@ -92,22 +92,22 @@
       "published_at": "2026-12-19T15:17:34.000Z"
     },
     {
-      "title": "This Week in Plasma: End-of-Year Goodies",
-      "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/",
+      "title": "My Akademy 26 Experience",
+      "url": "https://chucklesdroid.xyz/posts/akademy26/akademy26/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T00:00:01.000Z"
+      "published_at": "2026-12-19T04:39:00.000Z"
     },
     {
-      "title": "Wednesday, a self-hosted, open-source alternative to monday.com",
-      "url": "https://github.com/InaGavazova/wednesday",
+      "title": "Show HN: BlueSki – an open-source macOS desktop assistant",
+      "url": "https://github.com/gvbytes/BlueSki",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T15:36:26Z"
+      "published_at": "2026-12-19T19:23:59Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
-      "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-      "source": "Phoronix",
+      "title": "llama.cpp b13525",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-19T13:42:27.000Z"
+      "kind": "release",
+      "published_at": "2026-12-19T19:33:49Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -173,13 +173,13 @@
       "published_at": "2026-12-19T13:20:02.000Z"
     },
     {
-      "title": "سرقات العملات المشفرة تتجاوز 10 مليارات دولار في 2026.. رقم قياسي تقوده ضربة Binance",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%b1%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b4%d9%81%d8%b1%d8%a9-%d8%aa%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-10-%d9%85%d9%84%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa",
+      "title": "FAA تدرس منح الذكاء الاصطناعي إدارة حركة الطيران وترك البشر للاستثناءات",
+      "url": "https://www.arageek.com/tech/faa-%d8%aa%d8%af%d8%b1%d8%b3-%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%ad%d8%b1%d9%83%d8%a9",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T16:08:42.000Z"
+      "published_at": "2026-12-19T20:07:47.000Z"
     },
     {
       "title": "Xbox وSkydance تحولان Halo إلى فيلم سينمائي وWarcraft إلى مسلسل",
@@ -191,13 +191,13 @@
       "published_at": "2026-12-19T12:20:30.000Z"
     },
     {
-      "title": "كيف تجعل سير العمل في n8n يصمد أمام الأخطاء؟ دليل عملي لإعادة المحاولة",
-      "url": "https://www.arageek.com/edu/%d9%83%d9%8a%d9%81-%d8%aa%d8%ac%d8%b9%d9%84-%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%81%d9%8a-n8n-%d9%8a%d8%b5%d9%85%d8%af-%d8%a3%d9%85%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d8%ae%d8%b7%d8%a7",
+      "title": "رأس خنزير من عند الجزار: كيف صُنعت أصوات تحوّل سايتال في Dune: Part Three",
+      "url": "https://www.arageek.com/art/%d8%b1%d8%a3%d8%b3-%d8%ae%d9%86%d8%b2%d9%8a%d8%b1-%d9%85%d9%86-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%b1-%d9%83%d9%8a%d9%81-%d8%b5%d9%8f%d9%86%d8%b9%d8%aa-%d8%a3%d8%b5%d9%88%d8%a7%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T16:06:42.000Z"
+      "published_at": "2026-12-19T20:05:52.000Z"
     },
     {
       "title": "OpenAI تطلق GPT-Live-1.2 | ChatGPT يرى بالكاميرا ويتحدث في الوقت نفسه",
@@ -209,13 +209,13 @@
       "published_at": "2026-12-19T11:20:11.000Z"
     },
     {
-      "title": "هانا براون تحسم الموسم الثامن من The Circle على Hulu وتفوز بمئة ألف دولار",
-      "url": "https://www.arageek.com/art/%d9%87%d8%a7%d9%86%d8%a7-%d8%a8%d8%b1%d8%a7%d9%88%d9%86-%d8%aa%d8%ad%d8%b3%d9%85-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%85%d9%86-%d9%85%d9%86-the-circle-%d8%b9%d9%84%d9%89-hu",
+      "title": "تسريب: سلسلة Galaxy S27 كاملة قد تبقى على ذاكرة LPDDR5X وتخزين UFS 4",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%b3%d9%84%d8%b3%d9%84%d8%a9-galaxy-s27-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%82%d8%af-%d8%aa%d8%a8%d9%82%d9%89-%d8%b9%d9%84%d9%89-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-lpddr5x",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T16:05:49.000Z"
+      "published_at": "2026-12-19T20:03:35.000Z"
     },
     {
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
@@ -227,13 +227,13 @@
       "published_at": "2026-12-17T14:06:33.000Z"
     },
     {
-      "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
+      "title": "ثلاث ترقيات رئيسية في هاتف Huawei Nova Wide المنتظر",
+      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%ab%d9%84%d8%a7%d8%ab-%d8%aa%d8%b1%d9%82%d9%8a%d8%a7%d8%aa-%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-wide-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%b8%d8%b1/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:50:53.000Z"
+      "published_at": "2026-12-19T17:51:26.000Z"
     },
     {
       "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
@@ -245,13 +245,13 @@
       "published_at": "2026-12-17T11:56:51.000Z"
     },
     {
-      "title": "سامسونج تطلق تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%84%d8%a3%d8%ac%d9%87%d8%b2/",
+      "title": "صورة مسربة لهاتف Honor X90 Pro Max تكشف شاشة جديدة وبطارية ضخمة",
+      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%b5%d9%88%d8%b1%d8%a9-%d9%85%d8%b3%d8%b1%d8%a8%d8%a9-%d9%84%d9%87%d8%a7%d8%aa%d9%81-honor-x90-pro-max-%d8%aa%d9%83%d8%b4%d9%81-%d8%b4%d8%a7%d8%b4%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%88%d8%a8/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:38:10.000Z"
+      "published_at": "2026-12-19T17:46:16.000Z"
     },
     {
       "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
@@ -263,13 +263,13 @@
       "published_at": "2026-12-17T11:01:50.000Z"
     },
     {
-      "title": "تسريب: أربعة فلاتر سينمائية جديدة لتصوير الفيديو في تحديث One UI 9.5",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%81%d9%84%d8%a7%d8%aa%d8%b1-%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b5%d9%88/",
+      "title": "هل تطلق سامسونج Galaxy S27 FE قريبًا؟ رصد أول دليل رسمي للهاتف الجديد",
+      "url": "https://www.tech-wd.com/wd/2026/12/19/%d9%87%d9%84-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-galaxy-s27-fe-%d9%82%d8%b1%d9%8a%d8%a8%d9%8b%d8%a7%d8%9f-%d8%b1%d8%b5%d8%af-%d8%a3%d9%88%d9%84-%d8%af%d9%84%d9%8a%d9%84/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:19:00.000Z"
+      "published_at": "2026-12-19T17:41:43.000Z"
     }
   ],
   "sources": [
