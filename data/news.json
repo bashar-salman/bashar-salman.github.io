@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:29:22.702Z",
+  "generated_at": "2026-12-19T03:27:45.723Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,25 +8,79 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T21:29:03.541Z"
+      "published_at": "2026-12-19T03:27:43.855Z"
     },
     {
-      "title": "Nocera: BlueZ news 2026",
-      "url": "https://lwn.net/Articles/1115151/",
-      "source": "LWN",
+      "title": "llama.cpp b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T19:36:24.000Z"
+      "kind": "release",
+      "published_at": "2026-12-19T02:29:50Z"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T16:00:00.000Z"
+      "published_at": "2026-12-18T21:31:00.000Z"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T22:41:27.000Z"
+    },
+    {
+      "title": "This Week in Plasma: End-of-Year Goodies",
+      "url": "https://blogs.kde.org/2026/12/19/this-week-in-plasma-end-of-year-goodies/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-19T00:00:01.000Z"
+    },
+    {
+      "title": "FerrisLM – Run a local LLM in the browser (open source)",
+      "url": "https://dmnk.co/ferrislm/app/",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-19T01:57:31Z"
+    },
+    {
+      "title": "Distribution Release: Ryoku 2.0.1",
+      "url": "https://distrowatch.com/13077",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-19T03:27:43.855Z"
+    },
+    {
+      "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+      "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+      "source": "Phoronix",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-19T01:51:12.000Z"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-18T19:58:31.000Z"
     },
     {
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -47,67 +101,13 @@
       "published_at": "2026-12-18T16:00:00.000Z"
     },
     {
-      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "title": "Free email sending for open source projects",
+      "url": "https://loops.so/open-source",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-18T21:21:26Z"
-    },
-    {
-      "title": "Distribution Release: Ryoku 2.0.1",
-      "url": "https://distrowatch.com/13077",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T21:29:03.541Z"
-    },
-    {
-      "title": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
-      "url": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
-      "source": "Phoronix",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T19:00:37.000Z"
-    },
-    {
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T08:03:51.000Z"
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T20:12:09.000Z"
-    },
-    {
-      "title": "Web Review, Week 2026-51",
-      "url": "https://ervin.ipsquad.net/blog/2026/12/18/web-review-week-2026-51/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-18T15:38:10.000Z"
-    },
-    {
-      "title": "Widelands: Free, open source Settlers II",
-      "url": "https://github.com/widelands/widelands",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-18T20:13:15Z"
+      "published_at": "2026-12-19T01:17:46Z"
     },
     {
       "title": "Linux Mint 27 “Adrien” released!",
@@ -119,22 +119,22 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "llama.cpp b13467",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
-      "source": "llama.cpp",
+      "title": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
+      "url": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-18T18:56:35Z"
+      "kind": "post",
+      "published_at": "2026-12-18T23:55:18.000Z"
     },
     {
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T07:10:13.000Z"
+      "published_at": "2026-12-18T16:00:00.000Z"
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -146,13 +146,13 @@
       "published_at": "2026-12-18T17:45:31.000Z"
     },
     {
-      "title": "Sam Thursfield: 16th November 2026",
-      "url": "https://samthursfield.wordpress.com/2026/11/16/16th-november-2026/",
+      "title": "GNOME Foundation News: Let’s Build the Future of GNOME Together",
+      "url": "https://blogs.gnome.org/foundation/2026/11/18/lets-build-the-future-of-gnome-together/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-16T12:17:54.000Z"
+      "published_at": "2026-11-18T16:44:01.000Z"
     },
     {
       "title": "Snow and Santa on Fedora Linux: Installing Xsnow and Gnomelets",
@@ -164,58 +164,58 @@
       "published_at": "2026-12-18T08:00:00.000Z"
     },
     {
-      "title": "مراجعة المبرد الهوائي Sudokoo SK700V MACH ومروحة MACH 120",
-      "url": "https://arabhardware.net/reviews/sudokoo-sk700v-mach-and-mach-120-review",
+      "title": "PowerColor تكشف عن نسخة Relics Edition من كارت RX 9070 XT بنقوش خفية",
+      "url": "https://arabhardware.net/news/powercolor-red-devil-relics-edition",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T19:39:39.000Z"
+      "published_at": "2026-12-19T02:00:11.000Z"
     },
     {
-      "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
-      "source": "عالم التقنية",
+      "title": "بعد استثناء المدارس.. EFF تطالب Google بزر يطفئ الذكاء الاصطناعي في البحث للجميع",
+      "url": "https://www.arageek.com/tech/%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3-eff-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-google-%d8%a8%d8%b2%d8%b1-%d9%8a%d8%b7%d9%81%d8%a6-%d8%a7",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:50:53.000Z"
+      "published_at": "2026-12-19T00:08:47.000Z"
     },
     {
-      "title": "بحث جوجل دون ملخصات الذكاء الاصطناعي قريبًا للطلاب في المدرسة والمنزل",
-      "url": "https://arabhardware.net/news/google-search-family-link-ai",
+      "title": "GTA 6 تحصد ثماني كؤوس بلاتينية في جوائز مدونة PlayStation 2026",
+      "url": "https://arabhardware.net/news/ps-blog-goty-2026-winners",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T18:20:00.000Z"
+      "published_at": "2026-12-19T00:59:48.000Z"
     },
     {
-      "title": "سامسونج تطلق تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%84%d8%a3%d8%ac%d9%87%d8%b2/",
-      "source": "عالم التقنية",
+      "title": "من فصل دراسي مرهق إلى MIT Sloan.. معلّمة تاريخ تبني مسارها الجديد في تقنيات التعليم",
+      "url": "https://www.arageek.com/edu/%d9%85%d9%86-%d9%81%d8%b5%d9%84-%d8%af%d8%b1%d8%a7%d8%b3%d9%8a-%d9%85%d8%b1%d9%87%d9%82-%d8%a5%d9%84%d9%89-mit-sloan-%d9%85%d8%b9%d9%84%d9%91%d9%85%d8%a9-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%aa%d8%a8",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:38:10.000Z"
+      "published_at": "2026-12-19T00:07:19.000Z"
     },
     {
-      "title": "تحديث Chrome 159 يصلح 16 ثغرة أخرى بعد يومين من الإصدار السابق",
-      "url": "https://arabhardware.net/news/chrome-159-december-17-fixes",
+      "title": "جوجل تطلق Gemini Helium باستهلاك رموز إخراج أقل بأكثر من 40%!",
+      "url": "https://arabhardware.net/news/gemini-helium-launch",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-18T18:11:54.000Z"
+      "published_at": "2026-12-18T23:59:40.000Z"
     },
     {
-      "title": "تسريب: أربعة فلاتر سينمائية جديدة لتصوير الفيديو في تحديث One UI 9.5",
-      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%81%d9%84%d8%a7%d8%aa%d8%b1-%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b5%d9%88/",
-      "source": "عالم التقنية",
+      "title": "شهادة الوفاة تكشف سبب رحيل تشي ماكبرايد نجم Hawaii Five-0 وBoston Public",
+      "url": "https://www.arageek.com/art/%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d9%88%d9%81%d8%a7%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%b3%d8%a8%d8%a8-%d8%b1%d8%ad%d9%8a%d9%84-%d8%aa%d8%b4%d9%8a-%d9%85%d8%a7%d9%83%d8%a8%d8%b1%d8%a7%d9%8a",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T14:19:00.000Z"
+      "published_at": "2026-12-19T00:05:57.000Z"
     },
     {
       "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
@@ -227,6 +227,15 @@
       "published_at": "2026-12-17T14:06:33.000Z"
     },
     {
+      "title": "سامسونج تدرس استبعاد Snapdragon من هواتف Galaxy S28 في 2028",
+      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a8%d8%b9%d8%a7%d8%af-snapdragon-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-galaxy-s28-%d9%81%d9%8a-2028/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T14:50:53.000Z"
+    },
+    {
       "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
       "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
@@ -236,6 +245,15 @@
       "published_at": "2026-12-17T11:56:51.000Z"
     },
     {
+      "title": "سامسونج تطلق تحديث أمان ديسمبر 2026 لأجهزة Galaxy Tab S9 وTab S12",
+      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d8%b7%d9%84%d9%82-%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-2026-%d9%84%d8%a3%d8%ac%d9%87%d8%b2/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T14:38:10.000Z"
+    },
+    {
       "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
       "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
       "source": "البوابة التقنية",
@@ -243,6 +261,15 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-17T11:01:50.000Z"
+    },
+    {
+      "title": "تسريب: أربعة فلاتر سينمائية جديدة لتصوير الفيديو في تحديث One UI 9.5",
+      "url": "https://www.tech-wd.com/wd/2026/12/17/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%81%d9%84%d8%a7%d8%aa%d8%b1-%d8%b3%d9%8a%d9%86%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%aa%d8%b5%d9%88/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T14:19:00.000Z"
     }
   ],
   "sources": [
@@ -373,8 +400,8 @@
     },
     {
       "id": "أراجيك",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "Hacker News",
