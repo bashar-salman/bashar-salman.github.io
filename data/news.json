@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:27:49.155Z",
+  "generated_at": "2026-12-20T16:38:14.381Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T11:27:47.132Z"
+      "published_at": "2026-12-20T16:38:12.988Z"
     },
     {
-      "title": "llama.cpp b13541",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "title": "llama.cpp b13548",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-20T11:13:41Z"
+      "published_at": "2026-12-20T14:22:49Z"
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -29,13 +29,13 @@
       "published_at": "2026-12-19T23:56:01.000Z"
     },
     {
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T15:26:32.000Z"
+      "published_at": "2026-12-20T15:26:44.000Z"
     },
     {
       "title": "Oxygen Labs: new experiments with styling",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-20T08:15:58.000Z"
     },
     {
-      "title": "UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE",
-      "url": "https://github.com/DrCarmine/UpDive",
+      "title": "Open-source Claude Projects for all your subs",
+      "url": "https://twitter.com/backnotprop/status/2134674034579148899",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-20T09:39:21Z"
+      "published_at": "2026-12-20T16:31:01Z"
     },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T11:27:47.132Z"
+      "published_at": "2026-12-20T16:38:12.988Z"
     },
     {
-      "title": "FUSE Bringing Atomic Open To Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
-      "source": "Phoronix",
+      "title": "9to5Linux Weekly Roundup: December 20th, 2026",
+      "url": "https://9to5linux.com/9to5linux-weekly-roundup-december-20th-2026",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T11:11:42.000Z"
+      "published_at": "2026-12-20T12:07:33.000Z"
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -83,13 +83,13 @@
       "published_at": "2026-12-19T21:53:24.000Z"
     },
     {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T15:17:34.000Z"
+      "published_at": "2026-12-19T15:26:32.000Z"
     },
     {
       "title": "KAIChat and friends: December news",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-19T12:00:00.000Z"
     },
     {
-      "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
-      "url": "https://www.mailclean.app",
+      "title": "Origami Studio, Meta's tool for building prototypes, has been open-sourced",
+      "url": "https://origami.design/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-20T08:27:45Z"
+      "published_at": "2026-12-20T15:06:52Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-      "url": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+      "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T11:01:11.000Z"
+      "published_at": "2026-12-20T11:35:22.000Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -164,40 +164,58 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "هواوي تستعرض دروس 2026 من مجتمع الألعاب في السعودية",
-      "url": "https://arabhardware.net/news/huawei-saudi-gaming-community-2026",
+      "title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
+      "url": "https://arabhardware.net/news/gemini-helium-free-access",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T07:55:00.000Z"
+      "published_at": "2026-12-20T14:48:43.000Z"
     },
     {
-      "title": "WAICO تبدأ عملها من شنغهاي.. الصين تقدّم بديلاً لمبادرات الذكاء الاصطناعي الغربية",
-      "url": "https://www.arageek.com/tech/waico-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d9%86-%d8%b4%d9%86%d8%ba%d9%87%d8%a7%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d8%a8%d8%af%d9%8a%d9%84",
+      "title": "Anthropic تحجب أبحاث تدريب النماذج عن Claude.. قرار أمان أم ضربة للمنافسين؟",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%ac%d8%a8-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d9%86-claude-%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d9%85",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T11:07:33.000Z"
+      "published_at": "2026-12-20T16:07:48.000Z"
     },
     {
-      "title": "Kingston تحافظ على صدارة سوق وحدات SSD لمتاجر التجزئة في 2025",
-      "url": "https://arabhardware.net/news/kingston-retail-ssd-market-share-2025",
+      "title": "دعوى ضد xAI وإيلون ماسك تتهم Grok بتشجيع المراهنات وتجاهل مؤشرات الخطر",
+      "url": "https://arabhardware.net/news/grok-webb-lawsuit",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T07:51:22.000Z"
+      "published_at": "2026-12-20T14:34:30.000Z"
     },
     {
-      "title": "تيموثي شالاميه يرد على أزمة الباليه والأوبرا بالسخرية في Saturday Night Live",
-      "url": "https://www.arageek.com/art/%d8%aa%d9%8a%d9%85%d9%88%d8%ab%d9%8a-%d8%b4%d8%a7%d9%84%d8%a7%d9%85%d9%8a%d9%87-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%a8%d8%a7%d9%84%d9%8a%d9%87-%d9%88%d8%a7",
+      "title": "قبل Marvel بسنوات.. حكاية Only You الذي جمع روبرت داوني جونيور وماريسا تومي",
+      "url": "https://www.arageek.com/art/%d9%82%d8%a8%d9%84-marvel-%d8%a8%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-only-you-%d8%a7%d9%84%d8%b0%d9%8a-%d8%ac%d9%85%d8%b9-%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%af%d8%a7%d9%88",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T11:06:19.000Z"
+      "published_at": "2026-12-20T16:05:55.000Z"
+    },
+    {
+      "title": "جهاز HONOR X10 Note يجمع بين الهاتف والتابلت ببطارية ضخمة",
+      "url": "https://arabhardware.net/news/honor-x10-note-tablet-details",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T14:17:55.000Z"
+    },
+    {
+      "title": "إعلان وظيفة يكشف خطة آبل: Siri يتحول إلى وكيل ينجز المهام على iPhone",
+      "url": "https://www.arageek.com/tech/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d8%ae%d8%b7%d8%a9-%d8%a2%d8%a8%d9%84-siri-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%88%d9%83%d9%8a",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T16:03:50.000Z"
     },
     {
       "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
@@ -207,24 +225,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-20T06:54:28.000Z"
-    },
-    {
-      "title": "دراسة من ستانفورد: Galaxy Watch يرصد 94% من حالات انقطاع النفس المتوسطة والشديدة",
-      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%86-%d8%b3%d8%aa%d8%a7%d9%86%d9%81%d9%88%d8%b1%d8%af-galaxy-watch-%d9%8a%d8%b1%d8%b5%d8%af-94-%d9%85%d9%86-%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d9%82",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T11:03:58.000Z"
-    },
-    {
-      "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
-      "url": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-19T23:13:44.000Z"
     },
     {
       "title": "ثلاث ترقيات رئيسية في هاتف Huawei Nova Wide المنتظر",
