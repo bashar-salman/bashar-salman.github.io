@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:07:53.289Z",
+  "generated_at": "2026-12-20T11:27:49.155Z",
   "items": [
     {
       "title": "Distribution Release: Nura 26.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T03:07:52.208Z"
+      "published_at": "2026-12-20T11:27:47.132Z"
     },
     {
-      "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
-      "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-      "source": "Phoronix",
+      "title": "llama.cpp b13541",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-20T01:37:47.000Z"
+      "kind": "release",
+      "published_at": "2026-12-20T11:13:41Z"
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -38,22 +38,22 @@
       "published_at": "2026-12-19T15:26:32.000Z"
     },
     {
-      "title": "KAIChat and friends: December news",
-      "url": "https://famillemontel.org/kaichat-and-friends-december-news/",
+      "title": "Oxygen Labs: new experiments with styling",
+      "url": "https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T12:00:00.000Z"
+      "published_at": "2026-12-20T08:15:58.000Z"
     },
     {
-      "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
-      "url": "https://github.com/odtboun/app-harness",
+      "title": "UpDive – Open-source Skydive-like AI desktop MCP plugin for Antigravity IDE",
+      "url": "https://github.com/DrCarmine/UpDive",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-20T00:07:45Z"
+      "published_at": "2026-12-20T09:39:21Z"
     },
     {
       "title": "Distribution Release: Ryoku 2.0.1",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T03:07:52.208Z"
+      "published_at": "2026-12-20T11:27:47.132Z"
     },
     {
-      "title": "llama.cpp b13526",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
-      "source": "llama.cpp",
+      "title": "FUSE Bringing Atomic Open To Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-19T22:41:55Z"
+      "kind": "post",
+      "published_at": "2026-12-20T11:11:42.000Z"
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -92,22 +92,22 @@
       "published_at": "2026-12-19T15:17:34.000Z"
     },
     {
-      "title": "My Akademy 26 Experience",
-      "url": "https://chucklesdroid.xyz/posts/akademy26/akademy26/",
+      "title": "KAIChat and friends: December news",
+      "url": "https://famillemontel.org/kaichat-and-friends-december-news/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T04:39:00.000Z"
+      "published_at": "2026-12-19T12:00:00.000Z"
     },
     {
-      "title": "GNM Prediction; an open-source inference and optimization suite for GNM",
-      "url": "https://github.com/google/GNM/blob/main/gnm/prediction/README.md",
+      "title": "Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP",
+      "url": "https://www.mailclean.app",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-19T21:31:51Z"
+      "published_at": "2026-12-20T08:27:45Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
-      "url": "https://www.phoronix.com/news/SDL-3.6-Beta",
+      "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+      "url": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T20:53:11.000Z"
+      "published_at": "2026-12-20T11:01:11.000Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -164,6 +164,60 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
+      "title": "هواوي تستعرض دروس 2026 من مجتمع الألعاب في السعودية",
+      "url": "https://arabhardware.net/news/huawei-saudi-gaming-community-2026",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T07:55:00.000Z"
+    },
+    {
+      "title": "WAICO تبدأ عملها من شنغهاي.. الصين تقدّم بديلاً لمبادرات الذكاء الاصطناعي الغربية",
+      "url": "https://www.arageek.com/tech/waico-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b9%d9%85%d9%84%d9%87%d8%a7-%d9%85%d9%86-%d8%b4%d9%86%d8%ba%d9%87%d8%a7%d9%8a-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d9%82%d8%af%d9%91%d9%85-%d8%a8%d8%af%d9%8a%d9%84",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T11:07:33.000Z"
+    },
+    {
+      "title": "Kingston تحافظ على صدارة سوق وحدات SSD لمتاجر التجزئة في 2025",
+      "url": "https://arabhardware.net/news/kingston-retail-ssd-market-share-2025",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T07:51:22.000Z"
+    },
+    {
+      "title": "تيموثي شالاميه يرد على أزمة الباليه والأوبرا بالسخرية في Saturday Night Live",
+      "url": "https://www.arageek.com/art/%d8%aa%d9%8a%d9%85%d9%88%d8%ab%d9%8a-%d8%b4%d8%a7%d9%84%d8%a7%d9%85%d9%8a%d9%87-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%a3%d8%b2%d9%85%d8%a9-%d8%a7%d9%84%d8%a8%d8%a7%d9%84%d9%8a%d9%87-%d9%88%d8%a7",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T11:06:19.000Z"
+    },
+    {
+      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
+      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T06:54:28.000Z"
+    },
+    {
+      "title": "دراسة من ستانفورد: Galaxy Watch يرصد 94% من حالات انقطاع النفس المتوسطة والشديدة",
+      "url": "https://www.arageek.com/tech/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d9%86-%d8%b3%d8%aa%d8%a7%d9%86%d9%81%d9%88%d8%b1%d8%af-galaxy-watch-%d9%8a%d8%b1%d8%b5%d8%af-94-%d9%85%d9%86-%d8%ad%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%86%d9%82",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T11:03:58.000Z"
+    },
+    {
       "title": "سيف الدبابنة يمنح الأردن أول لقب عالمي في eFootball ببطولة WEC26!",
       "url": "https://arabhardware.net/news/jordan-efootball-wec26-world-champion",
       "source": "عرب هاردوير",
@@ -171,60 +225,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-19T23:13:44.000Z"
-    },
-    {
-      "title": "اختراق Quest Diagnostics: بيانات طبية لـ2.45 مليون شخص ربما وقعت في يد متسلل",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-quest-diagnostics-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d8%b7%d8%a8%d9%8a%d8%a9-%d9%84%d9%802-45-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b4%d8%ae%d8%b5-%d8%b1%d8%a8",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T00:08:35.000Z"
-    },
-    {
-      "title": "مايكروسوفت تقدّم موعدها للتشفير المقاوم للحوسبة الكمية إلى نهاية 2027",
-      "url": "https://arabhardware.net/news/microsoft-post-quantum-cryptography-2027",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-19T13:20:02.000Z"
-    },
-    {
-      "title": "Avengers: Doomsday ينال تقييم B ويكسر سجل السلسلة النظيف لدى الجمهور",
-      "url": "https://www.arageek.com/art/avengers-doomsday-%d9%8a%d9%86%d8%a7%d9%84-%d8%aa%d9%82%d9%8a%d9%8a%d9%85-b-%d9%88%d9%8a%d9%83%d8%b3%d8%b1-%d8%b3%d8%ac%d9%84-%d8%a7%d9%84%d8%b3%d9%84%d8%b3%d9%84%d8%a9-%d8%a7%d9%84%d9%86%d8%b8%d9%8a",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T00:05:49.000Z"
-    },
-    {
-      "title": "Xbox وSkydance تحولان Halo إلى فيلم سينمائي وWarcraft إلى مسلسل",
-      "url": "https://arabhardware.net/news/xbox-skydance-halo-film-warcraft-series",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-19T12:20:30.000Z"
-    },
-    {
-      "title": "Anthropic تطلق Rattle: لغة برمجة تثبت صحة الكود رياضياً في زمن الذكاء الاصطناعي",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b7%d9%84%d9%82-rattle-%d9%84%d8%ba%d8%a9-%d8%a8%d8%b1%d9%85%d8%ac%d8%a9-%d8%aa%d8%ab%d8%a8%d8%aa-%d8%b5%d8%ad%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d8%af-%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-19T23:09:12.000Z"
-    },
-    {
-      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
-      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T14:06:33.000Z"
     },
     {
       "title": "ثلاث ترقيات رئيسية في هاتف Huawei Nova Wide المنتظر",
@@ -236,13 +236,13 @@
       "published_at": "2026-12-19T17:51:26.000Z"
     },
     {
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
+      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
+      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T11:56:51.000Z"
+      "published_at": "2026-12-17T14:06:33.000Z"
     },
     {
       "title": "صورة مسربة لهاتف Honor X90 Pro Max تكشف شاشة جديدة وبطارية ضخمة",
@@ -254,13 +254,13 @@
       "published_at": "2026-12-19T17:46:16.000Z"
     },
     {
-      "title": "هونر تستعرض قدرات التصوير وتسجيل الصوت في هاتف Magic9 Pro Max",
-      "url": "https://aitnews.com/2026/12/17/%d9%87%d9%88%d9%86%d8%b1-%d9%82%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%b1-%d9%88%d8%aa%d8%b3%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%aa/",
+      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
+      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-17T11:01:50.000Z"
+      "published_at": "2026-12-17T11:56:51.000Z"
     },
     {
       "title": "هل تطلق سامسونج Galaxy S27 FE قريبًا؟ رصد أول دليل رسمي للهاتف الجديد",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ]
 }
