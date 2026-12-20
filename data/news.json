@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T16:38:14.381Z",
+  "generated_at": "2026-12-20T20:58:23.560Z",
   "items": [
     {
-      "title": "Distribution Release: Nura 26.12",
-      "url": "https://distrowatch.com/13078",
+      "title": "Distribution Release: VaeVictis OS 1.4",
+      "url": "https://distrowatch.com/13079",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T16:38:12.988Z"
+      "published_at": "2026-12-20T20:58:21.875Z"
     },
     {
-      "title": "llama.cpp b13548",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
-      "source": "llama.cpp",
+      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-20T14:22:49Z"
+      "kind": "post",
+      "published_at": "2026-12-20T20:53:35.000Z"
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -38,40 +38,40 @@
       "published_at": "2026-12-20T15:26:44.000Z"
     },
     {
-      "title": "Oxygen Labs: new experiments with styling",
-      "url": "https://filipfila.wordpress.com/2026/12/20/oxygen-labs-new-experiments-with-styling/",
+      "title": "C++: Safer Assignments",
+      "url": "https://cukic.co/2026/12/20/modernes-cpp-safer-assignments",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T08:15:58.000Z"
+      "published_at": "2026-12-20T16:13:00.000Z"
     },
     {
-      "title": "Open-source Claude Projects for all your subs",
-      "url": "https://twitter.com/backnotprop/status/2134674034579148899",
+      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+      "url": "https://motionscript.dev",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-20T16:31:01Z"
+      "published_at": "2026-12-20T19:30:58Z"
     },
     {
-      "title": "Distribution Release: Ryoku 2.0.1",
-      "url": "https://distrowatch.com/13077",
+      "title": "Distribution Release: Nura 26.12",
+      "url": "https://distrowatch.com/13078",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T16:38:12.988Z"
+      "published_at": "2026-12-20T20:58:21.875Z"
     },
     {
-      "title": "9to5Linux Weekly Roundup: December 20th, 2026",
-      "url": "https://9to5linux.com/9to5linux-weekly-roundup-december-20th-2026",
-      "source": "9to5Linux",
+      "title": "llama.cpp b13555",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-20T12:07:33.000Z"
+      "kind": "release",
+      "published_at": "2026-12-20T20:51:28Z"
     },
     {
       "title": "Quoting Maciej Cegłowski",
@@ -92,22 +92,22 @@
       "published_at": "2026-12-19T15:26:32.000Z"
     },
     {
-      "title": "KAIChat and friends: December news",
-      "url": "https://famillemontel.org/kaichat-and-friends-december-news/",
+      "title": "KDE - End of Year Fundraiser 2026 - Thanks!",
+      "url": "https://cullmann.dev/posts/kde-end-of-year-fundraiser-2026-thanks/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T12:00:00.000Z"
+      "published_at": "2026-12-20T16:00:00.000Z"
     },
     {
-      "title": "Origami Studio, Meta's tool for building prototypes, has been open-sourced",
-      "url": "https://origami.design/",
+      "title": "Show HN: Aleph – A free, open-source outliner",
+      "url": "https://macedotavares.github.io/aleph/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-20T15:06:52Z"
+      "published_at": "2026-12-20T19:23:58Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-      "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-      "source": "Phoronix",
+      "title": "Linux Kernel 7.4 Officially Released, This Is What’s New",
+      "url": "https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T11:35:22.000Z"
+      "published_at": "2026-12-20T20:48:32.000Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -164,6 +164,24 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
+      "title": "ليتوانيا تتوج بلقب بطل العالم في Counter-Strike 2 ببطولة WEC26!",
+      "url": "https://arabhardware.net/news/lithuania-cs2-wec26-world-champion",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T17:13:24.000Z"
+    },
+    {
+      "title": "أوراق ممزقة وخط يد من حركة القلم: مقاطع GPT-6.3 Astra تفتح ملف الخصوصية",
+      "url": "https://www.arageek.com/tech/%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d9%85%d9%85%d8%b2%d9%82%d8%a9-%d9%88%d8%ae%d8%b7-%d9%8a%d8%af-%d9%85%d9%86-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%82%d8%a7%d8%b7%d8%b9-gpt-6",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T20:07:13.000Z"
+    },
+    {
       "title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
       "url": "https://arabhardware.net/news/gemini-helium-free-access",
       "source": "عرب هاردوير",
@@ -173,13 +191,13 @@
       "published_at": "2026-12-20T14:48:43.000Z"
     },
     {
-      "title": "Anthropic تحجب أبحاث تدريب النماذج عن Claude.. قرار أمان أم ضربة للمنافسين؟",
-      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%ad%d8%ac%d8%a8-%d8%a3%d8%a8%d8%ad%d8%a7%d8%ab-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac-%d8%b9%d9%86-claude-%d9%82%d8%b1%d8%a7%d8%b1-%d8%a3%d9%85",
+      "title": "كولمان دومينغو يرد على تقليد كينان تومسون له في Saturday Night Live: أنا أضحك",
+      "url": "https://www.arageek.com/art/%d9%83%d9%88%d9%84%d9%85%d8%a7%d9%86-%d8%af%d9%88%d9%85%d9%8a%d9%86%d8%ba%d9%88-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%aa%d9%82%d9%84%d9%8a%d8%af-%d9%83%d9%8a%d9%86%d8%a7%d9%86-%d8%aa%d9%88%d9%85",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T16:07:48.000Z"
+      "published_at": "2026-12-20T20:06:01.000Z"
     },
     {
       "title": "دعوى ضد xAI وإيلون ماسك تتهم Grok بتشجيع المراهنات وتجاهل مؤشرات الخطر",
@@ -191,85 +209,40 @@
       "published_at": "2026-12-20T14:34:30.000Z"
     },
     {
-      "title": "قبل Marvel بسنوات.. حكاية Only You الذي جمع روبرت داوني جونيور وماريسا تومي",
-      "url": "https://www.arageek.com/art/%d9%82%d8%a8%d9%84-marvel-%d8%a8%d8%b3%d9%86%d9%88%d8%a7%d8%aa-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-only-you-%d8%a7%d9%84%d8%b0%d9%8a-%d8%ac%d9%85%d8%b9-%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%af%d8%a7%d9%88",
+      "title": "و هكذا بدأ تويتر!",
+      "url": "https://www.arageek.com/how-twitter-started",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T16:05:55.000Z"
+      "published_at": "2026-12-20T20:00:00.000Z"
     },
     {
-      "title": "جهاز HONOR X10 Note يجمع بين الهاتف والتابلت ببطارية ضخمة",
-      "url": "https://arabhardware.net/news/honor-x10-note-tablet-details",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T14:17:55.000Z"
-    },
-    {
-      "title": "إعلان وظيفة يكشف خطة آبل: Siri يتحول إلى وكيل ينجز المهام على iPhone",
-      "url": "https://www.arageek.com/tech/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d8%ae%d8%b7%d8%a9-%d8%a2%d8%a8%d9%84-siri-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d9%88%d9%83%d9%8a",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T16:03:50.000Z"
-    },
-    {
-      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
-      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-20T06:54:28.000Z"
-    },
-    {
-      "title": "ثلاث ترقيات رئيسية في هاتف Huawei Nova Wide المنتظر",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%ab%d9%84%d8%a7%d8%ab-%d8%aa%d8%b1%d9%82%d9%8a%d8%a7%d8%aa-%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-wide-%d8%a7%d9%84%d9%85%d9%86%d8%aa%d8%b8%d8%b1/",
+      "title": "تسريب: Motorola Razr Flex 27 قد يصدر بشريحة Snapdragon 8 Gen 5 جديدة",
+      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-motorola-razr-flex-27-%d9%82%d8%af-%d9%8a%d8%b5%d8%af%d8%b1-%d8%a8%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-snapdragon-8-gen-5-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T17:51:26.000Z"
+      "published_at": "2026-12-20T17:49:54.000Z"
     },
     {
-      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
-      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T14:06:33.000Z"
-    },
-    {
-      "title": "صورة مسربة لهاتف Honor X90 Pro Max تكشف شاشة جديدة وبطارية ضخمة",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d8%b5%d9%88%d8%b1%d8%a9-%d9%85%d8%b3%d8%b1%d8%a8%d8%a9-%d9%84%d9%87%d8%a7%d8%aa%d9%81-honor-x90-pro-max-%d8%aa%d9%83%d8%b4%d9%81-%d8%b4%d8%a7%d8%b4%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%88%d8%a8/",
+      "title": "تسريب مواصفات Google Pixel 11a عبر متجر أسترالي يكشف عن ترقيات محدودة",
+      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa-google-pixel-11a-%d8%b9%d8%a8%d8%b1-%d9%85%d8%aa%d8%ac%d8%b1-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T17:46:16.000Z"
+      "published_at": "2026-12-20T17:45:46.000Z"
     },
     {
-      "title": "فيوز فاينانس تحصل على موافقتين تنظيميتين لتوسيع خدمات المدفوعات في الإمارات",
-      "url": "https://aitnews.com/2026/12/17/%d9%81%d9%8a%d9%88%d8%b2-%d9%81%d8%a7%d9%8a%d9%86%d8%a7%d9%86%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%81%d9%88%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-17T11:56:51.000Z"
-    },
-    {
-      "title": "هل تطلق سامسونج Galaxy S27 FE قريبًا؟ رصد أول دليل رسمي للهاتف الجديد",
-      "url": "https://www.tech-wd.com/wd/2026/12/19/%d9%87%d9%84-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-galaxy-s27-fe-%d9%82%d8%b1%d9%8a%d8%a8%d9%8b%d8%a7%d8%9f-%d8%b1%d8%b5%d8%af-%d8%a3%d9%88%d9%84-%d8%af%d9%84%d9%8a%d9%84/",
+      "title": "تحديث One UI 9.5 بيتا سيصل لـ 11 جهاز جديد من سامسونج قريباً",
+      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-5-%d8%a8%d9%8a%d8%aa%d8%a7-%d8%b3%d9%8a%d8%b5%d9%84-%d9%84%d9%80-11-%d8%ac%d9%87%d8%a7%d8%b2-%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d9%86-%d8%b3%d8%a7%d9%85%d8%b3/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-19T17:41:43.000Z"
+      "published_at": "2026-12-20T17:31:15.000Z"
     }
   ],
   "sources": [
@@ -395,8 +368,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "أراجيك",
@@ -406,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 5
     }
   ]
 }
