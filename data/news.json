@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-21T13:57:18.317Z",
+  "generated_at": "2026-12-21T23:57:27.104Z",
   "items": [
     {
-      "title": "Distribution Release: VaeVictis OS 1.4",
-      "url": "https://distrowatch.com/13079",
+      "title": "DistroWatch Weekly, Issue 1204",
+      "url": "https://distrowatch.com/13080",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T13:57:16.476Z"
+      "published_at": "2026-12-21T23:57:25.174Z"
     },
     {
-      "title": "SparkyLinux 8.5 Released with Linux Kernel 7.4 Support and Debian 13.8 Base",
-      "url": "https://9to5linux.com/sparkylinux-8-5-released-with-linux-kernel-7-4-support-and-debian-13-8-base",
-      "source": "9to5Linux",
+      "title": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
+      "url": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T13:35:31.000Z"
+      "published_at": "2026-12-21T22:42:29.000Z"
     },
     {
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T22:50:17.000Z"
+      "published_at": "2026-12-21T23:47:39.000Z"
     },
     {
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "source": "BleepingComputer",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T12:56:24.000Z"
+      "published_at": "2026-12-21T23:05:56.000Z"
     },
     {
       "title": "Three visions of digital sovereignty: a new series at Tagoross",
@@ -47,49 +47,49 @@
       "published_at": "2026-12-21T07:00:00.000Z"
     },
     {
-      "title": "Show HN: An open-source replacement for Gradle's Build Cache Node",
-      "url": "https://fosterstack.com/",
+      "title": "Open Source, Inc",
+      "url": "https://maevyn.codes/open-source-inc",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-21T13:54:42Z"
+      "published_at": "2026-12-21T22:55:38Z"
     },
     {
-      "title": "DistroWatch Weekly, Issue 1204",
-      "url": "https://distrowatch.com/13080",
+      "title": "Distribution Release: VaeVictis OS 1.4",
+      "url": "https://distrowatch.com/13079",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T13:57:16.475Z"
+      "published_at": "2026-12-21T23:57:25.174Z"
     },
     {
-      "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
-      "source": "Phoronix",
+      "title": "llama.cpp b13584",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-21T13:27:57.000Z"
+      "kind": "release",
+      "published_at": "2026-12-21T21:23:16Z"
     },
     {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-19T23:56:01.000Z"
+      "published_at": "2026-12-21T20:27:51.000Z"
     },
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "The Hacker News",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T12:29:54.000Z"
+      "published_at": "2026-12-21T23:00:16.000Z"
     },
     {
       "title": "Tellico 4.3.2 Released",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-20T22:01:17.000Z"
     },
     {
-      "title": "LibreOffice is and will always be free and open source software",
-      "url": "https://fosstodon.org/@libreoffice/117818128695322872",
+      "title": "Show HN: BLogic MCU – our open-source RISC-V microcontroller",
+      "url": "https://github.com/BLogic-Microelectronic/BLogic-MCU",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-21T13:23:15Z"
+      "published_at": "2026-12-21T22:54:55Z"
     },
     {
       "title": "Announcing Flock to Fedora 2027",
@@ -119,40 +119,40 @@
       "published_at": "2026-12-21T08:00:00.000Z"
     },
     {
-      "title": "llama.cpp b13569",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13569",
-      "source": "llama.cpp",
+      "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+      "url": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-21T13:10:16Z"
+      "kind": "post",
+      "published_at": "2026-12-21T20:06:31.000Z"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-18T16:00:00.000Z"
+      "published_at": "2026-12-21T18:12:39.000Z"
     },
     {
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "source": "The Hacker News",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T12:21:36.000Z"
+      "published_at": "2026-12-21T21:02:55.000Z"
     },
     {
-      "title": "GNOME Foundation News: Let’s Build the Future of GNOME Together",
-      "url": "https://blogs.gnome.org/foundation/2026/11/18/lets-build-the-future-of-gnome-together/",
+      "title": "This Week in GNOME: #275 Grand Theft Auto-Paste",
+      "url": "https://thisweek.gnome.org/posts/2026/11/twig-275/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-18T16:44:01.000Z"
+      "published_at": "2026-11-20T22:17:24.000Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -164,112 +164,112 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "الذكاء الاصطناعي في الحكومات العربية.. مَن ينجز معاملتك ومَن يملك القرار؟",
-      "url": "https://aitnews.com/2026/12/21/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a/",
+      "title": "سبيس إكس تلتقط معزّز «سوبر هيفي» من الجيل الثالث للمرة الأولى",
+      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d8%aa%d9%82%d8%a7%d8%b7-%d9%85%d8%b9%d8%b2%d8%b2-%d8%a7%d9%84%d8%ac%d9%8a%d9%84-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T13:00:15.000Z"
+      "published_at": "2026-12-21T23:05:56.000Z"
     },
     {
-      "title": "Epic Games تمنع تدريب الذكاء الاصطناعي على Fortnite رغم حماسها له",
-      "url": "https://www.arageek.com/tech/epic-games-%d8%aa%d9%85%d9%86%d8%b9-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%b9%d9%84%d9%89-fortnite-%d8%b1%d8%ba",
+      "title": "GPT-6.2 Cyber: نموذج OpenAI الجديد يربط الثغرات ويصل إلى صلاحيات الجذر وحده",
+      "url": "https://www.arageek.com/tech/gpt-6-2-cyber-%d9%86%d9%85%d9%88%d8%b0%d8%ac-openai-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d9%88%d9%8a%d8%b5%d9%84-%d8%a5%d9%84",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T13:07:18.000Z"
+      "published_at": "2026-12-21T23:09:07.000Z"
     },
     {
-      "title": "أبوظبي تستعد لإطلاق خدمة نقل العينات الطبية بالطائرات المسيّرة في 2027",
-      "url": "https://aitnews.com/2026/12/21/%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%8a%d9%86%d8%a7%d8%aa-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa/",
+      "title": "OpenAI تتيح نموذج GPT-6.2 Cyber لمؤسسات مختارة بموافقة خاصة",
+      "url": "https://aitnews.com/2026/12/22/%d8%a5%d8%aa%d8%a7%d8%ad%d8%a9-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T11:17:19.000Z"
+      "published_at": "2026-12-21T23:04:54.000Z"
     },
     {
-      "title": "كيف يفتح Dune: Part Three الباب أمام فيلم Children of Dune؟",
-      "url": "https://www.arageek.com/art/%d9%83%d9%8a%d9%81-%d9%8a%d9%81%d8%aa%d8%ad-dune-part-three-%d8%a7%d9%84%d8%a8%d8%a7%d8%a8-%d8%a3%d9%85%d8%a7%d9%85-%d9%81%d9%8a%d9%84%d9%85-children-of-dune%d8%9f",
+      "title": "هيئة محلفين تُلزم جامعة USC بدفع 25 مليون دولار لطلاب خدعهم تصنيف مُضلِّل",
+      "url": "https://www.arageek.com/edu/%d9%87%d9%8a%d8%a6%d8%a9-%d9%85%d8%ad%d9%84%d9%81%d9%8a%d9%86-%d8%aa%d9%8f%d9%84%d8%b2%d9%85-%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-usc-%d8%a8%d8%af%d9%81%d8%b9-25-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T13:06:20.000Z"
+      "published_at": "2026-12-21T23:05:59.000Z"
     },
     {
-      "title": "تجربة Modern Warfare 4 المجانية تنتهي اليوم | الموعد في مصر والسعودية",
-      "url": "https://arabhardware.net/news/modern-warfare-4-free-trial-ends",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-21T10:17:54.000Z"
-    },
-    {
-      "title": "وكلاء الذكاء الاصطناعي قبل 2027: أين ينجحون فعلاً وأين تسبق الضجة الواقع؟",
-      "url": "https://www.arageek.com/edu/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%82%d8%a8%d9%84-2027-%d8%a3%d9%8a%d9%86-%d9%8a%d9%86%d8%ac%d8%ad%d9%88",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-21T13:05:45.000Z"
-    },
-    {
-      "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
-      "url": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027/",
+      "title": "الكونغرس يقرّ قيودًا على تصدير رقاقات الذكاء الاصطناعي واستخدامها عبر السحابة",
+      "url": "https://aitnews.com/2026/12/22/%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d9%88%d9%82%d9%8a%d9%88%d8%af-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T09:09:31.000Z"
+      "published_at": "2026-12-21T23:03:36.000Z"
     },
     {
-      "title": "تسريب: Motorola Razr Flex 27 قد يصدر بشريحة Snapdragon 8 Gen 5 جديدة",
-      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-motorola-razr-flex-27-%d9%82%d8%af-%d9%8a%d8%b5%d8%af%d8%b1-%d8%a8%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-snapdragon-8-gen-5-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/",
-      "source": "عالم التقنية",
+      "title": "دانيال رادكليف يحسم موقفه: لن أعود إلى دور هاري بوتر في Cursed Child",
+      "url": "https://www.arageek.com/art/%d8%af%d8%a7%d9%86%d9%8a%d8%a7%d9%84-%d8%b1%d8%a7%d8%af%d9%83%d9%84%d9%8a%d9%81-%d9%8a%d8%ad%d8%b3%d9%85-%d9%85%d9%88%d9%82%d9%81%d9%87-%d9%84%d9%86-%d8%a3%d8%b9%d9%88%d8%af-%d8%a5%d9%84%d9%89-%d8%af",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T17:49:54.000Z"
+      "published_at": "2026-12-21T23:05:52.000Z"
     },
     {
-      "title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
-      "url": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
+      "title": "8 ميزات خفية في حاسبة آيفون وآيباد.. كيف تستخدمها؟",
+      "url": "https://arabhardware.net/how/apple-calculator-hidden-features-guide",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T01:13:53.000Z"
+      "published_at": "2026-12-21T17:53:54.000Z"
     },
     {
-      "title": "تسريب مواصفات Google Pixel 11a عبر متجر أسترالي يكشف عن ترقيات محدودة",
-      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa-google-pixel-11a-%d8%b9%d8%a8%d8%b1-%d9%85%d8%aa%d8%ac%d8%b1-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4/",
+      "title": "دعم أوامر ChatGPT الصوتية قادم لهواتف سامسونج جالاكسي… متى يصل؟",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d8%af%d8%b9%d9%85-%d8%a3%d9%88%d8%a7%d9%85%d8%b1-chatgpt-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d9%82%d8%a7%d8%af%d9%85-%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T17:45:46.000Z"
+      "published_at": "2026-12-21T18:04:41.000Z"
     },
     {
-      "title": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/senate-chip-export-control-bills",
+      "title": "وكلاء OpenAI يؤجلون تحسين الرقائق لإقامة حفل زفاف!",
+      "url": "https://arabhardware.net/news/openai-agents-chip-task-deviation",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-21T00:13:27.000Z"
+      "published_at": "2026-12-21T17:18:38.000Z"
     },
     {
-      "title": "تحديث One UI 9.5 بيتا سيصل لـ 11 جهاز جديد من سامسونج قريباً",
-      "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-one-ui-9-5-%d8%a8%d9%8a%d8%aa%d8%a7-%d8%b3%d9%8a%d8%b5%d9%84-%d9%84%d9%80-11-%d8%ac%d9%87%d8%a7%d8%b2-%d8%ac%d8%af%d9%8a%d8%af-%d9%85%d9%86-%d8%b3%d8%a7%d9%85%d8%b3/",
+      "title": "معالج Snapdragon 8 Elite Extreme Gen 7 قد يخيب توقعات المستخدمين في أداء الذاكرة",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%85%d8%b9%d8%a7%d9%84%d8%ac-snapdragon-8-elite-extreme-gen-7-%d9%82%d8%af-%d9%8a%d8%ae%d9%8a%d8%a8-%d8%aa%d9%88%d9%82%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%86/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T17:31:15.000Z"
+      "published_at": "2026-12-21T18:00:47.000Z"
+    },
+    {
+      "title": "الصين ترد على مشروعات قوانين أمريكية لتقييد تصدير رقائق الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/china-mfa-response-chip-export-bills",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-21T17:02:58.000Z"
+    },
+    {
+      "title": "هواوي تطرح Mate X8 Collector’s Edition بسعة تخزين 2 تيرابايت في الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/21/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d8%b1%d8%ad-mate-x8-collectors-edition-%d8%a8%d8%b3%d8%b9%d8%a9-%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-2-%d8%aa%d9%8a%d8%b1%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-21T17:53:46.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 5
     }
   ]
 }
