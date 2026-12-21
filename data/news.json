@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-20T20:58:23.560Z",
+  "generated_at": "2026-12-21T03:30:01.219Z",
   "items": [
+    {
+      "title": "DistroWatch Weekly, Issue 1204",
+      "url": "https://distrowatch.com/13080",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-21T03:29:59.122Z"
+    },
+    {
+      "title": "GNU Linux-Libre 7.4 Kernel Is Now Available for Software Freedom Lovers",
+      "url": "https://9to5linux.com/gnu-linux-libre-7-4-kernel-is-now-available-for-software-freedom-lovers",
+      "source": "9to5Linux",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-21T02:34:12.000Z"
+    },
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-20T22:50:17.000Z"
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-20T15:26:44.000Z"
+    },
+    {
+      "title": "Tellico 4.3.2 Released",
+      "url": "https://tellico-project.org/tellico-4-3-2/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-20T22:01:17.000Z"
+    },
+    {
+      "title": "Show HN: Barry – A new open-source barcode decoding library",
+      "url": "https://s1artie.github.io/barry/",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-20T21:45:00Z"
+    },
     {
       "title": "Distribution Release: VaeVictis OS 1.4",
       "url": "https://distrowatch.com/13079",
@@ -8,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T20:58:21.875Z"
+      "published_at": "2026-12-21T03:29:59.122Z"
     },
     {
-      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
-      "url": "https://www.phoronix.com/news/Linux-7.4-Released",
-      "source": "Phoronix",
+      "title": "MX Linux 25.4 “Infinity” Is Out with Linux Kernel 7.3, Based on Debian 13.8",
+      "url": "https://9to5linux.com/mx-linux-25-4-infinity-is-out-with-linux-kernel-7-3-based-on-debian-13-8",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T20:53:35.000Z"
+      "published_at": "2026-12-21T01:55:38.000Z"
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -29,13 +83,13 @@
       "published_at": "2026-12-19T23:56:01.000Z"
     },
     {
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T15:26:44.000Z"
+      "published_at": "2026-12-19T15:26:32.000Z"
     },
     {
       "title": "C++: Safer Assignments",
@@ -56,60 +110,6 @@
       "published_at": "2026-12-20T19:30:58Z"
     },
     {
-      "title": "Distribution Release: Nura 26.12",
-      "url": "https://distrowatch.com/13078",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-20T20:58:21.875Z"
-    },
-    {
-      "title": "llama.cpp b13555",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
-      "source": "llama.cpp",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-20T20:51:28Z"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-19T21:53:24.000Z"
-    },
-    {
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "BleepingComputer",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-19T15:26:32.000Z"
-    },
-    {
-      "title": "KDE - End of Year Fundraiser 2026 - Thanks!",
-      "url": "https://cullmann.dev/posts/kde-end-of-year-fundraiser-2026-thanks/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-20T16:00:00.000Z"
-    },
-    {
-      "title": "Show HN: Aleph – A free, open-source outliner",
-      "url": "https://macedotavares.github.io/aleph/",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-20T19:23:58Z"
-    },
-    {
       "title": "How to upgrade to Linux Mint 27",
       "url": "https://blog.linuxmint.com/?p=5132",
       "source": "Linux Mint",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "Linux Kernel 7.4 Officially Released, This Is What’s New",
-      "url": "https://9to5linux.com/linux-kernel-7-4-officially-released-this-is-whats-new",
-      "source": "9to5Linux",
+      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+      "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-20T20:48:32.000Z"
+      "published_at": "2026-12-21T01:17:27.000Z"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -164,58 +164,67 @@
       "published_at": "2026-12-18T12:20:34.000Z"
     },
     {
-      "title": "ليتوانيا تتوج بلقب بطل العالم في Counter-Strike 2 ببطولة WEC26!",
-      "url": "https://arabhardware.net/news/lithuania-cs2-wec26-world-champion",
+      "title": "البرازيل تتوج بلقب بطل العالم في Counter-Strike 2 للسيدات ببطولة WEC26!",
+      "url": "https://arabhardware.net/news/brazil-cs2-women-wec26-champions",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T17:13:24.000Z"
+      "published_at": "2026-12-21T01:13:53.000Z"
     },
     {
-      "title": "أوراق ممزقة وخط يد من حركة القلم: مقاطع GPT-6.3 Astra تفتح ملف الخصوصية",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d9%85%d9%85%d8%b2%d9%82%d8%a9-%d9%88%d8%ae%d8%b7-%d9%8a%d8%af-%d9%85%d9%86-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%82%d8%a7%d8%b7%d8%b9-gpt-6",
+      "title": "Artex: أداة صنعها باحث صيني لحماية الشبكات فحوّلها القراصنة إلى سلاح ضد البنوك",
+      "url": "https://www.arageek.com/tech/artex-%d8%a3%d8%af%d8%a7%d8%a9-%d8%b5%d9%86%d8%b9%d9%87%d8%a7-%d8%a8%d8%a7%d8%ad%d8%ab-%d8%b5%d9%8a%d9%86%d9%8a-%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d8%a7%d8%aa-%d9%81",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T20:07:13.000Z"
+      "published_at": "2026-12-21T00:07:30.000Z"
     },
     {
-      "title": "جوجل تتيح Gemini Helium مجانًا في التطبيق لكن بشرط!",
-      "url": "https://arabhardware.net/news/gemini-helium-free-access",
+      "title": "مجلس الشيوخ الأمريكي يقر قيودًا جديدة على تصدير رقائق الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/senate-chip-export-control-bills",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T14:48:43.000Z"
+      "published_at": "2026-12-21T00:13:27.000Z"
     },
     {
-      "title": "كولمان دومينغو يرد على تقليد كينان تومسون له في Saturday Night Live: أنا أضحك",
-      "url": "https://www.arageek.com/art/%d9%83%d9%88%d9%84%d9%85%d8%a7%d9%86-%d8%af%d9%88%d9%85%d9%8a%d9%86%d8%ba%d9%88-%d9%8a%d8%b1%d8%af-%d8%b9%d9%84%d9%89-%d8%aa%d9%82%d9%84%d9%8a%d8%af-%d9%83%d9%8a%d9%86%d8%a7%d9%86-%d8%aa%d9%88%d9%85",
+      "title": "توم كروز يحتفل بـ Dunesday بتذكرتين لـ Dune: Part Three وAvengers: Doomsday",
+      "url": "https://www.arageek.com/art/%d8%aa%d9%88%d9%85-%d9%83%d8%b1%d9%88%d8%b2-%d9%8a%d8%ad%d8%aa%d9%81%d9%84-%d8%a8%d9%80-dunesday-%d8%a8%d8%aa%d8%b0%d9%83%d8%b1%d8%aa%d9%8a%d9%86-%d9%84%d9%80-dune-part-three-%d9%88avengers-doomsday",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T20:06:01.000Z"
+      "published_at": "2026-12-21T00:05:53.000Z"
     },
     {
-      "title": "دعوى ضد xAI وإيلون ماسك تتهم Grok بتشجيع المراهنات وتجاهل مؤشرات الخطر",
-      "url": "https://arabhardware.net/news/grok-webb-lawsuit",
+      "title": "HONOR وفريق Falcons يطلقان بطولة HONOR Pro Challenge للعبة PUBG MOBILE",
+      "url": "https://arabhardware.net/news/honor-falcons-pubg-mobile-tournament",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T14:34:30.000Z"
+      "published_at": "2026-12-20T23:13:39.000Z"
     },
     {
-      "title": "و هكذا بدأ تويتر!",
-      "url": "https://www.arageek.com/how-twitter-started",
+      "title": "ساتيا ناديلا يحذّر: الذكاء الاصطناعي يمنح المهاجمين قدرات كانت حكراً على الدول",
+      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d8%aa%d9%8a%d8%a7-%d9%86%d8%a7%d8%af%d9%8a%d9%84%d8%a7-%d9%8a%d8%ad%d8%b0%d9%91%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-20T20:00:00.000Z"
+      "published_at": "2026-12-20T23:07:03.000Z"
+    },
+    {
+      "title": "هايسنس تعتزم الكشف عن أول تلفزيون من نوعه في العالم",
+      "url": "https://aitnews.com/2026/12/21/%d9%87%d8%a7%d9%8a%d8%b3%d9%86%d8%b3-%d8%aa%d8%b9%d8%aa%d8%b2%d9%85-%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86-rgb-miniled-%d8%a8%d8%a3%d8%b1%d8%a8%d8%b9/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T21:55:07.000Z"
     },
     {
       "title": "تسريب: Motorola Razr Flex 27 قد يصدر بشريحة Snapdragon 8 Gen 5 جديدة",
@@ -227,6 +236,15 @@
       "published_at": "2026-12-20T17:49:54.000Z"
     },
     {
+      "title": "إيبوري تعزز حضورها الإقليمي من دبي وتعيّن أليكس سامرز عضوًا منتدبًا",
+      "url": "https://aitnews.com/2026/12/20/%d8%a5%d9%8a%d8%a8%d9%88%d8%b1%d9%8a-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%ad%d8%b6%d9%88%d8%b1%d9%87%d8%a7-%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a-%d9%85%d9%86-%d8%af%d8%a8%d9%8a/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-20T06:54:28.000Z"
+    },
+    {
       "title": "تسريب مواصفات Google Pixel 11a عبر متجر أسترالي يكشف عن ترقيات محدودة",
       "url": "https://www.tech-wd.com/wd/2026/12/20/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa-google-pixel-11a-%d8%b9%d8%a8%d8%b1-%d9%85%d8%aa%d8%ac%d8%b1-%d8%a3%d8%b3%d8%aa%d8%b1%d8%a7%d9%84%d9%8a-%d9%8a%d9%83%d8%b4/",
       "source": "عالم التقنية",
@@ -234,6 +252,15 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-20T17:45:46.000Z"
+    },
+    {
+      "title": "معهد أوميغا يطلق منصة للبحث العلمي باستخدام وكلاء الذكاء الاصطناعي",
+      "url": "https://aitnews.com/2026/12/17/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%84%d9%84%d8%a8%d8%ad%d8%ab/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-17T14:06:33.000Z"
     },
     {
       "title": "تحديث One UI 9.5 بيتا سيصل لـ 11 جهاز جديد من سامسونج قريباً",
@@ -368,8 +395,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "أراجيك",
@@ -379,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 3
     }
   ]
 }
