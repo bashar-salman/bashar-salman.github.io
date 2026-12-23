@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:41:16.932Z",
+  "generated_at": "2026-12-23T04:21:05.385Z",
   "items": [
     {
       "title": "Distribution Release: Finnix 252",
@@ -8,25 +8,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T22:40:58.176Z"
+      "published_at": "2026-12-23T04:21:00.952Z"
     },
     {
-      "title": "Unpatched vulnerability affecting Forgejo instances",
-      "url": "https://lwn.net/Articles/1115798/",
-      "source": "LWN",
+      "title": "llama.cpp b13641",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-22T21:55:36.000Z"
+      "kind": "release",
+      "published_at": "2026-12-23T04:09:08Z"
     },
     {
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T23:59:32.000Z"
+      "published_at": "2026-12-22T23:58:27.000Z"
     },
     {
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -38,22 +38,22 @@
       "published_at": "2026-12-22T22:32:06.000Z"
     },
     {
-      "title": "Introducing KConfigEditor",
-      "url": "https://nicolasfella.de/posts/introducing-kconfigeditor/?utm_source=atom_feed",
+      "title": "Proprietary software will die in 2027 or late 2028 (with us?)",
+      "url": "https://thelibre.news/proprietary-software-will-die-in-2027-or-late-2028-with-us/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T18:40:00.000Z"
+      "published_at": "2026-12-22T22:48:53.000Z"
     },
     {
-      "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
-      "url": "https://cryzo.dev/",
+      "title": "Chronon, HRT's open-source high-performance profiler",
+      "url": "https://www.hudsonrivertrading.com/hrtbeat/announcing-chronon/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-22T19:47:18Z"
+      "published_at": "2026-12-23T04:02:09Z"
     },
     {
       "title": "Distribution Release: SliTaz 5.1",
@@ -62,25 +62,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T22:40:58.176Z"
+      "published_at": "2026-12-23T04:21:00.952Z"
     },
     {
-      "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+      "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T21:45:00.000Z"
+      "published_at": "2026-12-23T01:32:58.000Z"
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T23:47:39.000Z"
+      "published_at": "2026-12-22T23:57:20.000Z"
     },
     {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -92,22 +92,13 @@
       "published_at": "2026-12-22T21:25:12.000Z"
     },
     {
-      "title": "Eurotrip 2026 (Akademy Edition): Day 0",
-      "url": "https://meander.site/posts/akademy26-day0",
+      "title": "Introducing KConfigEditor",
+      "url": "https://nicolasfella.de/posts/introducing-kconfigeditor/?utm_source=atom_feed",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T02:00:00.000Z"
-    },
-    {
-      "title": "Show HN: YtimesY – an open source coding app that can modify itself",
-      "url": "https://github.com/y-times-y/ytimesy",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-22T19:11:29Z"
+      "published_at": "2026-12-22T18:40:00.000Z"
     },
     {
       "title": "Announcing Flock to Fedora 2027",
@@ -119,13 +110,13 @@
       "published_at": "2026-12-21T08:00:00.000Z"
     },
     {
-      "title": "llama.cpp b13638",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-      "source": "llama.cpp",
+      "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+      "url": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-22T21:04:11Z"
+      "kind": "post",
+      "published_at": "2026-12-22T22:53:00.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -146,13 +137,13 @@
       "published_at": "2026-12-22T17:42:41.000Z"
     },
     {
-      "title": "Ignacio Casal Quinteiro: Mundi",
-      "url": "https://blogs.gnome.org/nacho/2026/11/21/mundi/",
+      "title": "Jussi Pakkanen: Welcome to Soviet Union 2.0, comrade",
+      "url": "https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-21T12:54:56.000Z"
+      "published_at": "2026-11-21T18:21:05.330Z"
     },
     {
       "title": "How to upgrade to Linux Mint 27",
@@ -164,67 +155,67 @@
       "published_at": "2026-12-19T14:02:31.000Z"
     },
     {
-      "title": "CES 2027: ثلاجة جديدة من سامسونج بسعة 702 لتر وفرن يتعرف على المكونات",
-      "url": "https://arabhardware.net/news/samsung-bespoke-ai-ces-2027",
+      "title": "Unpatched vulnerability affecting Forgejo instances",
+      "url": "https://lwn.net/Articles/1115798/",
+      "source": "LWN",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-22T21:55:36.000Z"
+    },
+    {
+      "title": "OpenAI تشرح لماذا أوقفت تجارب فرق الوكلاء بأحد نماذجها نحو 6 أسابيع",
+      "url": "https://arabhardware.net/news/openai-safety-cases-research",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T19:46:39.000Z"
+      "published_at": "2026-12-23T02:03:50.000Z"
     },
     {
-      "title": "تقييم مستقل: نماذج Anthropic الداخلية كان يمكنها تقويض الرقابة عليها دون أن تُكشف",
-      "url": "https://www.arageek.com/tech/%d8%aa%d9%82%d9%8a%d9%8a%d9%85-%d9%85%d8%b3%d8%aa%d9%82%d9%84-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d9%83%d8%a7%d9%86-%d9%8a%d9%85%d9%83%d9%86",
+      "title": "ملاحظات Claude البحثية عن التشفير تتزامن مع قفزة البيتكوين 8% وتهدئة مخاوف الكمّ",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d8%a7%d8%ad%d8%b8%d8%a7%d8%aa-claude-%d8%a7%d9%84%d8%a8%d8%ad%d8%ab%d9%8a%d8%a9-%d8%b9%d9%86-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d8%aa%d8%aa%d8%b2%d8%a7%d9%85%d9%86-%d9%85%d8%b9",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T22:08:15.000Z"
+      "published_at": "2026-12-23T00:07:22.000Z"
     },
     {
-      "title": "مهارات مزيفة لوكلاء الذكاء الاصطناعي تسرق كلمات المرور على ويندوز!",
-      "url": "https://arabhardware.net/news/skills-sh-malicious-agent-skills",
+      "title": "Capcom تفتح باب الطلب المسبق لتوسعة Resident Evil Requiem القصصية!",
+      "url": "https://arabhardware.net/news/resident-evil-requiem-echoes-of-spencer",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T19:36:22.000Z"
+      "published_at": "2026-12-23T01:44:32.000Z"
     },
     {
-      "title": "كيف نجا Spartacus: House of Ashur من الإلغاء ووجد بيتاً جديداً على MGM+",
-      "url": "https://www.arageek.com/art/%d9%83%d9%8a%d9%81-%d9%86%d8%ac%d8%a7-spartacus-house-of-ashur-%d9%85%d9%86-%d8%a7%d9%84%d8%a5%d9%84%d8%ba%d8%a7%d8%a1-%d9%88%d9%88%d8%ac%d8%af-%d8%a8%d9%8a%d8%aa%d8%a7%d9%8b-%d8%ac%d8%af%d9%8a%d8%af",
+      "title": "كريس هيمسورث يوجه رسالة امتنان لجمهور ثور بعد نجاح Avengers: Doomsday",
+      "url": "https://www.arageek.com/art/%d9%83%d8%b1%d9%8a%d8%b3-%d9%87%d9%8a%d9%85%d8%b3%d9%88%d8%b1%d8%ab-%d9%8a%d9%88%d8%ac%d9%87-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%a7%d9%85%d8%aa%d9%86%d8%a7%d9%86-%d9%84%d8%ac%d9%85%d9%87%d9%88%d8%b1",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T22:06:09.000Z"
+      "published_at": "2026-12-23T00:05:53.000Z"
     },
     {
-      "title": "متصفح Arc يتوقف نهائيًا على ماك وويندوز مع تعطيل جميع حساباته",
-      "url": "https://arabhardware.net/news/arc-browser-shutdown",
+      "title": "MSI تُحمس جمهورها للوحة الأم الفائقة MEG Z990 ACE",
+      "url": "https://arabhardware.net/news/msi-reveals-meg-z990-ace",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T18:19:37.000Z"
+      "published_at": "2026-12-22T23:19:32.000Z"
     },
     {
-      "title": "OpenAI تشترط ملف أمان معتمداً لكل تجربة بحثية بعد حادثة Hugging Face",
-      "url": "https://www.arageek.com/tech/openai-%d8%aa%d8%b4%d8%aa%d8%b1%d8%b7-%d9%85%d9%84%d9%81-%d8%a3%d9%85%d8%a7%d9%86-%d9%85%d8%b9%d8%aa%d9%85%d8%af%d8%a7%d9%8b-%d9%84%d9%83%d9%84-%d8%aa%d8%ac%d8%b1%d8%a8%d8%a9-%d8%a8%d8%ad%d8%ab%d9%8a",
+      "title": "تسريب قد يطال 27.57 مليون سجل لدى Sompo Japan عبر شركة خارجية",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%82%d8%af-%d9%8a%d8%b7%d8%a7%d9%84-27-57-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%b3%d8%ac%d9%84-%d9%84%d8%af%d9%89-sompo-japan-%d8%b9%d8%a8%d8%b1-%d8%b4%d8%b1%d9%83%d8%a9",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-22T21:08:40.000Z"
-    },
-    {
-      "title": "«LAB7» يختار 10 شركات ناشئة للذكاء الاصطناعي الصناعي وأشباه الموصلات",
-      "url": "https://aitnews.com/2026/12/22/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d9%88%d8%a3%d8%b4%d8%a8%d8%a7%d9%87-%d8%a7%d9%84%d9%85%d9%88%d8%b5%d9%84%d8%a7%d8%aa/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-22T16:43:56.000Z"
+      "published_at": "2026-12-22T23:07:48.000Z"
     },
     {
       "title": "كاميرا بـ 56 دولار قد توفر عليك آلاف الدولارات عند وقوع حادث مروري",
@@ -236,15 +227,6 @@
       "published_at": "2026-12-22T16:28:34.000Z"
     },
     {
-      "title": "بروف بوينت: حملات تصيّد تستهدف جهات في الإمارات والسعودية",
-      "url": "https://aitnews.com/2026/12/22/%d8%a8%d8%b1%d9%88%d9%81-%d8%a8%d9%88%d9%8a%d9%86%d8%aa-%d8%aa%d8%b5%d9%8a%d8%af-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-22T16:34:11.000Z"
-    },
-    {
       "title": "تدفع لتشاهد الإعلانات.. كيف تغيرت خدمات البث الرقمي خلال 2026؟",
       "url": "https://www.tech-wd.com/wd/2026/12/22/%d8%aa%d8%af%d9%81%d8%b9-%d9%84%d8%aa%d8%b4%d8%a7%d9%87%d8%af-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86%d8%a7%d8%aa-%d9%83%d9%8a%d9%81-%d8%aa%d8%ba%d9%8a%d8%b1%d8%aa-%d8%ae%d8%af%d9%85%d8%a7%d8%aa/",
       "source": "عالم التقنية",
@@ -252,15 +234,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-22T16:20:57.000Z"
-    },
-    {
-      "title": "داخل أنثروبيك.. إلى أيّ حدّ يشارك «كلود» في بناء خليفته؟",
-      "url": "https://aitnews.com/2026/12/22/%d8%a3%d9%86%d8%ab%d8%b1%d9%88%d8%a8%d9%8a%d9%83-%d9%83%d9%84%d9%88%d8%af-%d9%88%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d9%85%d8%a7%d8%b0%d8%ac/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-22T15:53:52.000Z"
     },
     {
       "title": "وكلاء OpenAI «يشعرون بالملل» في العمل وينشغلون بالشعر والزواج الافتراضي",
@@ -305,8 +278,8 @@
     },
     {
       "id": "Arch",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "DistroWatch",
@@ -395,8 +368,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "id": "أراجيك",
