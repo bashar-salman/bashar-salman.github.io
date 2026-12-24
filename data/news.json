@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T04:28:20.360Z",
+  "generated_at": "2026-12-24T13:02:26.412Z",
   "items": [
     {
-      "title": "Distribution Release: MX Linux 25.4",
-      "url": "https://distrowatch.com/13083",
+      "title": "Distribution Release: Finnix 252",
+      "url": "https://distrowatch.com/13082",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T04:28:18.697Z"
+      "published_at": "2026-12-24T13:02:11.634Z"
     },
     {
-      "title": "llama.cpp b13681",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+      "title": "llama.cpp b13687",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-24T02:35:47Z"
+      "published_at": "2026-12-24T12:48:01Z"
     },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -29,49 +29,49 @@
       "published_at": "2026-12-23T23:55:15.000Z"
     },
     {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T20:56:29.000Z"
+      "published_at": "2026-12-24T10:50:25.000Z"
     },
     {
-      "title": "Eurotrip 2026 (Akademy Edition): Day 1",
-      "url": "https://meander.site/posts/akademy26-day1",
+      "title": "I included zdict.h. Which library do I link?",
+      "url": "https://tcanabrava.github.io/which-library-do-i-link/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T04:35:00.000Z"
+      "published_at": "2026-12-24T00:00:00.000Z"
     },
     {
-      "title": "Nandland Studio – open-source FPGA IDE",
-      "url": "https://github.com/russell-merrick/nandland-studio",
+      "title": "Open-source quant research skills",
+      "url": "https://github.com/aperiodic-io/quant-skills",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-24T03:57:28Z"
+      "published_at": "2026-12-24T10:09:43Z"
     },
     {
-      "title": "Distribution Release: Finnix 252",
-      "url": "https://distrowatch.com/13082",
+      "title": "Distribution Release: MX Linux 25.4",
+      "url": "https://distrowatch.com/13083",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T04:28:18.697Z"
+      "published_at": "2026-12-24T13:02:11.633Z"
     },
     {
-      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-      "url": "https://lwn.net/Articles/1114481/",
-      "source": "LWN",
+      "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+      "url": "https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T02:04:13.000Z"
+      "published_at": "2026-12-24T12:08:00.000Z"
     },
     {
       "title": "Quoting Boris Cherny",
@@ -83,31 +83,31 @@
       "published_at": "2026-12-23T10:29:47.000Z"
     },
     {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T20:19:22.000Z"
+      "published_at": "2026-12-24T09:49:51.000Z"
     },
     {
-      "title": "Proprietary software will die in 2027 or late 2028 (with us?)",
-      "url": "https://thelibre.news/proprietary-software-will-die-in-2027-or-late-2028-with-us/",
+      "title": "Eurotrip 2026 (Akademy Edition): Day 1",
+      "url": "https://meander.site/posts/akademy26-day1",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T22:48:53.000Z"
+      "published_at": "2026-12-23T04:35:00.000Z"
     },
     {
-      "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
-      "url": "https://printf.app/kedo/",
+      "title": "Rustle Sync: Open-source P2P file sync with Resilio Sync share interoperability",
+      "url": "https://github.com/zhongkechen/rustle-sync",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-24T03:13:37Z"
+      "published_at": "2026-12-24T06:07:32Z"
     },
     {
       "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
-      "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
-      "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
+      "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SPI",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T01:43:22.000Z"
+      "published_at": "2026-12-24T11:12:57.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-21T18:12:39.000Z"
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T19:36:16.000Z"
+      "published_at": "2026-12-24T09:24:19.000Z"
     },
     {
       "title": "Michael Hill: Copyright as a labour right",
@@ -164,58 +164,67 @@
       "published_at": "2026-12-21T08:00:00.000Z"
     },
     {
-      "title": "متجر itch.io يكشف عن سرقة نسخة من قاعدة بياناته تعود إلى أبريل 2015",
-      "url": "https://arabhardware.net/news/itch-io-data-breach",
+      "title": "OPPO تطلق هاتف A7 Ultra في الصين ببطارية 12000 مللي أمبير",
+      "url": "https://arabhardware.net/news/oppo-a7-ultra-china-launch",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T03:23:39.000Z"
+      "published_at": "2026-12-24T11:30:38.000Z"
     },
     {
-      "title": "ملفات التأشيرات تكشف رواتب Nvidia: حتى 431 ألف دولار للمهندسين و661 ألفاً لنائب رئيس",
-      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%a3%d8%b4%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d8%b1%d9%88%d8%a7%d8%aa%d8%a8-nvidia-%d8%ad%d8%aa%d9%89-431-%d8%a3%d9%84%d9%81-%d8%af",
+      "title": "كحيلان تستثمر في EVRaid المصرية لتوسيع تصنيع بطاريات المركبات الكهربائية محليًا",
+      "url": "https://www.arageek.com/%d9%83%d8%ad%d9%8a%d9%84%d8%a7%d9%86-%d8%aa%d8%b3%d8%aa%d8%ab%d9%85%d8%b1-%d9%81%d9%8a-evraid-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d9%84%d8%aa%d9%88%d8%b3%d9%8a%d8%b9-%d8%aa%d8%b5%d9%86%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T00:07:38.000Z"
+      "published_at": "2026-12-24T12:38:19.000Z"
     },
     {
-      "title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/altman-federal-ai-agency",
+      "title": "مقابلة عرب هاردوير مع Extreme Networks حول كواليس الفورمولا 1",
+      "url": "https://arabhardware.net/articles/extreme-networks-formula-one-interview",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T01:53:28.000Z"
+      "published_at": "2026-12-24T10:51:00.000Z"
     },
     {
-      "title": "Frisco King لصامويل جاكسون يحقق رابع أكبر انطلاقة في تاريخ باراماونت بلس",
-      "url": "https://www.arageek.com/art/frisco-king-%d9%84%d8%b5%d8%a7%d9%85%d9%88%d9%8a%d9%84-%d8%ac%d8%a7%d9%83%d8%b3%d9%88%d9%86-%d9%8a%d8%ad%d9%82%d9%82-%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a3%d9%83%d8%a8%d8%b1-%d8%a7%d9%86%d8%b7%d9%84%d8%a7",
+      "title": "هل ستقضي React Native على مستقبل خبراء الأندرويد استديو؟",
+      "url": "https://www.arageek.com/tech/why-learn-react-native",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T00:06:46.000Z"
+      "published_at": "2026-12-24T12:30:00.000Z"
     },
     {
-      "title": "سامسونج تضاعف رواتب موظفي قطاع أشباه الموصلات",
-      "url": "https://arabhardware.net/news/samsung-semiconductor-employees-100-percent-bonus-h2-2026",
+      "title": "OpenAI تضيف توليد المؤثرات الصوتية والموسيقى إلى ChatGPT وCodex",
+      "url": "https://arabhardware.net/news/openai-chatgpt-sound-generation",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T01:22:15.000Z"
+      "published_at": "2026-12-24T09:59:58.000Z"
     },
     {
-      "title": "أكثر من نصف الشباب يرفضون محتوى الذكاء الاصطناعي.. درس لكل من يتعلّم مهنة إبداعية",
-      "url": "https://www.arageek.com/edu/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d9%86%d8%b5%d9%81-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%8a%d8%b1%d9%81%d8%b6%d9%88%d9%86-%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
+      "title": "محادثات القراصنة مع وكلائهم تنكشف: Microsoft ترصد هجمات ذكاء اصطناعي بـ30 دولاراً",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%85%d8%b9-%d9%88%d9%83%d9%84%d8%a7%d8%a6%d9%87%d9%85-%d8%aa%d9%86%d9%83%d8%b4%d9%81-microsoft-%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T00:06:28.000Z"
+      "published_at": "2026-12-24T12:10:23.000Z"
+    },
+    {
+      "title": "الصين تدرس حظر تصدير المعادن النادرة في نزاع الرقاقات مع واشنطن",
+      "url": "https://aitnews.com/2026/12/23/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%af%d9%86-%d8%a7%d9%84%d9%86%d8%a7%d8%af%d8%b1%d8%a9/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-23T13:13:14.000Z"
     },
     {
       "title": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
@@ -227,6 +236,15 @@
       "published_at": "2026-12-23T14:36:35.000Z"
     },
     {
+      "title": "جامعة أبوظبي تسجل براءتي اختراع في الحوسبة الكمومية والإلكترونيات",
+      "url": "https://aitnews.com/2026/12/23/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d8%b9/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-23T10:00:50.000Z"
+    },
+    {
       "title": "جوجل تمنح المدارس وأولياء الأمور خيار تعطيل الذكاء الاصطناعي في محرك البحث",
       "url": "https://www.tech-wd.com/wd/2026/12/23/%d8%ac%d9%88%d8%ac%d9%84-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d8%af%d8%a7%d8%b1%d8%b3-%d9%88%d8%a3%d9%88%d9%84%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d9%88%d8%b1-%d8%ae%d9%8a%d8%a7%d8%b1/",
       "source": "عالم التقنية",
@@ -234,6 +252,15 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-23T14:31:41.000Z"
+    },
+    {
+      "title": "دعوى أمريكية تتهم روبلوكس ورئيسها بتضليل الأهل بشأن سلامة الأطفال",
+      "url": "https://aitnews.com/2026/12/23/%d8%af%d8%b9%d9%88%d9%89-%d8%b1%d9%88%d8%a8%d9%84%d9%88%d9%83%d8%b3-%d8%b3%d9%84%d8%a7%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b7%d9%81%d8%a7%d9%84/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-23T09:30:39.000Z"
     },
     {
       "title": "سامسونج تؤكد وصول سطوع شاشات QD-OLED إلى 5200 شمعة في 2027",
@@ -368,8 +395,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "أراجيك",
@@ -379,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 8
     }
   ]
 }
