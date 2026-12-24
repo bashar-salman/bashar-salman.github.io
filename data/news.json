@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T22:28:40.193Z",
+  "generated_at": "2026-12-24T04:28:20.360Z",
   "items": [
     {
-      "title": "Distribution Release: Finnix 252",
-      "url": "https://distrowatch.com/13082",
+      "title": "Distribution Release: MX Linux 25.4",
+      "url": "https://distrowatch.com/13083",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T22:28:38.793Z"
+      "published_at": "2026-12-24T04:28:18.697Z"
     },
     {
-      "title": "llama.cpp b13672",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13672",
+      "title": "llama.cpp b13681",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-23T22:09:07Z"
+      "published_at": "2026-12-24T02:35:47Z"
     },
     {
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T10:29:47.000Z"
+      "published_at": "2026-12-23T23:55:15.000Z"
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -47,40 +47,40 @@
       "published_at": "2026-12-23T04:35:00.000Z"
     },
     {
-      "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
-      "url": "https://news.ycombinator.com/item?id=51029625",
+      "title": "Nandland Studio – open-source FPGA IDE",
+      "url": "https://github.com/russell-merrick/nandland-studio",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-23T22:08:21Z"
+      "published_at": "2026-12-24T03:57:28Z"
     },
     {
-      "title": "Distribution Release: SliTaz 5.1",
-      "url": "https://distrowatch.com/13081",
+      "title": "Distribution Release: Finnix 252",
+      "url": "https://distrowatch.com/13082",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T22:28:38.793Z"
+      "published_at": "2026-12-24T04:28:18.697Z"
     },
     {
-      "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-      "source": "Phoronix",
+      "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+      "url": "https://lwn.net/Articles/1114481/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T22:02:48.000Z"
+      "published_at": "2026-12-24T02:04:13.000Z"
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-22T23:58:27.000Z"
+      "published_at": "2026-12-23T10:29:47.000Z"
     },
     {
       "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-22T22:48:53.000Z"
     },
     {
-      "title": "Ask HN: Open-source alternatives for Claude Code for 100+ subagent flows",
-      "url": "https://news.ycombinator.com/item?id=51029465",
+      "title": "Show HN: Kedo – open-source Gantt planner and time tracker",
+      "url": "https://printf.app/kedo/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-23T21:57:02Z"
+      "published_at": "2026-12-24T03:13:37Z"
     },
     {
       "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
-      "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
-      "url": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+      "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T19:12:07.000Z"
+      "published_at": "2026-12-24T01:43:22.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -164,58 +164,58 @@
       "published_at": "2026-12-21T08:00:00.000Z"
     },
     {
-      "title": "Sansec ترصد برمجية لسرقة بيانات البطاقات في عربة تسوق DigiCert",
-      "url": "https://arabhardware.net/news/digicert-quickfetch-card-skimmer",
+      "title": "متجر itch.io يكشف عن سرقة نسخة من قاعدة بياناته تعود إلى أبريل 2015",
+      "url": "https://arabhardware.net/news/itch-io-data-breach",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T19:40:49.000Z"
+      "published_at": "2026-12-24T03:23:39.000Z"
     },
     {
-      "title": "جامعات يبنيها أثرياء الصين في مدنهم: الخلفية الكاملة لموجة جديدة في التعليم العالي",
-      "url": "https://www.arageek.com/edu/%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-%d9%8a%d8%a8%d9%86%d9%8a%d9%87%d8%a7-%d8%a3%d8%ab%d8%b1%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%81%d9%8a-%d9%85%d8%af%d9%86%d9%87%d9%85-%d8%a7%d9%84",
+      "title": "ملفات التأشيرات تكشف رواتب Nvidia: حتى 431 ألف دولار للمهندسين و661 ألفاً لنائب رئيس",
+      "url": "https://www.arageek.com/tech/%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%a3%d8%b4%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d9%83%d8%b4%d9%81-%d8%b1%d9%88%d8%a7%d8%aa%d8%a8-nvidia-%d8%ad%d8%aa%d9%89-431-%d8%a3%d9%84%d9%81-%d8%af",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T22:09:29.000Z"
+      "published_at": "2026-12-24T00:07:38.000Z"
     },
     {
-      "title": "شاشات TCL للألعاب تصل إلى الإمارات | 4 طرازات تبدأ من 699 درهمًا",
-      "url": "https://arabhardware.net/articles/tcl-gaming-monitors-uae",
+      "title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لتنظيم الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/altman-federal-ai-agency",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T19:26:00.000Z"
+      "published_at": "2026-12-24T01:53:28.000Z"
     },
     {
-      "title": "سام ألتمان يقترح وكالة فيدرالية تضع سقفاً لذكاء الآلة مقارنة بالبشر",
-      "url": "https://www.arageek.com/tech/%d8%b3%d8%a7%d9%85-%d8%a3%d9%84%d8%aa%d9%85%d8%a7%d9%86-%d9%8a%d9%82%d8%aa%d8%b1%d8%ad-%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d9%81%d9%8a%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%b6%d8%b9-%d8%b3%d9%82",
+      "title": "Frisco King لصامويل جاكسون يحقق رابع أكبر انطلاقة في تاريخ باراماونت بلس",
+      "url": "https://www.arageek.com/art/frisco-king-%d9%84%d8%b5%d8%a7%d9%85%d9%88%d9%8a%d9%84-%d8%ac%d8%a7%d9%83%d8%b3%d9%88%d9%86-%d9%8a%d8%ad%d9%82%d9%82-%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a3%d9%83%d8%a8%d8%b1-%d8%a7%d9%86%d8%b7%d9%84%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T22:08:36.000Z"
+      "published_at": "2026-12-24T00:06:46.000Z"
     },
     {
-      "title": "Palo Alto Networks تعتزم شراء Terra Security لمواجهة هجمات الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/palo-alto-networks-terra-security",
+      "title": "سامسونج تضاعف رواتب موظفي قطاع أشباه الموصلات",
+      "url": "https://arabhardware.net/news/samsung-semiconductor-employees-100-percent-bonus-h2-2026",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T18:10:20.000Z"
+      "published_at": "2026-12-24T01:22:15.000Z"
     },
     {
-      "title": "شريط كتابة جديد في WhatsApp على iPhone: ما الذي يتغير ومتى يصل؟",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%8a%d8%b7-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-whatsapp-%d8%b9%d9%84%d9%89-iphone-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1",
+      "title": "أكثر من نصف الشباب يرفضون محتوى الذكاء الاصطناعي.. درس لكل من يتعلّم مهنة إبداعية",
+      "url": "https://www.arageek.com/edu/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-%d9%86%d8%b5%d9%81-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%8a%d8%b1%d9%81%d8%b6%d9%88%d9%86-%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-23T22:03:17.000Z"
+      "published_at": "2026-12-24T00:06:28.000Z"
     },
     {
       "title": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
@@ -379,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ]
 }
