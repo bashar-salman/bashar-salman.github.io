@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:06:54.685Z",
+  "generated_at": "2026-12-25T12:55:03.770Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,34 +8,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T04:06:53.232Z"
+      "published_at": "2026-12-25T12:54:44.327Z"
     },
     {
-      "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
-      "url": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
-      "source": "9to5Linux",
+      "title": "vLLM v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "vLLM",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-25T01:06:52.000Z"
+      "kind": "release",
+      "published_at": "2026-12-25T10:21:27Z"
     },
     {
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T22:58:15.000Z"
+      "published_at": "2026-12-25T11:31:54.000Z"
     },
     {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T20:35:45.000Z"
+      "published_at": "2026-12-25T10:01:01.000Z"
     },
     {
       "title": "A proposal for a new KDE design system",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-24T18:05:18.000Z"
     },
     {
-      "title": "How to characterize the health of an Open Source Software project",
-      "url": "https://dl.acm.org/doi/10.1145/3555051.3555067",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-25T03:11:32Z"
+      "published_at": "2026-12-25T11:34:31Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,34 +62,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T04:06:53.232Z"
+      "published_at": "2026-12-25T12:54:44.327Z"
     },
     {
-      "title": "llama.cpp b13708",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
-      "source": "llama.cpp",
+      "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+      "url": "https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-25T00:45:32Z"
+      "kind": "post",
+      "published_at": "2026-12-25T09:12:00.000Z"
     },
     {
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T23:55:15.000Z"
+      "published_at": "2026-12-24T22:58:15.000Z"
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T16:02:30.000Z"
+      "published_at": "2026-12-25T09:15:38.000Z"
     },
     {
       "title": "I included zdict.h. Which library do I link?",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-24T00:00:00.000Z"
     },
     {
-      "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
-      "url": "https://github.com/JayadityaVetsa/PatchProof",
+      "title": "QC-Devs: Free, open-source libraries for scientific computing",
+      "url": "https://qcdevs.org//",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-25T01:03:54Z"
+      "published_at": "2026-12-25T11:25:03Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
-      "url": "https://www.phoronix.com/news/LZ4-1.12-Released",
-      "source": "Phoronix",
+      "title": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
+      "url": "https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T00:27:39.000Z"
+      "published_at": "2026-12-25T07:44:54.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-21T18:12:39.000Z"
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T14:09:37.000Z"
+      "published_at": "2026-12-24T20:35:45.000Z"
     },
     {
       "title": "Juan Pablo Ugarte: Cambalache Sponsor",
@@ -164,6 +164,42 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
+      "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
+      "url": "https://arabhardware.net/news/japan-ai-chips-robots-budget",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T10:31:26.000Z"
+    },
+    {
+      "title": "اختراق يُشتبه أنه بالذكاء الاصطناعي يطال نظام الجمارك الكورية وبيانات 860 ألف مسافر",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d9%8f%d8%b4%d8%aa%d8%a8%d9%87-%d8%a3%d9%86%d9%87-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T12:08:24.000Z"
+    },
+    {
+      "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
+      "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T04:43:12.000Z"
+    },
+    {
+      "title": "محكمة في أمستردام توقف بيع نظارات Ray-Ban Meta في هولندا بسبب ضوء التسجيل",
+      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%81%d9%8a-%d8%a3%d9%85%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d9%85-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%81%d9%8a",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T12:04:16.000Z"
+    },
+    {
       "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
       "url": "https://arabhardware.net/news/egypt-digital-exports-target",
       "source": "عرب هاردوير",
@@ -173,76 +209,13 @@
       "published_at": "2026-12-24T19:39:46.000Z"
     },
     {
-      "title": "رسالة مفتوحة تطالب بمقاطعة باحث Anthropic بسبب ملايين الأسطر من البراهين الغامضة",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a9-%d8%a8%d8%a7%d8%ad%d8%ab-anthropic-%d8%a8%d8%b3%d8%a8",
+      "title": "في مقابلات العمل القادمة: كيف اكتشفت خطأ الذكاء الاصطناعي؟",
+      "url": "https://www.arageek.com/tech/%d9%81%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d9%85%d8%a9-%d9%83%d9%8a%d9%81-%d8%a7%d9%83%d8%aa%d8%b4%d9%81%d8%aa-%d8%ae%d8%b7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T00:09:09.000Z"
-    },
-    {
-      "title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
-      "url": "https://arabhardware.net/news/papercut-ai-assisted-attacks-warning",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-24T17:57:16.000Z"
-    },
-    {
-      "title": "دليل عملي لبناء VPN خاص بك على AWS بتكلفة تقارب 5 دولارات شهرياً",
-      "url": "https://www.arageek.com/edu/%d8%af%d9%84%d9%8a%d9%84-%d8%b9%d9%85%d9%84%d9%8a-%d9%84%d8%a8%d9%86%d8%a7%d8%a1-vpn-%d8%ae%d8%a7%d8%b5-%d8%a8%d9%83-%d8%b9%d9%84%d9%89-aws-%d8%a8%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%aa%d9%82%d8%a7",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-25T00:06:59.000Z"
-    },
-    {
-      "title": "لعبة Sea of Stars مجانًا على متجر Epic Games حتى 25 ديسمبر",
-      "url": "https://arabhardware.net/news/sea-of-stars-free-epic-games",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-24T16:26:48.000Z"
-    },
-    {
-      "title": "Werwulf في الصالات يوم عيد الميلاد: روبرت إيغرز يشرح كيف صنع أقسى مشاهد التحول",
-      "url": "https://www.arageek.com/art/werwulf-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%8a%d9%88%d9%85-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%a5%d9%8a%d8%ba",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-25T00:06:06.000Z"
-    },
-    {
-      "title": "LG تجمع محتوى منصات البث في شاشة واحدة بتلفزيوناتها الجديدة",
-      "url": "https://www.tech-wd.com/wd/2026/12/24/lg-%d8%aa%d8%ac%d9%85%d8%b9-%d9%85%d8%ad%d8%aa%d9%88%d9%89-%d9%85%d9%86%d8%b5%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d8%ab-%d9%81%d9%8a-%d8%b4%d8%a7%d8%b4%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d8%a8%d8%aa/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-24T19:23:36.000Z"
-    },
-    {
-      "title": "قلادة Friend تتسوّق نيابة عن مستخدميها مقابل 12 ألف دولار سنوياً",
-      "url": "https://www.tech-wd.com/wd/2026/12/24/%d9%82%d9%84%d8%a7%d8%af%d8%a9-friend-%d8%aa%d8%aa%d8%b3%d9%88%d9%91%d9%82-%d9%86%d9%8a%d8%a7%d8%a8%d8%a9-%d8%b9%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d9%8a%d9%87%d8%a7-%d9%85%d9%82%d8%a7%d8%a8/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-24T18:05:10.000Z"
-    },
-    {
-      "title": "Meta Muse متاح الآن في السعودية والإمارات.. ما مزاياه وكيف تستخدمه مجاناً؟",
-      "url": "https://www.tech-wd.com/wd/2026/12/23/meta-muse-%d9%85%d8%aa%d8%a7%d8%ad-%d8%a7%d9%84%d8%a2%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%a7-%d9%85/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-23T14:36:35.000Z"
+      "published_at": "2026-12-25T11:07:27.000Z"
     }
   ],
   "sources": [
@@ -363,8 +336,8 @@
     },
     {
       "id": "عالم التقنية",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "البوابة التقنية",
