@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24T22:24:25.369Z",
+  "generated_at": "2026-12-25T04:06:54.685Z",
   "items": [
     {
-      "title": "Distribution Release: MX Linux 25.4",
-      "url": "https://distrowatch.com/13083",
+      "title": "Distribution Release: Salix 2026.12",
+      "url": "https://distrowatch.com/13084",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T22:24:23.813Z"
+      "published_at": "2026-12-25T04:06:53.232Z"
     },
     {
-      "title": "llama.cpp b13705",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
-      "source": "llama.cpp",
+      "title": "Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool",
+      "url": "https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-24T21:00:40Z"
+      "kind": "post",
+      "published_at": "2026-12-25T01:06:52.000Z"
     },
     {
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T23:55:15.000Z"
+      "published_at": "2026-12-24T22:58:15.000Z"
     },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -47,40 +47,40 @@
       "published_at": "2026-12-24T18:05:18.000Z"
     },
     {
-      "title": "Open Source, by Invitation",
-      "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/",
+      "title": "How to characterize the health of an Open Source Software project",
+      "url": "https://dl.acm.org/doi/10.1145/3555051.3555067",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-24T21:51:21Z"
+      "published_at": "2026-12-25T03:11:32Z"
     },
     {
-      "title": "Distribution Release: Finnix 252",
-      "url": "https://distrowatch.com/13082",
+      "title": "Distribution Release: MX Linux 25.4",
+      "url": "https://distrowatch.com/13083",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T22:24:23.813Z"
+      "published_at": "2026-12-25T04:06:53.232Z"
     },
     {
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
-      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-      "source": "Phoronix",
+      "title": "llama.cpp b13708",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-24T20:50:00.000Z"
+      "kind": "release",
+      "published_at": "2026-12-25T00:45:32Z"
     },
     {
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T10:29:47.000Z"
+      "published_at": "2026-12-23T23:55:15.000Z"
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-24T00:00:00.000Z"
     },
     {
-      "title": "OneBusAway 2027: Keeping an open-source transit app free and ad-free",
-      "url": "https://seattletransitblog.com/2026/12/24/onebusaway-update/",
+      "title": "Show HN: PatchProof, an open-source tool for verifying regression tests",
+      "url": "https://github.com/JayadityaVetsa/PatchProof",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-24T21:03:37Z"
+      "published_at": "2026-12-25T01:03:54Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes",
-      "url": "https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes",
-      "source": "9to5Linux",
+      "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+      "url": "https://www.phoronix.com/news/LZ4-1.12-Released",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T20:37:48.000Z"
+      "published_at": "2026-12-25T00:27:39.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -146,13 +146,13 @@
       "published_at": "2026-12-24T14:09:37.000Z"
     },
     {
-      "title": "Ignacio Casal Quinteiro: Rascacielos and Fastmath",
-      "url": "https://blogs.gnome.org/nacho/2026/11/22/rascacielos-and-fastmath/",
+      "title": "Juan Pablo Ugarte: Cambalache Sponsor",
+      "url": "https://blogs.gnome.org/xjuan/2026/11/24/cambalache-sponsor/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-22T18:52:22.000Z"
+      "published_at": "2026-11-24T17:00:36.000Z"
     },
     {
       "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
@@ -173,13 +173,13 @@
       "published_at": "2026-12-24T19:39:46.000Z"
     },
     {
-      "title": "سبعة أسئلة لتخطيط أي مشروع.. ما يتعلمه طلاب الهندسة في MIT خارج المقررات",
-      "url": "https://www.arageek.com/edu/%d8%b3%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%a6%d9%84%d8%a9-%d9%84%d8%aa%d8%ae%d8%b7%d9%8a%d8%b7-%d8%a3%d9%8a-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d8%a7-%d9%8a%d8%aa%d8%b9%d9%84%d9%85%d9%87-%d8%b7",
+      "title": "رسالة مفتوحة تطالب بمقاطعة باحث Anthropic بسبب ملايين الأسطر من البراهين الغامضة",
+      "url": "https://www.arageek.com/tech/%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d9%85%d9%81%d8%aa%d9%88%d8%ad%d8%a9-%d8%aa%d8%b7%d8%a7%d9%84%d8%a8-%d8%a8%d9%85%d9%82%d8%a7%d8%b7%d8%b9%d8%a9-%d8%a8%d8%a7%d8%ad%d8%ab-anthropic-%d8%a8%d8%b3%d8%a8",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T22:06:00.000Z"
+      "published_at": "2026-12-25T00:09:09.000Z"
     },
     {
       "title": "PaperCut تحذر من هجمات بالذكاء الاصطناعي على خوادم إدارة الطباعة",
@@ -191,13 +191,13 @@
       "published_at": "2026-12-24T17:57:16.000Z"
     },
     {
-      "title": "الأخوان روسو يتحدثان عن لغز ساحرات دكتور دوم في Avengers: Doomsday",
-      "url": "https://www.arageek.com/art/%d8%a7%d9%84%d8%a3%d8%ae%d9%88%d8%a7%d9%86-%d8%b1%d9%88%d8%b3%d9%88-%d9%8a%d8%aa%d8%ad%d8%af%d8%ab%d8%a7%d9%86-%d8%b9%d9%86-%d9%84%d8%ba%d8%b2-%d8%b3%d8%a7%d8%ad%d8%b1%d8%a7%d8%aa-%d8%af%d9%83%d8%aa",
+      "title": "دليل عملي لبناء VPN خاص بك على AWS بتكلفة تقارب 5 دولارات شهرياً",
+      "url": "https://www.arageek.com/edu/%d8%af%d9%84%d9%8a%d9%84-%d8%b9%d9%85%d9%84%d9%8a-%d9%84%d8%a8%d9%86%d8%a7%d8%a1-vpn-%d8%ae%d8%a7%d8%b5-%d8%a8%d9%83-%d8%b9%d9%84%d9%89-aws-%d8%a8%d8%aa%d9%83%d9%84%d9%81%d8%a9-%d8%aa%d9%82%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T22:05:56.000Z"
+      "published_at": "2026-12-25T00:06:59.000Z"
     },
     {
       "title": "لعبة Sea of Stars مجانًا على متجر Epic Games حتى 25 ديسمبر",
@@ -209,13 +209,13 @@
       "published_at": "2026-12-24T16:26:48.000Z"
     },
     {
-      "title": "هاتف Nothing الجديد يتخلى عن الظهر الشفاف وإضاءة Glyph ويصل الهند في 28 ديسمبر",
-      "url": "https://www.arageek.com/tech/%d9%87%d8%a7%d8%aa%d9%81-nothing-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%8a%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%a7%d9%84%d8%b8%d9%87%d8%b1-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d9%81-%d9%88%d8%a5%d8%b6",
+      "title": "Werwulf في الصالات يوم عيد الميلاد: روبرت إيغرز يشرح كيف صنع أقسى مشاهد التحول",
+      "url": "https://www.arageek.com/art/werwulf-%d9%81%d9%8a-%d8%a7%d9%84%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%8a%d9%88%d9%85-%d8%b9%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d9%84%d8%a7%d8%af-%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%a5%d9%8a%d8%ba",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T22:04:21.000Z"
+      "published_at": "2026-12-25T00:06:06.000Z"
     },
     {
       "title": "LG تجمع محتوى منصات البث في شاشة واحدة بتلفزيوناتها الجديدة",
@@ -379,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ]
 }
