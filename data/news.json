@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:55:03.770Z",
+  "generated_at": "2026-12-25T22:22:29.485Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,16 +8,70 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T12:54:44.327Z"
+      "published_at": "2026-12-25T22:22:28.827Z"
     },
     {
-      "title": "vLLM v0.36.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "source": "vLLM",
+      "title": "llama.cpp b13714",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-25T10:21:27Z"
+      "published_at": "2026-12-25T21:42:37Z"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-25T15:45:33.000Z"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-25T18:28:52.000Z"
+    },
+    {
+      "title": "Web Review, Week 2026-52, XMas edition",
+      "url": "https://ervin.ipsquad.net/blog/2026/12/25/web-review-week-2026-52/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-25T17:19:21.000Z"
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-25T21:11:10Z"
+    },
+    {
+      "title": "Distribution Release: MX Linux 25.4",
+      "url": "https://distrowatch.com/13083",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-25T22:22:28.827Z"
+    },
+    {
+      "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+      "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+      "source": "Phoronix",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-25T20:45:15.000Z"
     },
     {
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
@@ -29,13 +83,13 @@
       "published_at": "2026-12-25T11:31:54.000Z"
     },
     {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T10:01:01.000Z"
+      "published_at": "2026-12-25T17:19:21.000Z"
     },
     {
       "title": "A proposal for a new KDE design system",
@@ -47,67 +101,13 @@
       "published_at": "2026-12-24T18:05:18.000Z"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
+      "title": "The Cost-Benefits of Open Source Collaboration and Sharing",
+      "url": "https://donraab.medium.com/the-hidden-cost-benefits-of-open-source-collaboration-and-sharing-1fa9796d5035",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-25T11:34:31Z"
-    },
-    {
-      "title": "Distribution Release: MX Linux 25.4",
-      "url": "https://distrowatch.com/13083",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-25T12:54:44.327Z"
-    },
-    {
-      "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
-      "url": "https://feed.itsfoss.com/link/24361/17576791/linux-open-source-stories-2026",
-      "source": "It's FOSS",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-25T09:12:00.000Z"
-    },
-    {
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-24T22:58:15.000Z"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "The Hacker News",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-25T09:15:38.000Z"
-    },
-    {
-      "title": "I included zdict.h. Which library do I link?",
-      "url": "https://tcanabrava.github.io/which-library-do-i-link/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "title": "QC-Devs: Free, open-source libraries for scientific computing",
-      "url": "https://qcdevs.org//",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-25T11:25:03Z"
+      "published_at": "2026-12-25T19:55:28Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs",
-      "url": "https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs",
-      "source": "9to5Linux",
+      "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+      "url": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T07:44:54.000Z"
+      "published_at": "2026-12-25T18:35:51.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-21T18:12:39.000Z"
     },
     {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-24T20:35:45.000Z"
+      "published_at": "2026-12-25T15:21:32.000Z"
     },
     {
       "title": "Juan Pablo Ugarte: Cambalache Sponsor",
@@ -164,58 +164,85 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
-      "title": "اليابان تقترح 1.98 تريليون ين للرقائق والذكاء الاصطناعي والروبوتات",
-      "url": "https://arabhardware.net/news/japan-ai-chips-robots-budget",
+      "title": "اليابان تكشف عن تسرب محتمل لبيانات نحو 300 ألف شخص من خدمات حكومية",
+      "url": "https://arabhardware.net/news/japan-mynaportal-breach",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T10:31:26.000Z"
+      "published_at": "2026-12-25T19:43:13.000Z"
     },
     {
-      "title": "اختراق يُشتبه أنه بالذكاء الاصطناعي يطال نظام الجمارك الكورية وبيانات 860 ألف مسافر",
-      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d9%8a%d9%8f%d8%b4%d8%aa%d8%a8%d9%87-%d8%a3%d9%86%d9%87-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a",
+      "title": "أفضل أفلام الأكشن 2026.. 14 فيلمًا أجنبيًا وعربيًا",
+      "url": "https://www.arageek.com/art/best-action-films-2026",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T12:08:24.000Z"
+      "published_at": "2026-12-25T22:07:33.000Z"
     },
     {
-      "title": "ترامب يؤكد أنه سيوقع مشروع قيود تصدير الرقائق رغم تحفظاته!",
-      "url": "https://arabhardware.net/news/trump-sign-chip-export-bill",
+      "title": "Coinbase تؤكد سرقة أموال تخصها عبر خلل في معالجة الإيداعات",
+      "url": "https://arabhardware.net/news/coinbase-bug-exploit-corporate-funds",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T04:43:12.000Z"
+      "published_at": "2026-12-25T18:12:45.000Z"
     },
     {
-      "title": "محكمة في أمستردام توقف بيع نظارات Ray-Ban Meta في هولندا بسبب ضوء التسجيل",
-      "url": "https://www.arageek.com/tech/%d9%85%d8%ad%d9%83%d9%85%d8%a9-%d9%81%d9%8a-%d8%a3%d9%85%d8%b3%d8%aa%d8%b1%d8%af%d8%a7%d9%85-%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%8a%d8%b9-%d9%86%d8%b8%d8%a7%d8%b1%d8%a7%d8%aa-ray-ban-meta-%d9%81%d9%8a",
+      "title": "تريد الانضمام إلى Contributor Cohorts من freeCodeCamp؟ إليك ما تحتاج معرفته قبل التقديم",
+      "url": "https://www.arageek.com/edu/%d8%aa%d8%b1%d9%8a%d8%af-%d8%a7%d9%84%d8%a7%d9%86%d8%b6%d9%85%d8%a7%d9%85-%d8%a5%d9%84%d9%89-contributor-cohorts-%d9%85%d9%86-freecodecamp%d8%9f-%d8%a5%d9%84%d9%8a%d9%83-%d9%85%d8%a7-%d8%aa%d8%ad",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T12:04:16.000Z"
+      "published_at": "2026-12-25T22:06:44.000Z"
     },
     {
-      "title": "مصر تستهدف رفع صادراتها الرقمية إلى 12 مليار دولار بحلول 2030",
-      "url": "https://arabhardware.net/news/egypt-digital-exports-target",
+      "title": "لعبة DEATHLOOP مجانًا على Epic Games Store حتى 26 ديسمبر",
+      "url": "https://arabhardware.net/news/deathloop-free-epic-games",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-24T19:39:46.000Z"
+      "published_at": "2026-12-25T16:42:06.000Z"
     },
     {
-      "title": "في مقابلات العمل القادمة: كيف اكتشفت خطأ الذكاء الاصطناعي؟",
-      "url": "https://www.arageek.com/tech/%d9%81%d9%8a-%d9%85%d9%82%d8%a7%d8%a8%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d9%85%d8%a9-%d9%83%d9%8a%d9%81-%d8%a7%d9%83%d8%aa%d8%b4%d9%81%d8%aa-%d8%ae%d8%b7",
+      "title": "WhatsApp يضيف التشفير ما بعد الكمّي لرسائلك تلقائياً.. ما الذي يتغير؟",
+      "url": "https://www.arageek.com/tech/whatsapp-%d9%8a%d8%b6%d9%8a%d9%81-%d8%a7%d9%84%d8%aa%d8%b4%d9%81%d9%8a%d8%b1-%d9%85%d8%a7-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d9%83%d9%85%d9%91%d9%8a-%d9%84%d8%b1%d8%b3%d8%a7%d8%a6%d9%84%d9%83-%d8%aa",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-25T11:07:27.000Z"
+      "published_at": "2026-12-25T22:03:46.000Z"
+    },
+    {
+      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T14:35:28.000Z"
+    },
+    {
+      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T14:31:02.000Z"
+    },
+    {
+      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T14:27:30.000Z"
     }
   ],
   "sources": [
@@ -336,8 +363,8 @@
     },
     {
       "id": "عالم التقنية",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "البوابة التقنية",
@@ -352,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 7
+      "count": 4
     }
   ]
 }
