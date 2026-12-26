@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:04:58.012Z",
+  "generated_at": "2026-12-26T12:14:39.980Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,34 +8,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T04:04:56.581Z"
+      "published_at": "2026-12-26T12:14:29.349Z"
     },
     {
-      "title": "llama.cpp b13718",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
-      "source": "llama.cpp",
+      "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+      "url": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-26T01:58:01Z"
+      "kind": "post",
+      "published_at": "2026-12-26T11:28:09.000Z"
     },
     {
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T15:45:33.000Z"
+      "published_at": "2026-12-26T05:10:47.000Z"
     },
     {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T22:10:54.000Z"
+      "published_at": "2026-12-26T08:47:44.000Z"
     },
     {
       "title": "Taking KRDC off life support",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-26T00:00:00.000Z"
     },
     {
-      "title": "Show HN: MailIsle – Open-source, self-hostable multi-account email client",
-      "url": "https://github.com/answerwisedev/MailIsle",
+      "title": "Implementing Data Diodes Using Commodity Hardware and Open Source Software",
+      "url": "https://arxiv.org/abs/2609.35256",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-26T02:33:39Z"
+      "published_at": "2026-12-26T10:16:45Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,34 +62,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T04:04:56.581Z"
+      "published_at": "2026-12-26T12:14:29.349Z"
     },
     {
-      "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+      "url": "https://www.phoronix.com/news/Linux-7.5-HID",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T01:38:36.000Z"
+      "published_at": "2026-12-26T11:15:55.000Z"
     },
     {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T11:31:54.000Z"
+      "published_at": "2026-12-25T15:45:33.000Z"
     },
     {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T18:28:52.000Z"
+      "published_at": "2026-12-26T06:46:11.000Z"
     },
     {
       "title": "When is a beat?",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-25T22:00:10.000Z"
     },
     {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
+      "title": "ArtCraft Studio – 15 open-source Rust desktop apps adapted for iPadOS",
+      "url": "https://github.com/Milanista86/craft-ipad-apps",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-25T21:11:10Z"
+      "published_at": "2026-12-26T08:34:44Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
-      "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
-      "source": "Phoronix",
+      "title": "llama.cpp b13721",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-25T20:45:15.000Z"
+      "kind": "release",
+      "published_at": "2026-12-26T09:58:49Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -146,13 +146,13 @@
       "published_at": "2026-12-25T15:21:32.000Z"
     },
     {
-      "title": "Juan Pablo Ugarte: Cambalache Sponsor",
-      "url": "https://blogs.gnome.org/xjuan/2026/11/24/cambalache-sponsor/",
+      "title": "Zelda Ahmed: LLMs Are A Threat To Our Communities",
+      "url": "https://zeldathewitch.page/posts/llms-and-the-community/",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-24T17:00:36.000Z"
+      "published_at": "2026-11-24T19:29:26.000Z"
     },
     {
       "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
@@ -164,58 +164,58 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
-      "title": "ماسك: SpaceX تدرب نموذج ذكاء اصطناعي بحجم 3.6T في نحو 20 يومًا",
-      "url": "https://arabhardware.net/news/grok-3-6t-training-20-days",
+      "title": "Ant Group تطلق نموذج Ling-3.3-flash مفتوح الأوزان بسياق مليون رمز",
+      "url": "https://arabhardware.net/news/ant-group-ling-3-3-flash",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T03:00:22.000Z"
+      "published_at": "2026-12-26T10:37:49.000Z"
     },
     {
-      "title": "أفضل أفلام تركية 2026: 12 فيلمًا من دراما برلين إلى الكوميديا",
-      "url": "https://www.arageek.com/art/best-turkish-films-2026",
+      "title": "Tencent تطلق Hy4.1 Flash: نموذج مفتوح لأعمال المكتب ينافس DeepSeek بتكلفة أقل",
+      "url": "https://www.arageek.com/tech/tencent-%d8%aa%d8%b7%d9%84%d9%82-hy4-1-flash-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d9%84%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d9%83%d8%aa%d8%a8-%d9%8a%d9%86%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T00:40:26.000Z"
+      "published_at": "2026-12-26T12:07:34.000Z"
     },
     {
-      "title": "لعبة Memoria متاحة مجانًا على متجر GOG حتى 28 ديسمبر!",
-      "url": "https://arabhardware.net/news/gog-memoria-free",
+      "title": "الصين تعتزم تسريع إصدار سياسة لبيانات تدريب الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/china-nda-ai-training-data-rules",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T01:29:54.000Z"
+      "published_at": "2026-12-26T07:36:59.000Z"
     },
     {
-      "title": "أفضل أفلام مصرية 2026: 13 فيلمًا من حدوتة وأسد إلى برشامة",
-      "url": "https://www.arageek.com/art/best-egyptian-films-2026",
+      "title": "روبرت إيغرز: فيلم Werwulf ليس غاضباً كما يبدو بل مأساة حزينة",
+      "url": "https://www.arageek.com/art/%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%a5%d9%8a%d8%ba%d8%b1%d8%b2-%d9%81%d9%8a%d9%84%d9%85-werwulf-%d9%84%d9%8a%d8%b3-%d8%ba%d8%a7%d8%b6%d8%a8%d8%a7%d9%8b-%d9%83%d9%85%d8%a7-%d9%8a%d8%a8%d8%af%d9%88",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T00:37:23.000Z"
+      "published_at": "2026-12-26T12:06:26.000Z"
     },
     {
-      "title": "تحديث أمني لنظام Ubuntu 26.10 يعالج بابًا خلفيًا في حزمة anacron",
-      "url": "https://arabhardware.net/news/anacron-backdoor-ubuntu-fix",
+      "title": "الصين تضع شبكات 6G وعناقيد حوسبة الذكاء الاصطناعي ضمن أولويات 2027",
+      "url": "https://arabhardware.net/news/china-miit-2027-6g-ai-computing",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T00:01:32.000Z"
+      "published_at": "2026-12-26T06:06:20.000Z"
     },
     {
-      "title": "أفضل أفلام كورية 2026: 12 فيلمًا من Possible Love إلى Wild Sing",
-      "url": "https://www.arageek.com/art/best-korean-films-2026",
+      "title": "GlassCamera: تطبيق مجاني يحوّل iPhone إلى كاميرا أفلام كلاسيكية وينتشر في عيد الميلاد",
+      "url": "https://www.arageek.com/tech/glasscamera-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82-%d9%85%d8%ac%d8%a7%d9%86%d9%8a-%d9%8a%d8%ad%d9%88%d9%91%d9%84-iphone-%d8%a5%d9%84%d9%89-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%a3%d9%81%d9%84%d8%a7%d9%85",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T00:30:43.000Z"
+      "published_at": "2026-12-26T12:03:38.000Z"
     },
     {
       "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
