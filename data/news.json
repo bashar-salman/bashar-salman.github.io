@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:16:11.371Z",
+  "generated_at": "2026-12-27T03:47:38.509Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T21:16:09.528Z"
+      "published_at": "2026-12-27T03:47:19.174Z"
     },
     {
-      "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-NTFS",
-      "source": "Phoronix",
+      "title": "llama.cpp b13727",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-26T19:55:00.000Z"
+      "kind": "release",
+      "published_at": "2026-12-27T03:34:04Z"
     },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -38,22 +38,22 @@
       "published_at": "2026-12-26T16:49:38.000Z"
     },
     {
-      "title": "OpenCloud Music",
-      "url": "https://dragotin.codeberg.page/posts/opencloud-music/",
+      "title": "Merkuro: Testing welcome",
+      "url": "https://carlschwan.eu/2026/12/27/merkuro-testing-welcome/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T16:30:46.000Z"
+      "published_at": "2026-12-27T00:00:00.000Z"
     },
     {
-      "title": "Vantage – Open-source homelab monitoring with hardware-shaped dashboards",
-      "url": "https://github.com/levi-xy/vantage",
+      "title": "The Open-Source Token Playbook",
+      "url": "https://kennethreitz.org/essays/2026-12-26-the_open_source_token_playbook",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-26T20:42:58Z"
+      "published_at": "2026-12-27T03:32:02Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T21:16:09.528Z"
+      "published_at": "2026-12-27T03:47:19.174Z"
     },
     {
-      "title": "llama.cpp b13723",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
-      "source": "llama.cpp",
+      "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+      "url": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-26T18:47:06Z"
+      "kind": "post",
+      "published_at": "2026-12-27T01:28:20.000Z"
     },
     {
       "title": "Pelican brass band Christmas carols",
@@ -92,22 +92,22 @@
       "published_at": "2026-12-26T15:32:34.000Z"
     },
     {
-      "title": "Taking KRDC off life support",
-      "url": "https://blogs.kde.org/2026/12/26/taking-krdc-off-life-support/",
+      "title": "OpenCloud Music",
+      "url": "https://dragotin.codeberg.page/posts/opencloud-music/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T00:00:00.000Z"
+      "published_at": "2026-12-26T16:30:46.000Z"
     },
     {
-      "title": "Kray: An open-source K8s CLI for AI agents",
-      "url": "https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents",
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-26T18:57:25Z"
+      "published_at": "2026-12-27T01:51:09Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-      "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T14:39:09.000Z"
+      "published_at": "2026-12-26T23:11:06.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -173,13 +173,13 @@
       "published_at": "2026-12-26T19:28:57.000Z"
     },
     {
-      "title": "أكثر من 100 ألف مرجع وهمي في عام واحد: الذكاء الاصطناعي يربك الأبحاث العلمية",
-      "url": "https://www.arageek.com/tech/%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-100-%d8%a3%d9%84%d9%81-%d9%85%d8%b1%d8%ac%d8%b9-%d9%88%d9%87%d9%85%d9%8a-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7",
+      "title": "أفضل موبايل في حدود 15000 جنيه في 2026: 5 هواتف وأسعارها في مصر",
+      "url": "https://www.arageek.com/tech/best-phones-under-15000-egp",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T21:07:45.000Z"
+      "published_at": "2026-12-27T00:12:24.000Z"
     },
     {
       "title": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
@@ -191,13 +191,13 @@
       "published_at": "2026-12-26T16:26:37.000Z"
     },
     {
-      "title": "مسلسل Harry Potter يمنح هيرميون بداية وحيدة في قطار هوغوورتس لم تعرضها الأفلام",
-      "url": "https://www.arageek.com/art/%d9%85%d8%b3%d9%84%d8%b3%d9%84-harry-potter-%d9%8a%d9%85%d9%86%d8%ad-%d9%87%d9%8a%d8%b1%d9%85%d9%8a%d9%88%d9%86-%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-%d9%88%d8%ad%d9%8a%d8%af%d8%a9-%d9%81%d9%8a-%d9%82%d8%b7",
+      "title": "أفضل موبايل في حدود 10000 جنيه في 2026: 6 هواتف وأسعارها في مصر",
+      "url": "https://www.arageek.com/tech/best-phones-under-10000-egp",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T21:06:07.000Z"
+      "published_at": "2026-12-27T00:12:22.000Z"
     },
     {
       "title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
@@ -209,40 +209,13 @@
       "published_at": "2026-12-26T16:26:17.000Z"
     },
     {
-      "title": "ثلاثة أجهزة iPad من 2020 و2021 قد تخرج من قائمة تحديث iPadOS 28",
-      "url": "https://www.arageek.com/tech/%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-ipad-%d9%85%d9%86-2020-%d9%882021-%d9%82%d8%af-%d8%aa%d8%ae%d8%b1%d8%ac-%d9%85%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%aa%d8%ad%d8%af",
+      "title": "أفضل موبايل من 5000 إلى 7000 جنيه في 2026: 4 هواتف وأسعارها في مصر",
+      "url": "https://www.arageek.com/tech/best-phones-under-7000-egp",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T21:04:04.000Z"
-    },
-    {
-      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-25T14:35:28.000Z"
-    },
-    {
-      "title": "بثلاثة ألوان وذاكرة 12 جيجابايت.. هواوي تفتح حجز Nova 17 View بالصين",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d9%88%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-12-%d8%ac%d9%8a%d8%ac%d8%a7%d8%a8%d8%a7%d9%8a%d8%aa-%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-25T14:31:02.000Z"
-    },
-    {
-      "title": "هواوي تطلق ساعة ذكية تراقب ضغط الدم على مدار 24 ساعة ببطارية تدوم 6 أيام",
-      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%b7%d9%84%d9%82-%d8%b3%d8%a7%d8%b9%d8%a9-%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%b1%d8%a7%d9%82%d8%a8-%d8%b6%d8%ba%d8%b7-%d8%a7%d9%84%d8%af%d9%85-%d8%b9%d9%84%d9%89/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-25T14:27:30.000Z"
+      "published_at": "2026-12-27T00:12:21.000Z"
     }
   ],
   "sources": [
@@ -363,8 +336,8 @@
     },
     {
       "id": "عالم التقنية",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "البوابة التقنية",
@@ -379,7 +352,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ]
 }
