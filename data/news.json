@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:47:38.509Z",
+  "generated_at": "2026-12-27T12:29:04.754Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,25 +8,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-27T03:47:19.174Z"
+      "published_at": "2026-12-27T12:29:03.217Z"
     },
     {
-      "title": "llama.cpp b13727",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "title": "llama.cpp b13731",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-27T03:34:04Z"
+      "published_at": "2026-12-27T12:22:19Z"
     },
     {
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T05:10:47.000Z"
+      "published_at": "2026-12-27T11:54:04.000Z"
     },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-27T00:00:00.000Z"
     },
     {
-      "title": "The Open-Source Token Playbook",
-      "url": "https://kennethreitz.org/essays/2026-12-26-the_open_source_token_playbook",
+      "title": "Show HN: LibreShorts – Open-source portrait YouTube Shorts viewer for Android",
+      "url": "https://github.com/harvatechs/LibreShorts",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-27T03:32:02Z"
+      "published_at": "2026-12-27T10:26:11Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,25 +62,25 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-27T03:47:19.174Z"
+      "published_at": "2026-12-27T12:29:03.217Z"
     },
     {
-      "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
-      "url": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+      "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-27T01:28:20.000Z"
+      "published_at": "2026-12-27T11:37:41.000Z"
     },
     {
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-25T15:45:33.000Z"
+      "published_at": "2026-12-27T10:05:56.000Z"
     },
     {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-26T16:30:46.000Z"
     },
     {
-      "title": "Security through obscurity is over: All software must now be open source",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "title": "Open source and selhostable sandboxes for your agents",
+      "url": "https://github.com/Danutu89/safepit",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-27T01:51:09Z"
+      "published_at": "2026-12-27T09:57:37Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+      "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+      "url": "https://www.phoronix.com/news/dav1d-1.6-Released",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-26T23:11:06.000Z"
+      "published_at": "2026-12-27T11:18:30.000Z"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -164,58 +164,85 @@
       "published_at": "2026-12-23T08:00:00.000Z"
     },
     {
-      "title": "Blackboard توقف نظامها التعليمي عالميًا بسبب حادث أمني",
-      "url": "https://arabhardware.net/news/blackboard-lms-offline-security-incident",
+      "title": "ألعاب 2027 التي تدعم اللغة العربية | 20 لعبة بالمواعيد ونوع الدعم",
+      "url": "https://arabhardware.net/articles/games-2027-arabic-support",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T19:28:57.000Z"
+      "published_at": "2026-12-27T12:00:00.000Z"
     },
     {
-      "title": "أفضل موبايل في حدود 15000 جنيه في 2026: 5 هواتف وأسعارها في مصر",
-      "url": "https://www.arageek.com/tech/best-phones-under-15000-egp",
+      "title": "عبارة بدون ذكاء اصطناعي تصبح ميزة تسويقية لفنانين يصنعون مقاطع YouTube الهادئة",
+      "url": "https://www.arageek.com/tech/%d8%b9%d8%a8%d8%a7%d8%b1%d8%a9-%d8%a8%d8%af%d9%88%d9%86-%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b5%d8%a8%d8%ad-%d9%85%d9%8a%d8%b2%d8%a9-%d8%aa%d8%b3%d9%88%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T00:12:24.000Z"
+      "published_at": "2026-12-27T12:09:05.000Z"
     },
     {
-      "title": "لعبة UNBEATABLE مجانًا على Epic Games Store حتى 27 ديسمبر",
-      "url": "https://arabhardware.net/news/unbeatable-free-epic-games",
+      "title": "CES 2027: Samsung Display تكشف عن أول لوحة OLED بمعدل تحديث 1100 هرتز",
+      "url": "https://arabhardware.net/news/samsung-display-1100hz-qd-oled",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T16:26:37.000Z"
+      "published_at": "2026-12-27T10:50:46.000Z"
     },
     {
-      "title": "أفضل موبايل في حدود 10000 جنيه في 2026: 6 هواتف وأسعارها في مصر",
-      "url": "https://www.arageek.com/tech/best-phones-under-10000-egp",
+      "title": "آشلي باغلي يكشف أنه صاحب يد فولدمورت في الحلقة الأولى من مسلسل Harry Potter",
+      "url": "https://www.arageek.com/art/%d8%a2%d8%b4%d9%84%d9%8a-%d8%a8%d8%a7%d8%ba%d9%84%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%86%d9%87-%d8%b5%d8%a7%d8%ad%d8%a8-%d9%8a%d8%af-%d9%81%d9%88%d9%84%d8%af%d9%85%d9%88%d8%b1%d8%aa-%d9%81%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T00:12:22.000Z"
+      "published_at": "2026-12-27T12:06:35.000Z"
     },
     {
-      "title": "تجربة PUBG MOBILE FLASH | ببجي موبايل بأقل من 1 جيجابايت على Android!",
-      "url": "https://arabhardware.net/articles/pubg-mobile-flash-impressions",
+      "title": "شركة SK hynix تبدأ الإنتاج الكمي لذاكرة HBM4E قبل الموعد المحدد!",
+      "url": "https://arabhardware.net/news/sk-hynix-hbm4e-mass-production",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-26T16:26:17.000Z"
+      "published_at": "2026-12-27T07:55:31.000Z"
     },
     {
-      "title": "أفضل موبايل من 5000 إلى 7000 جنيه في 2026: 4 هواتف وأسعارها في مصر",
-      "url": "https://www.arageek.com/tech/best-phones-under-7000-egp",
+      "title": "تحديث PocketNT يشغّل برامج Windows المصممة لمعالجات Intel وAMD على هواتف Android",
+      "url": "https://www.arageek.com/tech/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-pocketnt-%d9%8a%d8%b4%d8%ba%d9%91%d9%84-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac-windows-%d8%a7%d9%84%d9%85%d8%b5%d9%85%d9%85%d8%a9-%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T00:12:21.000Z"
+      "published_at": "2026-12-27T12:04:40.000Z"
+    },
+    {
+      "title": "هواوي تحتفظ بصدارة سوق التابلت رغم هبوط المبيعات في الصين",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%ad%d8%aa%d9%81%d8%b8-%d8%a8%d8%b5%d8%af%d8%a7%d8%b1%d8%a9-%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d8%aa%d8%a7%d8%a8%d9%84%d8%aa-%d8%b1%d8%ba%d9%85-%d9%87%d8%a8%d9%88/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-27T11:26:28.000Z"
+    },
+    {
+      "title": "سامسونج تكشف عن لوحات QD-OLED جديدة لنصوص أوضح ووضوح أعلى",
+      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%aa%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-qd-oled-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d9%86%d8%b5%d9%88%d8%b5-%d8%a3%d9%88%d8%b6/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-27T11:22:17.000Z"
+    },
+    {
+      "title": "هواوي تؤكد موعد إطلاق Nova 17 وترقب لأول هاتف بشاشة عريضة ضمن السلسلة",
+      "url": "https://www.tech-wd.com/wd/2026/12/25/%d9%87%d9%88%d8%a7%d9%88%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d9%85%d9%88%d8%b9%d8%af-%d8%a5%d8%b7%d9%84%d8%a7%d9%82-nova-17-%d9%88%d8%aa%d8%b1%d9%82%d8%a8-%d9%84%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-25T14:35:28.000Z"
     }
   ],
   "sources": [
@@ -336,8 +363,8 @@
     },
     {
       "id": "عالم التقنية",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "البوابة التقنية",
@@ -352,7 +379,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 7
     }
   ]
 }
