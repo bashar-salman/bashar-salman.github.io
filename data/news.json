@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:24:50.494Z",
+  "generated_at": "2026-12-29T14:22:12.716Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T01:24:47.244Z"
+      "published_at": "2026-12-29T14:22:03.741Z"
     },
     {
-      "title": "llama.cpp b13792",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
-      "source": "llama.cpp",
+      "title": "[$] In-place memory conversion for confidential VMs",
+      "url": "https://lwn.net/Articles/1113887/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-29T00:07:23Z"
+      "kind": "post",
+      "published_at": "2026-12-29T14:20:37.000Z"
     },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
@@ -29,31 +29,31 @@
       "published_at": "2026-12-28T16:00:00.000Z"
     },
     {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "source": "BleepingComputer",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T22:51:08.000Z"
+      "published_at": "2026-12-29T12:46:39.000Z"
     },
     {
-      "title": "The Dev Log: November 2025 - October 2026",
-      "url": "https://plasma-mobile.org/2026/12/28/dev-log/",
+      "title": "Building INQ with easypp for high-performance computing",
+      "url": "https://tcanabrava.github.io/easypp-inq/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T00:00:00.000Z"
+      "published_at": "2026-12-29T00:00:00.000Z"
     },
     {
-      "title": "NeuTTS Mini 1 – open-source CPU based TTS",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "title": "Show HN:Free security skills for AI agents (MIT, open source)",
+      "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-28T23:16:10Z"
+      "published_at": "2026-12-29T13:49:40Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T01:24:47.244Z"
+      "published_at": "2026-12-29T14:22:03.741Z"
     },
     {
-      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
-      "source": "Phoronix",
+      "title": "Security updates for Tuesday",
+      "url": "https://lwn.net/Articles/1116900/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T20:15:06.000Z"
+      "published_at": "2026-12-29T14:10:09.000Z"
     },
     {
       "title": "Publishing Git repos with a static site generator",
@@ -83,31 +83,31 @@
       "published_at": "2026-12-27T12:25:25.000Z"
     },
     {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "source": "BleepingComputer",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T21:37:41.000Z"
+      "published_at": "2026-12-29T12:31:15.000Z"
     },
     {
-      "title": "Go on… I bet you can’t agree on where to pause the video. ;)",
-      "url": "https://nuno-icons.com/2026/12/27/go-on-i-bet-you-cant-agree-on-where-to-pause-the-video/",
+      "title": "The Dev Log: November 2025 - October 2026",
+      "url": "https://plasma-mobile.org/2026/12/28/dev-log/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-27T19:26:22.000Z"
+      "published_at": "2026-12-28T00:00:00.000Z"
     },
     {
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "url": "https://news.ycombinator.com/item?id=51095001",
+      "title": "Show HN: Apricus – A new open-source browser engine",
+      "url": "https://github.com/hey-arofia/apricus-engine",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-28T21:52:42Z"
+      "published_at": "2026-12-29T13:26:16Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "A pause for man-pages maintenance",
-      "url": "https://lwn.net/Articles/1116771/",
-      "source": "LWN",
+      "title": "13 Best FOSS Linux Apps I Came Across in 2026",
+      "url": "https://feed.itsfoss.com/link/24361/17578361/best-foss-linux-apps-2026",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T20:09:02.000Z"
+      "published_at": "2026-12-29T14:09:45.000Z"
     },
     {
       "title": "Endings and Beginnings",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-27T11:54:04.000Z"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T17:00:39.000Z"
+      "published_at": "2026-12-29T12:28:42.000Z"
     },
     {
       "title": "Zelda Ahmed: LLMs Are A Threat To Our Communities",
@@ -164,112 +164,112 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
-      "url": "https://arabhardware.net/news/tesla-fsd-saudi-arabia",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-29T00:36:54.000Z"
-    },
-    {
-      "title": "نموذج غير معلن لدى OpenAI يقترب من حد 0.7.. ومقياس السرعة نفسه تحت المجهر",
-      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86-%d9%84%d8%af%d9%89-openai-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%ad%d8%af-0-7-%d9%88%d9%85%d9%82%d9%8a%d8%a7%d8%b3",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-29T00:08:43.000Z"
-    },
-    {
-      "title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
-      "url": "https://arabhardware.net/news/openai-codex-cloud-iphone-previews",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-28T23:07:01.000Z"
-    },
-    {
-      "title": "Heart of the Beast لبراد بيت يتصدر Paramount+ بعد نجاح مفاجئ في شباك التذاكر",
-      "url": "https://www.arageek.com/art/heart-of-the-beast-%d9%84%d8%a8%d8%b1%d8%a7%d8%af-%d8%a8%d9%8a%d8%aa-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-paramount-%d8%a8%d8%b9%d8%af-%d9%86%d8%ac%d8%a7%d8%ad-%d9%85%d9%81%d8%a7%d8%ac%d8%a6-%d9%81%d9%8a",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-29T00:06:05.000Z"
-    },
-    {
-      "title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
-      "url": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-28T21:42:40.000Z"
-    },
-    {
-      "title": "ديفيد ساكس يطالب واشنطن بكبح Anthropic بعد سنوات من رفض تنظيم الذكاء الاصطناعي",
-      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d9%83%d8%a8%d8%ad-anthropic-%d8%a8%d8%b9%d8%af-%d8%b3%d9%86%d9%88",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-28T23:07:18.000Z"
-    },
-    {
-      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa/",
+      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
+      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T14:25:30.000Z"
+      "published_at": "2026-12-29T13:50:12.000Z"
     },
     {
-      "title": "طريقة تحديث متجر بلاي 2027: الخطوات وحلول المشكلات",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/update-google-play-store/",
-      "source": "عالم التقنية",
+      "title": "Anthropic تعتذر عن فحص Claude الخفي وتحذف البيانات.. وتكشف أن تطبيقات الهاتف فعلت الشيء نفسه",
+      "url": "https://www.arageek.com/tech/anthropic-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d8%b9%d9%86-%d9%81%d8%ad%d8%b5-claude-%d8%a7%d9%84%d8%ae%d9%81%d9%8a-%d9%88%d8%aa%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-%d9%88",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T20:27:56.000Z"
+      "published_at": "2026-12-29T14:08:24.000Z"
     },
     {
-      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
-      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa/",
+      "title": "أنثروبيك توقف فحص أجهزة مستخدمي «كلود» وتكشف ما جمعته من الحواسيب",
+      "url": "https://aitnews.com/2026/12/29/%d9%83%d9%84%d9%88%d8%af-%d9%81%d8%ad%d8%b5-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%ae%d8%b5%d9%88%d8%b5%d9%8a%d8%a9/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T14:25:05.000Z"
+      "published_at": "2026-12-29T13:45:48.000Z"
     },
     {
-      "title": "تحديث أمان ديسمبر يصل إلى 32 هاتف Samsung Galaxy",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-32-%d9%87%d8%a7%d8%aa%d9%81-samsung-galaxy/",
-      "source": "عالم التقنية",
+      "title": "10 مستودعات على GitHub صنعت عام 2026: أدوات وكلاء البرمجة التي تستحق التجربة",
+      "url": "https://www.arageek.com/edu/10-%d9%85%d8%b3%d8%aa%d9%88%d8%af%d8%b9%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-github-%d8%b5%d9%86%d8%b9%d8%aa-%d8%b9%d8%a7%d9%85-2026-%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T20:12:14.000Z"
+      "published_at": "2026-12-29T14:08:16.000Z"
     },
     {
-      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
-      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
+      "title": "سيتريكس تدعو إلى تغيير مفاتيح الوصول بعد اختراق خدمتها",
+      "url": "https://aitnews.com/2026/12/29/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b3%d9%8a%d8%aa%d8%b1%d9%8a%d9%83%d8%b3-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ac%d9%87%d8%b2%d8%a9/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T14:24:35.000Z"
+      "published_at": "2026-12-29T13:38:55.000Z"
     },
     {
-      "title": "تسريب يكشف ألوان Galaxy S27 Ultra الخمسة وشهر الإعلان عنه",
-      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%84%d9%88%d8%a7%d9%86-galaxy-s27-ultra-%d8%a7%d9%84%d8%ae%d9%85%d8%b3%d8%a9-%d9%88%d8%b4%d9%87%d8%b1-%d8%a7%d9%84%d8%a5%d8%b9%d9%84/",
+      "title": "فيلم Onslaught لأدريا أرخونا يدخل قائمة الأكثر مشاهدة على HBO Max بعد عرض باهت في الصالات",
+      "url": "https://www.arageek.com/art/%d9%81%d9%8a%d9%84%d9%85-onslaught-%d9%84%d8%a3%d8%af%d8%b1%d9%8a%d8%a7-%d8%a3%d8%b1%d8%ae%d9%88%d9%86%d8%a7-%d9%8a%d8%af%d8%ae%d9%84-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d9%83%d8%ab",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T14:06:09.000Z"
+    },
+    {
+      "title": "دار الإفتاء المصرية تطلق منصة حصين للفتوى بالذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/dar-alifta-haseen-ai-platform",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T12:18:46.000Z"
+    },
+    {
+      "title": "هاتف Galaxy A18 5G يتفوق على A17 5G بنحو 17% في عمر البطارية",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81-galaxy-a18-5g-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-a17-5g-%d8%a8%d9%86%d8%ad%d9%88-17-%d9%81%d9%8a-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T19:56:10.000Z"
+      "published_at": "2026-12-29T09:53:35.000Z"
+    },
+    {
+      "title": "اروِ قصتك الخاصة من خلال الفن مع HUAWEI GoPaint",
+      "url": "https://arabhardware.net/news/huawei-gopaint-2026-competition",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T10:58:06.000Z"
+    },
+    {
+      "title": "هاتفا Honor 800 وHonor 800 Pro Max يظهران برموز النسخ العالمية",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81%d8%a7-honor-800-%d9%88honor-800-pro-max-%d9%8a%d8%b8%d9%87%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1%d9%85%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d8%ae-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T09:50:53.000Z"
+    },
+    {
+      "title": "الشرطة الصينية تحذر من هجمات بالذكاء الاصطناعي تستهدف أموال الشركات",
+      "url": "https://arabhardware.net/news/china-police-ai-bank-attacks",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T10:48:06.000Z"
+    },
+    {
+      "title": "مقارنة بين بطاريات Honor X90 Pro Max وOPPO A7 Ultra وHuawei Nova 17 SE",
+      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%85%d9%82%d8%a7%d8%b1%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-honor-x90-pro-max-%d9%88oppo-a7-ultra-%d9%88huawei-nova-17-se/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-29T09:47:43.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 6
     }
   ]
 }
