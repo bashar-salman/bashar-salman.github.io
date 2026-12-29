@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:19:01.749Z",
+  "generated_at": "2026-12-29T01:24:50.494Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,16 +8,70 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T15:19:00.124Z"
+      "published_at": "2026-12-29T01:24:47.244Z"
     },
     {
-      "title": "OpenSSH 10.7 released",
-      "url": "https://lwn.net/Articles/1116736/",
-      "source": "LWN",
+      "title": "llama.cpp b13792",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+      "source": "llama.cpp",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "release",
+      "published_at": "2026-12-29T00:07:23Z"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-28T22:51:08.000Z"
+    },
+    {
+      "title": "The Dev Log: November 2025 - October 2026",
+      "url": "https://plasma-mobile.org/2026/12/28/dev-log/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "title": "NeuTTS Mini 1 – open-source CPU based TTS",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2026-12-28T23:16:10Z"
+    },
+    {
+      "title": "Distribution Release: MX Linux 25.4",
+      "url": "https://distrowatch.com/13083",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2026-12-29T01:24:47.244Z"
+    },
+    {
+      "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T15:12:20.000Z"
+      "published_at": "2026-12-28T20:15:06.000Z"
     },
     {
       "title": "Publishing Git repos with a static site generator",
@@ -29,13 +83,13 @@
       "published_at": "2026-12-27T12:25:25.000Z"
     },
     {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T14:39:18.000Z"
+      "published_at": "2026-12-28T21:37:41.000Z"
     },
     {
       "title": "Go on… I bet you can’t agree on where to pause the video. ;)",
@@ -47,67 +101,13 @@
       "published_at": "2026-12-27T19:26:22.000Z"
     },
     {
-      "title": "Show HN: Water Marbling in the Browser (open source)",
-      "url": "https://marbler.corporateshill.com/welcome",
+      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+      "url": "https://news.ycombinator.com/item?id=51095001",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-28T14:48:38Z"
-    },
-    {
-      "title": "Distribution Release: MX Linux 25.4",
-      "url": "https://distrowatch.com/13083",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-28T15:19:00.124Z"
-    },
-    {
-      "title": "OpenSSH 10.7 Is Out with Security Fixes, Post-Quantum Cryptography Enhancements",
-      "url": "https://9to5linux.com/openssh-10-7-is-out-with-security-fixes-post-quantum-cryptography-enhancements",
-      "source": "9to5Linux",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-28T15:05:19.000Z"
-    },
-    {
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-27T11:54:04.000Z"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "source": "BleepingComputer",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-28T13:28:56.000Z"
-    },
-    {
-      "title": "Merkuro: Testing welcome",
-      "url": "https://carlschwan.eu/2026/12/27/merkuro-testing-welcome/",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-27T00:00:00.000Z"
-    },
-    {
-      "title": "Show HN: Typo – Free, open-source Mac app that fixes typos as you type",
-      "url": "https://github.com/killian-dunne/typo",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2026-12-28T13:50:53Z"
+      "published_at": "2026-12-28T21:52:42Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,31 +119,31 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "llama.cpp b13758",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
-      "source": "llama.cpp",
+      "title": "A pause for man-pages maintenance",
+      "url": "https://lwn.net/Articles/1116771/",
+      "source": "LWN",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-28T15:04:56Z"
+      "kind": "post",
+      "published_at": "2026-12-28T20:09:02.000Z"
     },
     {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-21T18:12:39.000Z"
+      "published_at": "2026-12-27T11:54:04.000Z"
     },
     {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T05:46:55.000Z"
+      "published_at": "2026-12-28T17:00:39.000Z"
     },
     {
       "title": "Zelda Ahmed: LLMs Are A Threat To Our Communities",
@@ -155,94 +155,121 @@
       "published_at": "2026-11-24T19:29:26.000Z"
     },
     {
-      "title": "Hosting a Tor onion service with Nginx on Fedora Linux",
-      "url": "https://fedoramagazine.org/hosting-a-tor-onion-service-with-nginx-on-fedora-linux/",
-      "source": "Fedora",
+      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
+      "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
+      "source": "Arch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-23T08:00:00.000Z"
+      "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "CES 2027: ASRock تكشف عن 12 لوحة أم بشريحة Intel Z990 تتصدرها Taichi",
-      "url": "https://arabhardware.net/news/asrock-z990-motherboards-ces-2027",
+      "title": "وزارة النقل السعودية تعلن بدء أولى مراحل تجارب تسلا للقيادة الذاتية",
+      "url": "https://arabhardware.net/news/tesla-fsd-saudi-arabia",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T14:08:12.000Z"
+      "published_at": "2026-12-29T00:36:54.000Z"
     },
     {
-      "title": "رئيس Otter.ai يتوقع مساعداً ذكياً يسجّل كل ما يقال في العمل.. وشركته أمام القضاء",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-otter-ai-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a7%d9%8b-%d8%b0%d9%83%d9%8a%d8%a7%d9%8b-%d9%8a%d8%b3%d8%ac%d9%91%d9%84-%d9%83%d9%84-%d9%85%d8%a7",
+      "title": "نموذج غير معلن لدى OpenAI يقترب من حد 0.7.. ومقياس السرعة نفسه تحت المجهر",
+      "url": "https://www.arageek.com/tech/%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86-%d9%84%d8%af%d9%89-openai-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%ad%d8%af-0-7-%d9%88%d9%85%d9%82%d9%8a%d8%a7%d8%b3",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T15:08:20.000Z"
+      "published_at": "2026-12-29T00:08:43.000Z"
     },
     {
-      "title": "سنغافورة تتهم Megaspeed بالتآمر لنقل 576 خادمًا بشرائح NVIDIA",
-      "url": "https://arabhardware.net/news/singapore-megaspeed-charges",
+      "title": "OpenAI تتيح معاينة تطبيقات آيفون وآيباد في Codex Cloud دون إعداد Xcode",
+      "url": "https://arabhardware.net/news/openai-codex-cloud-iphone-previews",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T12:42:22.000Z"
+      "published_at": "2026-12-28T23:07:01.000Z"
     },
     {
-      "title": "جو روسو يكشف سر الديناصورات في مشهد نهاية Avengers: Doomsday",
-      "url": "https://www.arageek.com/art/%d8%ac%d9%88-%d8%b1%d9%88%d8%b3%d9%88-%d9%8a%d9%83%d8%b4%d9%81-%d8%b3%d8%b1-%d8%a7%d9%84%d8%af%d9%8a%d9%86%d8%a7%d8%b5%d9%88%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b4%d9%87%d8%af-%d9%86%d9%87%d8%a7",
+      "title": "Heart of the Beast لبراد بيت يتصدر Paramount+ بعد نجاح مفاجئ في شباك التذاكر",
+      "url": "https://www.arageek.com/art/heart-of-the-beast-%d9%84%d8%a8%d8%b1%d8%a7%d8%af-%d8%a8%d9%8a%d8%aa-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-paramount-%d8%a8%d8%b9%d8%af-%d9%86%d8%ac%d8%a7%d8%ad-%d9%85%d9%81%d8%a7%d8%ac%d8%a6-%d9%81%d9%8a",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T15:06:25.000Z"
+      "published_at": "2026-12-29T00:06:05.000Z"
     },
     {
-      "title": "سامسونج Galaxy S27 | كل ما نعرفه عن الموعد والمواصفات والسعر",
-      "url": "https://arabhardware.net/articles/samsung-galaxy-s27-everything-we-know",
+      "title": "Nothing تكشف عن هاتف Phone 4c في الهند بسعر 23999 روبية",
+      "url": "https://arabhardware.net/news/nothing-phone-4c-specs-price-india",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T12:00:00.000Z"
+      "published_at": "2026-12-28T21:42:40.000Z"
     },
     {
-      "title": "wafi health السعودية تغلق جولة Pre-Seed بعد نمو إيراداتها 5 أضعاف",
-      "url": "https://www.arageek.com/wafi-health-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%ba%d9%84%d9%82-%d8%ac%d9%88%d9%84%d8%a9-pre-seed-%d8%a8%d8%b9%d8%af-%d9%86%d9%85%d9%88-%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa",
+      "title": "ديفيد ساكس يطالب واشنطن بكبح Anthropic بعد سنوات من رفض تنظيم الذكاء الاصطناعي",
+      "url": "https://www.arageek.com/tech/%d8%af%d9%8a%d9%81%d9%8a%d8%af-%d8%b3%d8%a7%d9%83%d8%b3-%d9%8a%d8%b7%d8%a7%d9%84%d8%a8-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%a8%d9%83%d8%a8%d8%ad-anthropic-%d8%a8%d8%b9%d8%af-%d8%b3%d9%86%d9%88",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-28T14:37:34.000Z"
+      "published_at": "2026-12-28T23:07:18.000Z"
     },
     {
-      "title": "مستقبل الإنتاج: من المصانع الآسيوية إلى الورش المنزلية عبر Vibe Printing",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%a7%d9%86%d8%b9-%d8%a7%d9%84%d8%a2%d8%b3%d9%8a%d9%88%d9%8a%d8%a9-%d8%a5%d9%84/",
+      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-28T14:25:30.000Z"
+    },
+    {
+      "title": "طريقة تحديث متجر بلاي 2027: الخطوات وحلول المشكلات",
+      "url": "https://www.tech-wd.com/wd/2026/12/28/update-google-play-store/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T14:15:53.000Z"
+      "published_at": "2026-12-28T20:27:56.000Z"
     },
     {
-      "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17-se-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-kirin-%d9%82%d8%af%d9%8a%d9%85-%d9%88%d9%81%d8%b9%d9%91%d8%a7%d9%84-%d9%85%d8%b9-%d8%a8%d8%b7/",
+      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
+      "url": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-28T14:25:05.000Z"
+    },
+    {
+      "title": "تحديث أمان ديسمبر يصل إلى 32 هاتف Samsung Galaxy",
+      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a3%d9%85%d8%a7%d9%86-%d8%af%d9%8a%d8%b3%d9%85%d8%a8%d8%b1-%d9%8a%d8%b5%d9%84-%d8%a5%d9%84%d9%89-32-%d9%87%d8%a7%d8%aa%d9%81-samsung-galaxy/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T13:36:59.000Z"
+      "published_at": "2026-12-28T20:12:14.000Z"
     },
     {
-      "title": "تصميم كاميرا خلفية جديد لهاتف Huawei Nova 17",
-      "url": "https://www.tech-wd.com/wd/2026/12/27/%d8%aa%d8%b5%d9%85%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%ae%d9%84%d9%81%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17/",
+      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
+      "url": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-28T14:24:35.000Z"
+    },
+    {
+      "title": "تسريب يكشف ألوان Galaxy S27 Ultra الخمسة وشهر الإعلان عنه",
+      "url": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%84%d9%88%d8%a7%d9%86-galaxy-s27-ultra-%d8%a7%d9%84%d8%ae%d9%85%d8%b3%d8%a9-%d9%88%d8%b4%d9%87%d8%b1-%d8%a7%d9%84%d8%a5%d8%b9%d9%84/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-27T13:31:29.000Z"
+      "published_at": "2026-12-28T19:56:10.000Z"
     }
   ],
   "sources": [
@@ -278,8 +305,8 @@
     },
     {
       "id": "Arch",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "DistroWatch",
@@ -368,8 +395,8 @@
     },
     {
       "id": "البوابة التقنية",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "count": 4
     },
     {
       "id": "أراجيك",
@@ -379,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 8
+      "count": 5
     }
   ]
 }
