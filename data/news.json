@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:58:33.271Z",
+  "generated_at": "2026-12-30T04:30:03.477Z",
   "items": [
     {
       "title": "Distribution Release: Salix 2026.12",
@@ -8,34 +8,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T22:58:28.625Z"
+      "published_at": "2026-12-30T04:30:00.547Z"
     },
     {
-      "title": "llama.cpp b13808",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
-      "source": "llama.cpp",
+      "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
+      "url": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-29T22:25:08Z"
+      "kind": "post",
+      "published_at": "2026-12-30T00:45:43.000Z"
     },
     {
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T20:24:35.000Z"
+      "published_at": "2026-12-30T01:28:11.000Z"
     },
     {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "BleepingComputer",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T20:36:45.000Z"
+      "published_at": "2026-12-30T02:38:42.000Z"
     },
     {
       "title": "Building INQ with easypp for high-performance computing",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-29T00:00:00.000Z"
     },
     {
-      "title": "Mundus: World’s first open-source 3D large world model that runs on a single GPU",
-      "url": "https://speridlabs.com/research/mundus",
+      "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-29T22:55:27Z"
+      "published_at": "2026-12-30T04:22:46Z"
     },
     {
       "title": "Distribution Release: MX Linux 25.4",
@@ -62,34 +62,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T22:58:28.625Z"
+      "published_at": "2026-12-30T04:30:00.547Z"
     },
     {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "source": "GitHub",
+      "title": "llama.cpp b13810",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-29T16:00:00.000Z"
+      "kind": "release",
+      "published_at": "2026-12-29T23:46:57Z"
     },
     {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T15:00:00.000Z"
+      "published_at": "2026-12-30T01:19:23.000Z"
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T19:17:32.000Z"
+      "published_at": "2026-12-29T23:17:21.000Z"
     },
     {
       "title": "The Dev Log: November 2025 - October 2026",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-28T00:00:00.000Z"
     },
     {
-      "title": "Show HN: AegisAgent – Open-source firewall for AI agents (<5ms loop breaker)",
-      "url": "https://agent-trust-gateway.onrender.com/",
+      "title": "X sends cease and desist to open-source project XActions",
+      "url": "https://github.com/nirholas/XActions",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-29T20:54:42Z"
+      "published_at": "2026-12-30T02:53:44Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,17 +119,17 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes",
-      "url": "https://9to5linux.com/labwc-0-20-4-wayland-compositor-released-with-new-options-and-bug-fixes",
+      "title": "OBS Studio 33.1 Released with Support for VST3 Filters on Audio Sources",
+      "url": "https://9to5linux.com/obs-studio-33-1-released-with-support-for-vst3-filters-on-audio-sources",
       "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T15:22:12.000Z"
+      "published_at": "2026-12-29T23:43:59.000Z"
     },
     {
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI",
       "cat": "ai",
       "lang": "en",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-29T15:00:00.000Z"
     },
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T16:11:48.000Z"
+      "published_at": "2026-12-29T20:36:45.000Z"
     },
     {
       "title": "Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026)",
@@ -164,58 +164,58 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "تأجيل لعبة Warhammer 40,000: Dark Heresy إلى 25 فبراير 2027",
-      "url": "https://arabhardware.net/news/warhammer-40000-dark-heresy-delayed",
+      "title": "سامسونج تحول Galaxy Buds4 Pro و Buds3 Pro إلى معين سمعي في أمريكا",
+      "url": "https://arabhardware.net/news/samsung-galaxy-buds-hearing-aid-us",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T20:29:35.000Z"
+      "published_at": "2026-12-30T02:03:48.000Z"
     },
     {
-      "title": "Werwulf يفتتح بـ20 مليون دولار: رعب روبرت إيغرز القاتم يجد جمهوره في عطلة الميلاد",
-      "url": "https://www.arageek.com/art/werwulf-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d8%a8%d9%8020-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b1%d8%b9%d8%a8-%d8%b1%d9%88%d8%a8%d8%b1%d8%aa-%d8%a5%d9%8a%d8%ba%d8%b1%d8%b2",
+      "title": "ثغرة حرجة في وكيل UI-TARS من ByteDance تُستغل الآن.. والإصلاح لم يصل إلى npm",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%81%d9%8a-%d9%88%d9%83%d9%8a%d9%84-ui-tars-%d9%85%d9%86-bytedance-%d8%aa%d9%8f%d8%b3%d8%aa%d8%ba%d9%84-%d8%a7%d9%84%d8%a2%d9%86-%d9%88%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T22:06:22.000Z"
+      "published_at": "2026-12-30T00:07:39.000Z"
     },
     {
-      "title": "لجنة برلمانية مصرية توصي بحظر الترويج للعبة GTA 6 للأطفال",
-      "url": "https://arabhardware.net/news/egypt-parliament-gta-6-recommendations",
+      "title": "ماسك وألتمان وزوكربيرج أمام الكونجرس في 9 فبراير بشأن الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/ai-ceos-testify-us-house",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T18:59:03.000Z"
+      "published_at": "2026-12-30T00:41:51.000Z"
     },
     {
-      "title": "الانتقال من ChatGPT إلى Gemini: ما الذي ينتقل معك وما الذي يبقى خلفك؟",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d9%85%d9%86-chatgpt-%d8%a5%d9%84%d9%89-gemini-%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d9%86%d8%aa%d9%82%d9%84-%d9%85%d8%b9%d9%83-%d9%88%d9%85",
+      "title": "لماذا غابت جين غراي وستورم عن Avengers: Doomsday؟ الأخوان روسو يجيبان",
+      "url": "https://www.arageek.com/art/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%ba%d8%a7%d8%a8%d8%aa-%d8%ac%d9%8a%d9%86-%d8%ba%d8%b1%d8%a7%d9%8a-%d9%88%d8%b3%d8%aa%d9%88%d8%b1%d9%85-%d8%b9%d9%86-avengers-doomsday%d8%9f-%d8%a7%d9%84%d8%a3%d8%ae",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T22:03:38.000Z"
+      "published_at": "2026-12-30T00:06:08.000Z"
     },
     {
-      "title": "جوجل تكشف عن اختراق بيئة اختبار ونسخ كود يخص نموذجين من Gemini 4",
-      "url": "https://arabhardware.net/news/google-gemini-code-exfiltration",
+      "title": "ثغرة في glibc تمنح صلاحيات root على Linux | الإصلاح صدر في 8 ديسمبر",
+      "url": "https://arabhardware.net/news/glibc-local-root-flaw",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T17:59:22.000Z"
+      "published_at": "2026-12-29T23:42:00.000Z"
     },
     {
-      "title": "رئيس XPeng يتوقع أن تتفوق أرباح الروبوتات البشرية على السيارات خلال سنوات قليلة",
-      "url": "https://www.arageek.com/tech/%d8%b1%d8%a6%d9%8a%d8%b3-xpeng-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d8%a3%d9%86-%d8%aa%d8%aa%d9%81%d9%88%d9%82-%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad-%d8%a7%d9%84%d8%b1%d9%88%d8%a8%d9%88%d8%aa%d8%a7%d8%aa-%d8%a7",
+      "title": "ثغرة في glibc عمرها 26 عاماً تمنح صلاحيات الجذر على أغلب توزيعات Linux",
+      "url": "https://www.arageek.com/tech/%d8%ab%d8%ba%d8%b1%d8%a9-%d9%81%d9%8a-glibc-%d8%b9%d9%85%d8%b1%d9%87%d8%a7-26-%d8%b9%d8%a7%d9%85%d8%a7%d9%8b-%d8%aa%d9%85%d9%86%d8%ad-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T21:07:31.000Z"
+      "published_at": "2026-12-29T23:08:41.000Z"
     },
     {
       "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
