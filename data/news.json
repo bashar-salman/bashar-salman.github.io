@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T13:29:45.433Z",
+  "generated_at": "2026-12-30T23:10:28.881Z",
   "items": [
     {
-      "title": "Distribution Release: Salix 2026.12",
-      "url": "https://distrowatch.com/13084",
+      "title": "Distribution Release: EndeavourOS 2026.12.28",
+      "url": "https://distrowatch.com/13086",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T13:29:43.958Z"
+      "published_at": "2026-12-30T23:10:27.415Z"
     },
     {
-      "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
-      "source": "Phoronix",
+      "title": "llama.cpp b13843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-30T11:56:18.000Z"
+      "kind": "release",
+      "published_at": "2026-12-30T22:52:57Z"
     },
     {
       "title": "Quoting Helen Toner",
@@ -29,49 +29,49 @@
       "published_at": "2026-12-30T12:44:22.000Z"
     },
     {
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T13:10:18.000Z"
+      "published_at": "2026-12-30T22:47:28.000Z"
     },
     {
-      "title": "Building INQ with easypp for high-performance computing",
-      "url": "https://tcanabrava.github.io/easypp-inq/",
+      "title": "Eggnog Recipe",
+      "url": "https://euroquis.nl/blabla/2026/12/30/eggnog.html",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T00:00:00.000Z"
+      "published_at": "2026-12-29T23:00:00.000Z"
     },
     {
-      "title": "Show HN: OpenCardboard – Open-source video editor you control by chat",
-      "url": "https://github.com/rakesh0x/OpenCardboard",
+      "title": "Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management",
+      "url": "https://kubepier.com.br/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-30T13:28:46Z"
+      "published_at": "2026-12-30T22:40:01Z"
     },
     {
-      "title": "Distribution Release: MX Linux 25.4",
-      "url": "https://distrowatch.com/13083",
+      "title": "Distribution Release: deepin 27.0.0",
+      "url": "https://distrowatch.com/13085",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T13:29:43.958Z"
+      "published_at": "2026-12-30T23:10:27.415Z"
     },
     {
-      "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
-      "url": "https://www.phoronix.com/news/Niri-26.12-Released",
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T11:37:08.000Z"
+      "published_at": "2026-12-30T21:08:16.000Z"
     },
     {
       "title": "Jarvis",
@@ -83,31 +83,31 @@
       "published_at": "2026-12-30T01:28:11.000Z"
     },
     {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T12:51:52.000Z"
+      "published_at": "2026-12-30T16:31:42.000Z"
     },
     {
-      "title": "The Dev Log: November 2025 - October 2026",
-      "url": "https://plasma-mobile.org/2026/12/28/dev-log/",
+      "title": "Building INQ with easypp for high-performance computing",
+      "url": "https://tcanabrava.github.io/easypp-inq/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-28T00:00:00.000Z"
+      "published_at": "2026-12-29T00:00:00.000Z"
     },
     {
-      "title": "Show HN: Open-source formal property verification(FPV) for chip design",
-      "url": "https://github.com/keplertech/kepler-formal",
+      "title": "Ask HN: Can open-source sponsorships replace employment contracts?",
+      "url": "https://news.ycombinator.com/item?id=51125574",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-30T13:08:08Z"
+      "published_at": "2026-12-30T22:35:02Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "llama.cpp b13815",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
-      "source": "llama.cpp",
+      "title": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
+      "url": "https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-30T10:31:19Z"
+      "kind": "post",
+      "published_at": "2026-12-30T20:16:27.000Z"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-29T15:00:00.000Z"
     },
     {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T11:42:48.000Z"
+      "published_at": "2026-12-30T15:18:58.000Z"
     },
     {
       "title": "Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026)",
@@ -164,112 +164,112 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "جوجل تكشف سرقة أجزاء من شيفرة نموذجين لـ«جيميني 4»",
-      "url": "https://aitnews.com/2026/12/30/%d8%ac%d9%88%d8%ac%d9%84-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-%d8%ac%d9%8a%d9%85%d9%8a%d9%86%d9%8a-4/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T12:08:56.000Z"
-    },
-    {
-      "title": "Alphabet تصف سرقة شيفرة Gemini بالجوهرية.. ولا تقول إن كانت الأوزان قد سُرقت",
-      "url": "https://www.arageek.com/tech/alphabet-%d8%aa%d8%b5%d9%81-%d8%b3%d8%b1%d9%82%d8%a9-%d8%b4%d9%8a%d9%81%d8%b1%d8%a9-gemini-%d8%a8%d8%a7%d9%84%d8%ac%d9%88%d9%87%d8%b1%d9%8a%d8%a9-%d9%88%d9%84%d8%a7-%d8%aa%d9%82%d9%88%d9%84-%d8%a5",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T13:07:59.000Z"
-    },
-    {
-      "title": "ما الذي يمنح الذكاء الاصطناعي قيمته الحقيقية",
-      "url": "https://aitnews.com/2026/12/30/%d8%a7%d9%84%d8%ab%d9%82%d8%a9-%d8%a8%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%88%d9%83%d9%8a%d9%84/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T12:05:17.000Z"
-    },
-    {
-      "title": "فيلم Coyote vs. Acme الذي أوقفته وارنر ينافس الآن في موسم الجوائز",
-      "url": "https://www.arageek.com/art/%d9%81%d9%8a%d9%84%d9%85-coyote-vs-acme-%d8%a7%d9%84%d8%b0%d9%8a-%d8%a3%d9%88%d9%82%d9%81%d8%aa%d9%87-%d9%88%d8%a7%d8%b1%d9%86%d8%b1-%d9%8a%d9%86%d8%a7%d9%81%d8%b3-%d8%a7%d9%84%d8%a2%d9%86-%d9%81",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T13:07:05.000Z"
-    },
-    {
-      "title": "كوريا الجنوبية تقر خطة لإطلاق شركة ذكاء اصطناعي بأكثر من 9 تريليونات وون",
-      "url": "https://arabhardware.net/news/south-korea-frontier-ai-plan",
+      "title": "المحكمة العليا الصينية ترفض اعتبار الذكاء الاصطناعي مخترعًا",
+      "url": "https://arabhardware.net/news/china-supreme-court-ai-inventor-dabus",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T11:49:28.000Z"
+      "published_at": "2026-12-30T22:35:25.000Z"
     },
     {
-      "title": "دليل هندسة الأوامر لمحللي البيانات: 7 تقنيات لنتائج أدق من الذكاء الاصطناعي",
-      "url": "https://www.arageek.com/edu/%d8%af%d9%84%d9%8a%d9%84-%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d8%a7%d9%85%d8%b1-%d9%84%d9%85%d8%ad%d9%84%d9%84%d9%8a-%d8%a7%d9%84%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa-7-%d8%aa%d9%82",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T13:06:46.000Z"
-    },
-    {
-      "title": "شركة SK hynix تشتري معدات من ASML بقيمة 6.53 مليار يورو لإنتاج الذاكرة",
-      "url": "https://arabhardware.net/news/sk-hynix-asml-duv-order",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T10:48:46.000Z"
-    },
-    {
-      "title": "هاتف Galaxy A18 5G يتفوق على A17 5G بنحو 17% في عمر البطارية",
-      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81-galaxy-a18-5g-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-a17-5g-%d8%a8%d9%86%d8%ad%d9%88-17-%d9%81%d9%8a-%d8%b9%d9%85%d8%b1-%d8%a7%d9%84%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a/",
+      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T09:53:35.000Z"
+      "published_at": "2026-12-30T22:10:43.000Z"
     },
     {
-      "title": "CES 2027: لابتوب LG gram Pro 17 بكارت RTX 5060 ووزن 1570 جرامًا",
-      "url": "https://arabhardware.net/news/lg-gram-pro-2027-ces",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T09:41:27.000Z"
-    },
-    {
-      "title": "هاتفا Honor 800 وHonor 800 Pro Max يظهران برموز النسخ العالمية",
-      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%87%d8%a7%d8%aa%d9%81%d8%a7-honor-800-%d9%88honor-800-pro-max-%d9%8a%d8%b8%d9%87%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1%d9%85%d9%88%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d8%ae-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-29T09:50:53.000Z"
-    },
-    {
-      "title": "تحقيق أمريكي في تعطّل مقابض الأبواب يتّسع ليشمل 3.7 مليون سيارة تسلا",
-      "url": "https://aitnews.com/2026/12/29/%d8%aa%d8%ad%d9%82%d9%8a%d9%82-%d9%85%d9%82%d8%a7%d8%a8%d8%b6-%d8%a3%d8%a8%d9%88%d8%a7%d8%a8-%d8%aa%d8%b3%d9%84%d8%a7/",
+      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
+      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T13:50:12.000Z"
+      "published_at": "2026-12-30T20:30:59.000Z"
     },
     {
-      "title": "مقارنة بين بطاريات Honor X90 Pro Max وOPPO A7 Ultra وHuawei Nova 17 SE",
-      "url": "https://www.tech-wd.com/wd/2026/12/29/%d9%85%d9%82%d8%a7%d8%b1%d9%86%d8%a9-%d8%a8%d9%8a%d9%86-%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-honor-x90-pro-max-%d9%88oppo-a7-ultra-%d9%88huawei-nova-17-se/",
+      "title": "Qwen-Image-3.5 من Alibaba: تعديل الصور مئة مرة دون أن تضيع التفاصيل",
+      "url": "https://www.arageek.com/tech/qwen-image-3-5-%d9%85%d9%86-alibaba-%d8%aa%d8%b9%d8%af%d9%8a%d9%84-%d8%a7%d9%84%d8%b5%d9%88%d8%b1-%d9%85%d8%a6%d8%a9-%d9%85%d8%b1%d8%a9-%d8%af%d9%88%d9%86-%d8%a3%d9%86-%d8%aa%d8%b6%d9%8a%d8%b9-%d8%a7",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T22:09:07.000Z"
+    },
+    {
+      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
+      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T20:30:09.000Z"
+    },
+    {
+      "title": "أبناء كلينت إيستوود يودعونه: آخر صورة من فرانشيسكا ورسالة شكر من سكوت",
+      "url": "https://www.arageek.com/art/%d8%a3%d8%a8%d9%86%d8%a7%d8%a1-%d9%83%d9%84%d9%8a%d9%86%d8%aa-%d8%a5%d9%8a%d8%b3%d8%aa%d9%88%d9%88%d8%af-%d9%8a%d9%88%d8%af%d8%b9%d9%88%d9%86%d9%87-%d8%a2%d8%ae%d8%b1-%d8%b5%d9%88%d8%b1%d8%a9-%d9%85",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T22:07:10.000Z"
+    },
+    {
+      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
+      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T20:22:27.000Z"
+    },
+    {
+      "title": "12 مكتبة Python جديدة لعام 2027: أيها يناسب مسارك في التعلّم؟",
+      "url": "https://www.arageek.com/edu/12-%d9%85%d9%83%d8%aa%d8%a8%d8%a9-python-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%b9%d8%a7%d9%85-2027-%d8%a3%d9%8a%d9%87%d8%a7-%d9%8a%d9%86%d8%a7%d8%b3%d8%a8-%d9%85%d8%b3%d8%a7%d8%b1%d9%83-%d9%81",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T22:06:53.000Z"
+    },
+    {
+      "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
+      "url": "https://arabhardware.net/news/playstation-plus-january-2027-games",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T19:31:48.000Z"
+    },
+    {
+      "title": "تسريب: Xiaomi 18 Max قد يأتي بكاميرتين بدقة 200MP",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-xiaomi-18-max-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%a8%d8%af%d9%82%d8%a9-200mp/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-29T09:47:43.000Z"
+      "published_at": "2026-12-30T21:31:41.000Z"
+    },
+    {
+      "title": "تسوية تجعل 90 دقيقة حدًا يوميًا افتراضيًا لمراهقي سناب شات في أمريكا",
+      "url": "https://arabhardware.net/news/snapchat-teen-limits-settlement",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T18:01:06.000Z"
+    },
+    {
+      "title": "تسريب: Galaxy S28 Ultra قد يكون أول هاتف Samsung بتقريب 200MP",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s28-ultra-%d9%82%d8%af-%d9%8a%d9%83%d9%88%d9%86-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-samsung-%d8%a8%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-200mp/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-30T21:19:00.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 4
     }
   ]
 }
