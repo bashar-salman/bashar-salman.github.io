@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T13:44:54.719Z",
+  "generated_at": "2026-12-31T23:01:13.924Z",
   "items": [
     {
-      "title": "Distribution Release: EndeavourOS 2026.12.28",
-      "url": "https://distrowatch.com/13086",
+      "title": "Distribution Release: Kali Linux 2026.4",
+      "url": "https://distrowatch.com/13087",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T13:44:53.518Z"
+      "published_at": "2026-12-31T23:01:05.613Z"
     },
     {
-      "title": "llama.cpp b13858",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13858",
-      "source": "llama.cpp",
+      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
+      "url": "https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2026-12-31T13:42:47Z"
+      "kind": "post",
+      "published_at": "2026-12-31T22:59:07.000Z"
     },
     {
       "title": "Quoting Helen Toner",
@@ -29,49 +29,49 @@
       "published_at": "2026-12-30T12:44:22.000Z"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T11:54:01.000Z"
+      "published_at": "2026-12-31T20:56:54.000Z"
     },
     {
-      "title": "Eggnog Recipe",
-      "url": "https://euroquis.nl/blabla/2026/12/30/eggnog.html",
+      "title": "My work in KDE for December 2026",
+      "url": "https://redstrate.com/blog/2026/12/my-work-in-kde-for-december-2026",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T23:00:00.000Z"
+      "published_at": "2026-12-31T05:00:00.000Z"
     },
     {
-      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
-      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "title": "Open Source Alternative for WisperFlow – Powered by Telegram's TinyASR",
+      "url": "https://github.com/pitchfloworg/pitchflow",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-31T11:13:53Z"
+      "published_at": "2026-12-31T21:47:57Z"
     },
     {
-      "title": "Distribution Release: deepin 27.0.0",
-      "url": "https://distrowatch.com/13085",
+      "title": "Distribution Release: EndeavourOS 2026.12.28",
+      "url": "https://distrowatch.com/13086",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T13:44:53.518Z"
+      "published_at": "2026-12-31T23:01:05.613Z"
     },
     {
-      "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
-      "url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+      "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+      "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T11:59:23.000Z"
+      "published_at": "2026-12-31T15:23:33.000Z"
     },
     {
       "title": "Jarvis",
@@ -83,31 +83,31 @@
       "published_at": "2026-12-30T01:28:11.000Z"
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T08:51:31.000Z"
+      "published_at": "2026-12-31T16:14:11.000Z"
     },
     {
-      "title": "Building INQ with easypp for high-performance computing",
-      "url": "https://tcanabrava.github.io/easypp-inq/",
+      "title": "Eggnog Recipe",
+      "url": "https://euroquis.nl/blabla/2026/12/30/eggnog.html",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T00:00:00.000Z"
+      "published_at": "2026-12-29T23:00:00.000Z"
     },
     {
-      "title": "Show HN: Options P&L from IBKR statements, computed locally (open-source engine)",
-      "url": "https://github.com/truefill-net/truefill-engine",
+      "title": "Verna Studio – Open-source video editor built on Kdenlive and MLT",
+      "url": "https://github.com/Dev-Krisu/verna-studio",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-31T09:36:40Z"
+      "published_at": "2026-12-31T19:04:55Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,31 +119,31 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux App…",
-      "url": "https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53",
-      "source": "It's FOSS",
+      "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+      "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T11:57:00.000Z"
+      "published_at": "2026-12-31T14:35:38.000Z"
     },
     {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-29T15:00:00.000Z"
+      "published_at": "2026-12-30T00:00:00.000Z"
     },
     {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "source": "BleepingComputer",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T08:15:23.000Z"
+      "published_at": "2026-12-31T15:17:26.000Z"
     },
     {
       "title": "Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026)",
@@ -164,112 +164,112 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "تنظيم الاتصالات في مصر: لا قرار بحجب لعبة GTA 6 حتى الآن",
-      "url": "https://arabhardware.net/news/egypt-gta-6-no-block-decision",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T12:36:32.000Z"
-    },
-    {
-      "title": "وكلاء الذكاء الاصطناعي يدخلون صالات السيارات.. مفاوض لا يتعب ولا يقبل الرسوم الغامضة",
-      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d8%ae%d9%84%d9%88%d9%86-%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T13:07:18.000Z"
-    },
-    {
-      "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
-      "url": "https://arabhardware.net/news/anthropic-claude-desktop-lawsuit",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T11:06:22.000Z"
-    },
-    {
-      "title": "Claude Code وهندسة الذكاء الاصطناعي وPython.. أكثر 10 أدلّة قرأها متعلّمو البيانات في 2026",
-      "url": "https://www.arageek.com/edu/claude-code-%d9%88%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88python-%d8%a3%d9%83%d8%ab%d8%b1-10-%d8%a3%d8%af",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T13:06:25.000Z"
-    },
-    {
-      "title": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
-      "url": "https://arabhardware.net/news/ladybird-browser-windows-alpha",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T09:42:41.000Z"
-    },
-    {
-      "title": "ماذا ينتظر عالم Harry Potter في 2027؟ ختام الموسم الأول وعودة روبرت غرينت إلى دور رون",
-      "url": "https://www.arageek.com/art/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d8%b9%d8%a7%d9%84%d9%85-harry-potter-%d9%81%d9%8a-2027%d8%9f-%d8%ae%d8%aa%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a3",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T13:06:22.000Z"
-    },
-    {
-      "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
-      "url": "https://aitnews.com/2026/12/31/%d9%83%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%85%d9%86%d8%b9-%d8%a7%d8%b3%d8%aa%d8%ad%d9%88%d8%a7%d8%b0-%d9%86%d8%a7%d9%81%d8%b1-%d8%af%d9%88%d9%86%d8%a7%d9%85%d9%88/",
+      "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
+      "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T20:30:59.000Z"
+      "published_at": "2026-12-31T21:45:50.000Z"
     },
     {
-      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
-      "source": "عالم التقنية",
+      "title": "دليل البداية في هندسة الذكاء الاصطناعي: أي كورس مجاني يناسب مستواك؟",
+      "url": "https://www.arageek.com/edu/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T22:10:43.000Z"
+      "published_at": "2026-12-31T22:06:28.000Z"
     },
     {
-      "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
-      "url": "https://aitnews.com/2026/12/31/%d8%a3%d9%88%d8%b1%d8%a7%d9%83%d9%84-%d8%a8%d8%b1%d9%88%d8%af%d9%83%d9%88%d9%85-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa/",
+      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T20:30:09.000Z"
+      "published_at": "2026-12-31T21:30:15.000Z"
     },
     {
-      "title": "تسريب: Xiaomi 18 Max قد يأتي بكاميرتين بدقة 200MP",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-xiaomi-18-max-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%a8%d8%af%d9%82%d8%a9-200mp/",
-      "source": "عالم التقنية",
+      "title": "From: رحلة مسلسل رعب من منصة MGM+ الصغيرة إلى قمة المشاهدات على Netflix",
+      "url": "https://www.arageek.com/art/from-%d8%b1%d8%ad%d9%84%d8%a9-%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%b1%d8%b9%d8%a8-%d9%85%d9%86-%d9%85%d9%86%d8%b5%d8%a9-mgm-%d8%a7%d9%84%d8%b5%d8%ba%d9%8a%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d9%82%d9%85",
+      "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T21:31:41.000Z"
+      "published_at": "2026-12-31T22:06:11.000Z"
     },
     {
-      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
-      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9/",
+      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T20:22:27.000Z"
+      "published_at": "2026-12-31T21:15:29.000Z"
     },
     {
-      "title": "تسريب: Galaxy S28 Ultra قد يكون أول هاتف Samsung بتقريب 200MP",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-galaxy-s28-ultra-%d9%82%d8%af-%d9%8a%d9%83%d9%88%d9%86-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-samsung-%d8%a8%d8%aa%d9%82%d8%b1%d9%8a%d8%a8-200mp/",
+      "title": "أصوات Gemini الغامضة: غوغل تعتذر وتعد بإصلاح.. وهذا ما يمكنك فعله حتى ذلك الحين",
+      "url": "https://www.arageek.com/tech/%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-gemini-%d8%a7%d9%84%d8%ba%d8%a7%d9%85%d8%b6%d8%a9-%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d9%88%d8%aa%d8%b9%d8%af-%d8%a8%d8%a5%d8%b5%d9%84%d8%a7%d8%ad",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T22:04:48.000Z"
+    },
+    {
+      "title": "أسعار جديدة لنموذجي Gemini 3.8 Flash و3.6 Flash من 1 يناير 2027",
+      "url": "https://arabhardware.net/news/gemini-flash-api-price-2027",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T18:46:09.000Z"
+    },
+    {
+      "title": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b3%d8%b9%d8%b1-honor-magic9-pro-max-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa%d9%87-%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%ad/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T21:19:00.000Z"
+      "published_at": "2026-12-31T20:32:06.000Z"
+    },
+    {
+      "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
+      "url": "https://arabhardware.net/news/haseen-ai-questions-paused",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T17:46:39.000Z"
+    },
+    {
+      "title": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/google-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d9%81%d9%8a-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T20:08:33.000Z"
+    },
+    {
+      "title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
+      "url": "https://arabhardware.net/news/payday-3-free-epic-games",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T16:45:48.000Z"
+    },
+    {
+      "title": "هاتف Motorola Moto One يظهر في TENAA ببطارية 7,370mAh",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d9%87%d8%a7%d8%aa%d9%81-motorola-moto-one-%d9%8a%d8%b8%d9%87%d8%b1-%d9%81%d9%8a-tenaa-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7370mah/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T20:05:40.000Z"
     }
   ],
   "sources": [
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 5
     }
   ]
 }
