@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:38:50.236Z",
+  "generated_at": "2026-12-31T13:44:54.719Z",
   "items": [
     {
       "title": "Distribution Release: EndeavourOS 2026.12.28",
@@ -8,16 +8,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T04:38:48.751Z"
+      "published_at": "2026-12-31T13:44:53.518Z"
     },
     {
-      "title": "llama.cpp b13848",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13848",
+      "title": "llama.cpp b13858",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13858",
       "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
       "kind": "release",
-      "published_at": "2026-12-31T04:10:31Z"
+      "published_at": "2026-12-31T13:42:47Z"
     },
     {
       "title": "Quoting Helen Toner",
@@ -29,13 +29,13 @@
       "published_at": "2026-12-30T12:44:22.000Z"
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T02:17:50.000Z"
+      "published_at": "2026-12-31T11:54:01.000Z"
     },
     {
       "title": "Eggnog Recipe",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-29T23:00:00.000Z"
     },
     {
-      "title": "Nvidia Develops Open-Source VA-API Driver Built Atop Vulkan Video",
-      "url": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-31T04:11:05Z"
+      "published_at": "2026-12-31T11:13:53Z"
     },
     {
       "title": "Distribution Release: deepin 27.0.0",
@@ -62,16 +62,16 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T04:38:48.751Z"
+      "published_at": "2026-12-31T13:44:53.518Z"
     },
     {
-      "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
-      "url": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+      "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+      "url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T02:36:00.000Z"
+      "published_at": "2026-12-31T11:59:23.000Z"
     },
     {
       "title": "Jarvis",
@@ -83,13 +83,13 @@
       "published_at": "2026-12-30T01:28:11.000Z"
     },
     {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T01:18:44.000Z"
+      "published_at": "2026-12-31T08:51:31.000Z"
     },
     {
       "title": "Building INQ with easypp for high-performance computing",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-29T00:00:00.000Z"
     },
     {
-      "title": "Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management",
-      "url": "https://kubepier.com.br/",
+      "title": "Show HN: Options P&L from IBKR statements, computed locally (open-source engine)",
+      "url": "https://github.com/truefill-net/truefill-engine",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-30T22:40:01Z"
+      "published_at": "2026-12-31T09:36:40Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
-      "url": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
-      "source": "Phoronix",
+      "title": "FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux App…",
+      "url": "https://feed.itsfoss.com/link/24361/17579313/foss-weekly-26-53",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T01:46:46.000Z"
+      "published_at": "2026-12-31T11:57:00.000Z"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-29T15:00:00.000Z"
     },
     {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T22:47:28.000Z"
+      "published_at": "2026-12-31T08:15:23.000Z"
     },
     {
       "title": "Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026)",
@@ -164,40 +164,58 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "أمريكا تحدد خوارزميات التشفير المطلوب استبدالها أولًا | مواعيد جديدة",
-      "url": "https://arabhardware.net/news/nist-post-quantum-migration-priorities",
+      "title": "تنظيم الاتصالات في مصر: لا قرار بحجب لعبة GTA 6 حتى الآن",
+      "url": "https://arabhardware.net/news/egypt-gta-6-no-block-decision",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T01:47:21.000Z"
+      "published_at": "2026-12-31T12:36:32.000Z"
     },
     {
-      "title": "القضاء الأمريكي يرفض وقف قانون كاليفورنيا لحماية من هم دون 16 عاماً من إدمان المنصات",
-      "url": "https://www.arageek.com/tech/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d9%88%d9%82%d9%81-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d9%83%d8%a7%d9%84%d9%8a%d9%81%d9%88",
+      "title": "وكلاء الذكاء الاصطناعي يدخلون صالات السيارات.. مفاوض لا يتعب ولا يقبل الرسوم الغامضة",
+      "url": "https://www.arageek.com/tech/%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d8%af%d8%ae%d9%84%d9%88%d9%86-%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T00:08:25.000Z"
+      "published_at": "2026-12-31T13:07:18.000Z"
     },
     {
-      "title": "المحكمة العليا الصينية ترفض اعتبار الذكاء الاصطناعي مخترعًا",
-      "url": "https://arabhardware.net/news/china-supreme-court-ai-inventor-dabus",
+      "title": "دعوى قضائية تتهم أنثروبيك بفحص حواسيب مستخدمي Claude دون إذنهم",
+      "url": "https://arabhardware.net/news/anthropic-claude-desktop-lawsuit",
       "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T22:35:25.000Z"
+      "published_at": "2026-12-31T11:06:22.000Z"
     },
     {
-      "title": "أين سيبقى رماد كلينت إيستوود؟ شهادة الوفاة تكشف مثواه الأخير",
-      "url": "https://www.arageek.com/art/%d8%a3%d9%8a%d9%86-%d8%b3%d9%8a%d8%a8%d9%82%d9%89-%d8%b1%d9%85%d8%a7%d8%af-%d9%83%d9%84%d9%8a%d9%86%d8%aa-%d8%a5%d9%8a%d8%b3%d8%aa%d9%88%d9%88%d8%af%d8%9f-%d8%b4%d9%87%d8%a7%d8%af%d8%a9-%d8%a7%d9%84",
+      "title": "Claude Code وهندسة الذكاء الاصطناعي وPython.. أكثر 10 أدلّة قرأها متعلّمو البيانات في 2026",
+      "url": "https://www.arageek.com/edu/claude-code-%d9%88%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%88python-%d8%a3%d9%83%d8%ab%d8%b1-10-%d8%a3%d8%af",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T00:06:14.000Z"
+      "published_at": "2026-12-31T13:06:25.000Z"
+    },
+    {
+      "title": "متصفح Ladybird المستقل يصل إلى ويندوز بنسخة ألفا!",
+      "url": "https://arabhardware.net/news/ladybird-browser-windows-alpha",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T09:42:41.000Z"
+    },
+    {
+      "title": "ماذا ينتظر عالم Harry Potter في 2027؟ ختام الموسم الأول وعودة روبرت غرينت إلى دور رون",
+      "url": "https://www.arageek.com/art/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d9%86%d8%aa%d8%b8%d8%b1-%d8%b9%d8%a7%d9%84%d9%85-harry-potter-%d9%81%d9%8a-2027%d8%9f-%d8%ae%d8%aa%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%a3",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2026-12-31T13:06:22.000Z"
     },
     {
       "title": "كوريا الجنوبية تمنع صفقة بـ11.3 مليار دولار لشراء مشغّلة منصة «أب بت»",
@@ -209,13 +227,13 @@
       "published_at": "2026-12-30T20:30:59.000Z"
     },
     {
-      "title": "نيك بارك مبتكر Wallace & Gromit يحصل على لقب فارس في تكريمات العام الجديد",
-      "url": "https://www.arageek.com/art/%d9%86%d9%8a%d9%83-%d8%a8%d8%a7%d8%b1%d9%83-%d9%85%d8%a8%d8%aa%d9%83%d8%b1-wallace-gromit-%d9%8a%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%84%d9%82%d8%a8-%d9%81%d8%a7%d8%b1%d8%b3-%d9%81%d9%8a-%d8%aa",
-      "source": "أراجيك",
+      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
+      "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T23:06:38.000Z"
+      "published_at": "2026-12-30T22:10:43.000Z"
     },
     {
       "title": "تقرير: أوراكل ترتّب تمويلًا من برودكوم يصل إلى 15.7 مليار دولار لشراء رقاقات OpenAI",
@@ -227,24 +245,6 @@
       "published_at": "2026-12-30T20:30:09.000Z"
     },
     {
-      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T22:10:43.000Z"
-    },
-    {
-      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
-      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-30T20:22:27.000Z"
-    },
-    {
       "title": "تسريب: Xiaomi 18 Max قد يأتي بكاميرتين بدقة 200MP",
       "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%aa%d8%b3%d8%b1%d9%8a%d8%a8-xiaomi-18-max-%d9%82%d8%af-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%aa%d9%8a%d9%86-%d8%a8%d8%af%d9%82%d8%a9-200mp/",
       "source": "عالم التقنية",
@@ -254,13 +254,13 @@
       "published_at": "2026-12-30T21:31:41.000Z"
     },
     {
-      "title": "ألعاب PlayStation Plus لشهر يناير 2027 تضم Ghost of Yōtei Legends",
-      "url": "https://arabhardware.net/news/playstation-plus-january-2027-games",
-      "source": "عرب هاردوير",
+      "title": "فرنسا تحقّق في اختراق موقعي الجمعية الوطنية والانتخابات التشريعية",
+      "url": "https://aitnews.com/2026/12/31/%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9/",
+      "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-30T19:31:48.000Z"
+      "published_at": "2026-12-30T20:22:27.000Z"
     },
     {
       "title": "تسريب: Galaxy S28 Ultra قد يكون أول هاتف Samsung بتقريب 200MP",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 3
+      "count": 4
     }
   ]
 }
