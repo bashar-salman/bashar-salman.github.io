@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:01:13.924Z",
+  "generated_at": "2027-01-01T04:54:05.314Z",
   "items": [
     {
       "title": "Distribution Release: Kali Linux 2026.4",
@@ -8,34 +8,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T23:01:05.613Z"
+      "published_at": "2027-01-01T04:54:03.249Z"
     },
     {
-      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
-      "url": "https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8",
-      "source": "9to5Linux",
+      "title": "llama.cpp b13880",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-31T22:59:07.000Z"
+      "kind": "release",
+      "published_at": "2027-01-01T04:15:01Z"
     },
     {
-      "title": "Quoting Helen Toner",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T12:44:22.000Z"
+      "published_at": "2027-01-01T01:39:12.000Z"
     },
     {
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "source": "BleepingComputer",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T20:56:54.000Z"
+      "published_at": "2027-01-01T02:03:26.000Z"
     },
     {
       "title": "My work in KDE for December 2026",
@@ -47,13 +47,13 @@
       "published_at": "2026-12-31T05:00:00.000Z"
     },
     {
-      "title": "Open Source Alternative for WisperFlow – Powered by Telegram's TinyASR",
-      "url": "https://github.com/pitchfloworg/pitchflow",
+      "title": "Dyalith: Open-source pure-Rust, zero-CUDA GPU inference for Volta and Blackwell",
+      "url": "https://github.com/dyalith/dyalith",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-31T21:47:57Z"
+      "published_at": "2027-01-01T04:25:21Z"
     },
     {
       "title": "Distribution Release: EndeavourOS 2026.12.28",
@@ -62,34 +62,34 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T23:01:05.613Z"
+      "published_at": "2027-01-01T04:54:03.249Z"
     },
     {
-      "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
-      "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+      "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T15:23:33.000Z"
+      "published_at": "2027-01-01T00:48:02.000Z"
     },
     {
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T01:28:11.000Z"
+      "published_at": "2026-12-31T23:47:39.000Z"
     },
     {
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T16:14:11.000Z"
+      "published_at": "2026-12-31T20:56:54.000Z"
     },
     {
       "title": "Eggnog Recipe",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-29T23:00:00.000Z"
     },
     {
-      "title": "Verna Studio – Open-source video editor built on Kdenlive and MLT",
-      "url": "https://github.com/Dev-Krisu/verna-studio",
+      "title": "Clockwork Labs to end active development on BitCraft Online, will Open Source",
+      "url": "https://bitcraftonline.com/news/an-important-update-on-the-future-of-bitcraft-online",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2026-12-31T19:04:55Z"
+      "published_at": "2027-01-01T01:45:07Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
-      "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
-      "source": "Phoronix",
+      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
+      "url": "https://9to5linux.com/neptune-9-2-distro-is-now-available-for-download-based-on-debian-13-8",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T14:35:38.000Z"
+      "published_at": "2026-12-31T22:59:07.000Z"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-30T00:00:00.000Z"
     },
     {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "source": "The Hacker News",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T15:17:26.000Z"
+      "published_at": "2026-12-31T16:14:11.000Z"
     },
     {
       "title": "Mario Sanchez Prada: Igalia and WebKit: status update and plans (2026)",
@@ -164,6 +164,60 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
+      "title": "ولاية فيرجينيا تعلن حالة الطوارئ بعد هجمات سيبرانية على جهات حكومية",
+      "url": "https://arabhardware.net/news/virginia-state-of-emergency-ai-cyberattacks",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T03:42:54.000Z"
+    },
+    {
+      "title": "Tesla تكشف Optimus Gen 3: روبوت يلعب الكرة ويحمل الأثاث ويتعلم من أخطائه",
+      "url": "https://www.arageek.com/tech/tesla-%d8%aa%d9%83%d8%b4%d9%81-optimus-gen-3-%d8%b1%d9%88%d8%a8%d9%88%d8%aa-%d9%8a%d9%84%d8%b9%d8%a8-%d8%a7%d9%84%d9%83%d8%b1%d8%a9-%d9%88%d9%8a%d8%ad%d9%85%d9%84-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T00:07:28.000Z"
+    },
+    {
+      "title": "قواعد IATA الجديدة تمنع المسافرين من حمل باور بانك أعلى من 100 واط ساعة",
+      "url": "https://arabhardware.net/news/iata-power-bank-flight-rules",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T02:12:53.000Z"
+    },
+    {
+      "title": "مارفل تصوّر Avengers: Secret Wars في صحراء إسبانية صُنعت فيها أفلام الويسترن",
+      "url": "https://www.arageek.com/art/%d9%85%d8%a7%d8%b1%d9%81%d9%84-%d8%aa%d8%b5%d9%88%d9%91%d8%b1-avengers-secret-wars-%d9%81%d9%8a-%d8%b5%d8%ad%d8%b1%d8%a7%d8%a1-%d8%a5%d8%b3%d8%a8%d8%a7%d9%86%d9%8a%d8%a9-%d8%b5%d9%8f%d9%86%d8%b9",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T00:06:17.000Z"
+    },
+    {
+      "title": "اليونان تحظر وسائل التواصل الاجتماعي على من هم دون 15 عامًا",
+      "url": "https://arabhardware.net/news/greece-social-media-ban-under-15",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T00:47:39.000Z"
+    },
+    {
+      "title": "مشروع عملي لمبتدئي الواجهات: ابنِ عجلة اختيار عشوائي بـ HTML وCSS وJavaScript",
+      "url": "https://www.arageek.com/edu/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b9%d9%85%d9%84%d9%8a-%d9%84%d9%85%d8%a8%d8%aa%d8%af%d8%a6%d9%8a-%d8%a7%d9%84%d9%88%d8%a7%d8%ac%d9%87%d8%a7%d8%aa-%d8%a7%d8%a8%d9%86%d9%90-%d8%b9%d8%ac%d9%84%d8%a9",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T00:06:02.000Z"
+    },
+    {
       "title": "«ريفر» تتيح نموذجًا بـ2.66 تريليون معامل طوّره أربعة أشخاص في نحو شهرين",
       "url": "https://aitnews.com/2027/01/01/%d8%b1%d9%8a%d9%81%d8%b1-%d9%86%d9%85%d9%88%d8%b0%d8%ac-%d9%85%d9%81%d8%aa%d9%88%d8%ad-%d8%a7%d9%84%d8%a3%d9%88%d8%b2%d8%a7%d9%86/",
       "source": "البوابة التقنية",
@@ -171,60 +225,6 @@
       "lang": "ar",
       "kind": "post",
       "published_at": "2026-12-31T21:45:50.000Z"
-    },
-    {
-      "title": "دليل البداية في هندسة الذكاء الاصطناعي: أي كورس مجاني يناسب مستواك؟",
-      "url": "https://www.arageek.com/edu/%d8%af%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%a8%d8%af%d8%a7%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d9%86%d8%af%d8%b3%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T22:06:28.000Z"
-    },
-    {
-      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
-      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T21:30:15.000Z"
-    },
-    {
-      "title": "From: رحلة مسلسل رعب من منصة MGM+ الصغيرة إلى قمة المشاهدات على Netflix",
-      "url": "https://www.arageek.com/art/from-%d8%b1%d8%ad%d9%84%d8%a9-%d9%85%d8%b3%d9%84%d8%b3%d9%84-%d8%b1%d8%b9%d8%a8-%d9%85%d9%86-%d9%85%d9%86%d8%b5%d8%a9-mgm-%d8%a7%d9%84%d8%b5%d8%ba%d9%8a%d8%b1%d8%a9-%d8%a5%d9%84%d9%89-%d9%82%d9%85",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T22:06:11.000Z"
-    },
-    {
-      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
-      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T21:15:29.000Z"
-    },
-    {
-      "title": "أصوات Gemini الغامضة: غوغل تعتذر وتعد بإصلاح.. وهذا ما يمكنك فعله حتى ذلك الحين",
-      "url": "https://www.arageek.com/tech/%d8%a3%d8%b5%d9%88%d8%a7%d8%aa-gemini-%d8%a7%d9%84%d8%ba%d8%a7%d9%85%d8%b6%d8%a9-%d8%ba%d9%88%d8%ba%d9%84-%d8%aa%d8%b9%d8%aa%d8%b0%d8%b1-%d9%88%d8%aa%d8%b9%d8%af-%d8%a8%d8%a5%d8%b5%d9%84%d8%a7%d8%ad",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T22:04:48.000Z"
-    },
-    {
-      "title": "أسعار جديدة لنموذجي Gemini 3.8 Flash و3.6 Flash من 1 يناير 2027",
-      "url": "https://arabhardware.net/news/gemini-flash-api-price-2027",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T18:46:09.000Z"
     },
     {
       "title": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
@@ -236,13 +236,13 @@
       "published_at": "2026-12-31T20:32:06.000Z"
     },
     {
-      "title": "دار الإفتاء المصرية توقف طرح الأسئلة في منصة حصين مؤقتًا لمراجعة الإجابات",
-      "url": "https://arabhardware.net/news/haseen-ai-questions-paused",
-      "source": "عرب هاردوير",
+      "title": "واشنطن ترخّص لـ«ستار كلاود» بنشر ما يصل إلى 88 ألف قمر للحوسبة الفضائية",
+      "url": "https://aitnews.com/2027/01/01/%d8%b3%d8%aa%d8%a7%d8%b1-%d9%83%d9%84%d8%a7%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%b3%d8%a8%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9/",
+      "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T17:46:39.000Z"
+      "published_at": "2026-12-31T21:30:15.000Z"
     },
     {
       "title": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
@@ -254,13 +254,13 @@
       "published_at": "2026-12-31T20:08:33.000Z"
     },
     {
-      "title": "لعبة PAYDAY 3 مجانًا على Epic Games Store حتى 7 يناير 2027",
-      "url": "https://arabhardware.net/news/payday-3-free-epic-games",
-      "source": "عرب هاردوير",
+      "title": "فرجينيا خامس ولاية أمريكية تعلن الطوارئ في ديسمبر بسبب الهجمات الإلكترونية",
+      "url": "https://aitnews.com/2027/01/01/%d9%81%d8%b1%d8%ac%d9%8a%d9%86%d9%8a%d8%a7-%d8%b7%d9%88%d8%a7%d8%b1%d8%a6-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9/",
+      "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T16:45:48.000Z"
+      "published_at": "2026-12-31T21:15:29.000Z"
     },
     {
       "title": "هاتف Motorola Moto One يظهر في TENAA ببطارية 7,370mAh",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 5
+      "count": 6
     }
   ]
 }
