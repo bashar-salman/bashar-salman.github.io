@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T14:19:02.699Z",
+  "generated_at": "2027-01-01T23:06:20.686Z",
   "items": [
     {
-      "title": "Distribution Release: iDeal OS 2027.01.01",
-      "url": "https://distrowatch.com/13088",
+      "title": "Distribution Release: Kali Linux 2026.4",
+      "url": "https://distrowatch.com/13087",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T14:19:00.870Z"
+      "published_at": "2027-01-01T23:06:14.775Z"
     },
     {
-      "title": "Security updates for Friday",
-      "url": "https://lwn.net/Articles/1117214/",
-      "source": "LWN",
+      "title": "llama.cpp b13895",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2027-01-01T14:09:11.000Z"
+      "kind": "release",
+      "published_at": "2027-01-01T21:49:14Z"
     },
     {
       "title": "Quoting Ben Collins",
@@ -47,31 +47,31 @@
       "published_at": "2026-12-31T05:00:00.000Z"
     },
     {
-      "title": "Show HN: Cogore – Free, open source platform to learn LLM pretraining",
-      "url": "https://cogore.com/",
+      "title": "Show HN: Wianu, an open-source Mac app for streaming services",
+      "url": "https://github.com/timwehrle/wianu",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2027-01-01T14:10:54Z"
+      "published_at": "2027-01-01T22:52:42Z"
     },
     {
-      "title": "Distribution Release: Kali Linux 2026.4",
-      "url": "https://distrowatch.com/13087",
+      "title": "Distribution Release: iDeal OS 2027.01.01",
+      "url": "https://distrowatch.com/13088",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T14:19:00.870Z"
+      "published_at": "2027-01-01T23:06:14.774Z"
     },
     {
-      "title": "llama.cpp b13882",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882",
-      "source": "llama.cpp",
+      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+      "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2027-01-01T14:06:00Z"
+      "kind": "post",
+      "published_at": "2027-01-01T20:48:16.000Z"
     },
     {
       "title": "unkernel",
@@ -101,13 +101,13 @@
       "published_at": "2026-12-29T23:00:00.000Z"
     },
     {
-      "title": "Find your impactful open source contribution to climate tech and sustainability",
-      "url": "https://climatetriage.com",
+      "title": "Vorwatch: Security scanner – Open-source, no ads, no telemetry",
+      "url": "https://github.com/Vektor-Memory/Vorwatch",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2027-01-01T12:02:51Z"
+      "published_at": "2027-01-01T21:36:50Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
-      "url": "https://www.phoronix.com/news/systemd-Security-Model",
+      "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+      "url": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T11:58:05.000Z"
+      "published_at": "2027-01-01T14:58:27.000Z"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -134,7 +134,7 @@
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-30T00:00:00.000Z"
+      "published_at": "2026-12-31T00:00:00.000Z"
     },
     {
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -146,13 +146,13 @@
       "published_at": "2027-01-01T11:20:28.000Z"
     },
     {
-      "title": "Jakub Steiner: Wild Horse Nine",
-      "url": "https://blog.jimmac.eu/posts/wild-horse-nine/",
+      "title": "Bastien Nocera: bluez news 2026",
+      "url": "https://www.hadess.net/2026/11/bluez-news-2026.html",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-26T00:00:00.000Z"
+      "published_at": "2026-11-26T12:06:49.818Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -164,6 +164,96 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
+      "title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
+      "url": "https://arabhardware.net/news/india-sim-binding-messaging-apps",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T21:27:07.000Z"
+    },
+    {
+      "title": "فرانشيسكا إيستوود تنشر آخر صورة التقطتها لوالدها كلينت إيستوود وتودعه برسالة مؤثرة",
+      "url": "https://www.arageek.com/art/%d9%81%d8%b1%d8%a7%d9%86%d8%b4%d9%8a%d8%b3%d9%83%d8%a7-%d8%a5%d9%8a%d8%b3%d8%aa%d9%88%d9%88%d8%af-%d8%aa%d9%86%d8%b4%d8%b1-%d8%a2%d8%ae%d8%b1-%d8%b5%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d8%b7",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T22:06:33.000Z"
+    },
+    {
+      "title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
+      "url": "https://arabhardware.net/news/google-pixel-11-price-increase",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T19:56:34.000Z"
+    },
+    {
+      "title": "كيف يتحول TypeScript 7.1 إلى طبقة تحقق داخل وكلاء البرمجة بالذكاء الاصطناعي",
+      "url": "https://www.arageek.com/edu/%d9%83%d9%8a%d9%81-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-typescript-7-1-%d8%a5%d9%84%d9%89-%d8%b7%d8%a8%d9%82%d8%a9-%d8%aa%d8%ad%d9%82%d9%82-%d8%af%d8%a7%d8%ae%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T22:06:27.000Z"
+    },
+    {
+      "title": "نيويورك تبدأ تطبيق قانون RAISE لسلامة نماذج الذكاء الاصطناعي",
+      "url": "https://arabhardware.net/news/new-york-raise-act",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T18:36:53.000Z"
+    },
+    {
+      "title": "Gmail يوقف جلب البريد من Yahoo وOutlook هذا الشهر.. كيف تتأكد وما البدائل المتاحة؟",
+      "url": "https://www.arageek.com/tech/gmail-%d9%8a%d9%88%d9%82%d9%81-%d8%ac%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d9%85%d9%86-yahoo-%d9%88outlook-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%83%d9%8a%d9%81-%d8%aa",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T22:04:04.000Z"
+    },
+    {
+      "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
+      "url": "https://aitnews.com/2027/01/01/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T14:22:18.000Z"
+    },
+    {
+      "title": "هاتف vivo X500 Pro Max يتفوق على OPPO Find X10 Pro Max في اختبار DxOMark",
+      "url": "https://www.tech-wd.com/wd/2027/01/02/%d9%87%d8%a7%d8%aa%d9%81-vivo-x500-pro-max-%d9%8a%d8%aa%d9%81%d9%88%d9%82-%d8%b9%d9%84%d9%89-oppo-find-x10-pro-max-%d9%81%d9%8a-%d8%a7%d8%ae%d8%aa%d8%a8%d8%a7%d8%b1-dxomark/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T21:35:26.000Z"
+    },
+    {
+      "title": "نيويورك تفرض الإبلاغ عن حوادث الذكاء الاصطناعي الحرجة خلال 72 ساعة",
+      "url": "https://aitnews.com/2027/01/01/%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T14:22:00.000Z"
+    },
+    {
+      "title": "هاتف Honor Play 80A Plus يظهر رسمياً ببطارية 7,500mAh وشحن 45W",
+      "url": "https://www.tech-wd.com/wd/2027/01/02/%d9%87%d8%a7%d8%aa%d9%81-honor-play-80a-plus-%d9%8a%d8%b8%d9%87%d8%b1-%d8%b1%d8%b3%d9%85%d9%8a%d8%a7%d9%8b-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7500mah-%d9%88%d8%b4%d8%ad%d9%86-45w/",
+      "source": "عالم التقنية",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-01T21:29:34.000Z"
+    },
+    {
       "title": "بكين تتعهّد بالردّ مع بدء قيود أمريكية على استيراد السيارات الصينية وبيعها",
       "url": "https://aitnews.com/2027/01/01/%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7/",
       "source": "البوابة التقنية",
@@ -173,103 +263,13 @@
       "published_at": "2027-01-01T14:18:10.000Z"
     },
     {
-      "title": "شركات الذكاء الاصطناعي الكبرى عيّنت مدققين لسلامة نماذجها.. والأسماء ما زالت مجهولة",
-      "url": "https://www.arageek.com/tech/%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89-%d8%b9%d9%8a%d9%91%d9%86%d8%aa-%d9%85",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T14:07:23.000Z"
-    },
-    {
-      "title": "واشنطن تمدّد التزامها باستخدام محطة الفضاء حتى 2032 وتطلب من ناسا خطة لقاعدة قمرية",
-      "url": "https://aitnews.com/2027/01/01/%d9%86%d8%a7%d8%b3%d8%a7-%d9%85%d8%ad%d8%b7%d8%a9-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%82%d8%a7%d8%b9%d8%af%d8%a9-%d8%a7%d9%84%d9%82%d9%85%d8%b1%d9%8a%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T14:18:03.000Z"
-    },
-    {
-      "title": "بعد ربع قرن تقريباً.. لماذا تبقى جملة العم بن في Spider-Man الأعظم؟",
-      "url": "https://www.arageek.com/art/%d8%a8%d8%b9%d8%af-%d8%b1%d8%a8%d8%b9-%d9%82%d8%b1%d9%86-%d8%aa%d9%82%d8%b1%d9%8a%d8%a8%d8%a7%d9%8b-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%a8%d9%82%d9%89-%d8%ac%d9%85%d9%84%d8%a9-%d8%a7%d9%84",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T14:06:28.000Z"
-    },
-    {
-      "title": "الهند تُلزم واتساب وتطبيقات أخرى بربط الحسابات الجديدة بشريحة الهاتف",
-      "url": "https://aitnews.com/2027/01/01/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9/",
-      "source": "البوابة التقنية",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T14:17:54.000Z"
-    },
-    {
-      "title": "هونر تكشف أول هاتف قابل للطي عريض في MWC 2027 بألوان ARRI السينمائية",
-      "url": "https://www.arageek.com/tech/%d9%87%d9%88%d9%86%d8%b1-%d8%aa%d9%83%d8%b4%d9%81-%d8%a3%d9%88%d9%84-%d9%87%d8%a7%d8%aa%d9%81-%d9%82%d8%a7%d8%a8%d9%84-%d9%84%d9%84%d8%b7%d9%8a-%d8%b9%d8%b1%d9%8a%d8%b6-%d9%81%d9%8a-mwc-2027-%d8%a8",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T14:04:12.000Z"
-    },
-    {
-      "title": "الصين تُلزم طرازات السيارات الجديدة بمقابض أبواب ميكانيكية",
-      "url": "https://arabhardware.net/news/china-car-door-handle-standard",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T11:17:41.000Z"
-    },
-    {
-      "title": "سعر Honor Magic9 Pro Max في السعودية ومواصفاته: هل يستحق الشراء؟",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b3%d8%b9%d8%b1-honor-magic9-pro-max-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%88%d9%85%d9%88%d8%a7%d8%b5%d9%81%d8%a7%d8%aa%d9%87-%d9%87%d9%84-%d9%8a%d8%b3%d8%aa%d8%ad/",
+      "title": "سامسونج Galaxy S27 Ultra: موعد الإعلان والسعر المتوقع والمواصفات المسربة (محدّث)",
+      "url": "https://www.tech-wd.com/wd/2027/01/02/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-galaxy-s27-ultra-%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d9%88%d8%a7%d9%84%d8%b3%d8%b9%d8%b1-%d8%a7%d9%84%d9%85%d8%aa%d9%88/",
       "source": "عالم التقنية",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2026-12-31T20:32:06.000Z"
-    },
-    {
-      "title": "هيئة TDRA الإماراتية تصبح الهيئة الوطنية للاتصالات وتنظم مراكز البيانات",
-      "url": "https://arabhardware.net/news/uae-national-communications-authority",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T09:54:29.000Z"
-    },
-    {
-      "title": "Google تحذف ميزة Camera Coach من هواتف Pixel 10 وPixel 11 في 31 يناير",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/google-%d8%aa%d8%ad%d8%b0%d9%81-%d9%85%d9%8a%d8%b2%d8%a9-camera-coach-%d9%85%d9%86-%d9%87%d9%88%d8%a7%d8%aa%d9%81-pixel-10-%d9%88pixel-11-%d9%81%d9%8a-31-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T20:08:33.000Z"
-    },
-    {
-      "title": "OpenAI تزعم إثبات فرضية ريمان الكبرى ضمن 55 ورقة بحثية جديدة!",
-      "url": "https://arabhardware.net/news/openai-grand-riemann-claim",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T08:54:29.000Z"
-    },
-    {
-      "title": "هاتف Motorola Moto One يظهر في TENAA ببطارية 7,370mAh",
-      "url": "https://www.tech-wd.com/wd/2026/12/31/%d9%87%d8%a7%d8%aa%d9%81-motorola-moto-one-%d9%8a%d8%b8%d9%87%d8%b1-%d9%81%d9%8a-tenaa-%d8%a8%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d8%a9-7370mah/",
-      "source": "عالم التقنية",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2026-12-31T20:05:40.000Z"
+      "published_at": "2027-01-01T21:24:23.000Z"
     }
   ],
   "sources": [
