@@ -1,41 +1,41 @@
 {
-  "generated_at": "2027-01-02T04:24:49.354Z",
+  "generated_at": "2027-01-02T12:53:09.126Z",
   "items": [
     {
-      "title": "Distribution Release: iDeal OS 2027.01.01",
-      "url": "https://distrowatch.com/13088",
+      "title": "Distribution Release: MocaccinoOS 27.01",
+      "url": "https://distrowatch.com/13089",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-02T04:24:47.320Z"
+      "published_at": "2027-01-02T12:53:07.475Z"
     },
     {
-      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
-      "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
-      "source": "Phoronix",
+      "title": "llama.cpp b13909",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13909",
+      "source": "llama.cpp",
       "cat": "tools",
       "lang": "en",
-      "kind": "post",
-      "published_at": "2027-01-02T00:25:26.000Z"
+      "kind": "release",
+      "published_at": "2027-01-02T12:43:21Z"
     },
     {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T23:58:18.000Z"
+      "published_at": "2027-01-02T09:01:52.000Z"
     },
     {
-      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-02T01:52:58.000Z"
+      "published_at": "2027-01-02T12:30:52.000Z"
     },
     {
       "title": "Ocean Design System – January Update",
@@ -47,49 +47,49 @@
       "published_at": "2027-01-02T00:16:29.000Z"
     },
     {
-      "title": "Open-Source DMA Cards",
-      "url": "https://hagz0r.github.io/ReverseDMA/",
+      "title": "Show HN: Open-Source API for WhatsApp, Instagram and TikTok",
+      "url": "https://github.com/matiasbattocchia/open-bsp-api",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2027-01-02T03:23:09Z"
+      "published_at": "2027-01-02T12:32:31Z"
     },
     {
-      "title": "Distribution Release: Kali Linux 2026.4",
-      "url": "https://distrowatch.com/13087",
+      "title": "Distribution Release: iDeal OS 2027.01.01",
+      "url": "https://distrowatch.com/13088",
       "source": "DistroWatch",
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-02T04:24:47.320Z"
+      "published_at": "2027-01-02T12:53:07.475Z"
     },
     {
-      "title": "llama.cpp b13895",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
-      "source": "llama.cpp",
+      "title": "PeaZip 11.6 Open-Source Archive Manager Introduces an Optional Details Pane",
+      "url": "https://9to5linux.com/peazip-11-6-open-source-archive-manager-introduces-an-optional-details-pane",
+      "source": "9to5Linux",
       "cat": "tools",
       "lang": "en",
-      "kind": "release",
-      "published_at": "2027-01-01T21:49:14Z"
+      "kind": "post",
+      "published_at": "2027-01-02T08:51:07.000Z"
     },
     {
-      "title": "Quoting Ben Collins",
-      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "source": "Simon Willison",
       "cat": "ai",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T01:39:12.000Z"
+      "published_at": "2027-01-01T23:58:18.000Z"
     },
     {
-      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-      "source": "BleepingComputer",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T13:31:39.000Z"
+      "published_at": "2027-01-02T12:25:16.000Z"
     },
     {
       "title": "This Fortnight in Plasma: Many Performance and UI Improvements",
@@ -101,13 +101,13 @@
       "published_at": "2027-01-02T00:00:00.000Z"
     },
     {
-      "title": "Open source should be more open in the age of AI",
-      "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+      "title": "Show HN: OhMyTab – Open-source new tab with WebGL2 Wallpaper Engine support",
+      "url": "https://github.com/BG4JTS/ohmy-tab",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2027-01-02T00:25:52Z"
+      "published_at": "2027-01-02T12:18:38Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
-      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
-      "source": "Phoronix",
+      "title": "18 Interesting Linux Terminal Tools I Will Keep on Using in 2027",
+      "url": "https://feed.itsfoss.com/link/24361/17583721/interesting-terminal-tools",
+      "source": "It's FOSS",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T20:48:16.000Z"
+      "published_at": "2027-01-02T08:47:29.000Z"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -137,22 +137,22 @@
       "published_at": "2026-12-31T00:00:00.000Z"
     },
     {
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-      "source": "The Hacker News",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T11:30:00.000Z"
+      "published_at": "2027-01-01T13:31:39.000Z"
     },
     {
-      "title": "Bastien Nocera: bluez news 2026",
-      "url": "https://www.hadess.net/2026/11/bluez-news-2026.html",
+      "title": "Andy Wingo: the incredible lightness of not being",
+      "url": "https://wingolog.org/archives/2026/11/26/the-incredible-lightness-of-not-being",
       "source": "GNOME",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-11-26T12:06:49.818Z"
+      "published_at": "2026-11-26T22:06:13.000Z"
     },
     {
       "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -164,67 +164,67 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
-      "title": "كارت RTX 3060 يعود إلى صدارة كروت الشاشة على Steam في ديسمبر",
-      "url": "https://arabhardware.net/news/steam-hardware-survey-december-2026",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-02T01:40:10.000Z"
-    },
-    {
-      "title": "618.5 مليار دولار في عام واحد: الذكاء الاصطناعي يستحوذ على 80% من تمويل الشركات الناشئة الأمريكية",
-      "url": "https://www.arageek.com/tech/618-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-02T00:07:36.000Z"
-    },
-    {
-      "title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
-      "url": "https://arabhardware.net/news/india-sim-binding-messaging-apps",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T21:27:07.000Z"
-    },
-    {
-      "title": "جنسن هوانغ يتبرع بأسهم Nvidia قيمتها 126 مليون دولار.. وثلثها إلى صندوق مجهول",
-      "url": "https://www.arageek.com/tech/%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%aa%d8%a8%d8%b1%d8%b9-%d8%a8%d8%a3%d8%b3%d9%87%d9%85-nvidia-%d9%82%d9%8a%d9%85%d8%aa%d9%87%d8%a7-126-%d9%85%d9%84%d9%8a%d9%88%d9%86",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T23:07:11.000Z"
-    },
-    {
-      "title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
-      "url": "https://arabhardware.net/news/google-pixel-11-price-increase",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T19:56:34.000Z"
-    },
-    {
-      "title": "شون والن يستعيد شخصية مطارد العواصف من Twister مع ظهور أعاصير في جنوب كاليفورنيا",
-      "url": "https://www.arageek.com/art/%d8%b4%d9%88%d9%86-%d9%88%d8%a7%d9%84%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d9%85%d8%b7%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d8%b5%d9%81-%d9%85%d9%86-t",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T23:06:53.000Z"
-    },
-    {
-      "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
-      "url": "https://aitnews.com/2027/01/01/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-%d8%b2%d8%a7%d8%a8%d9%8a%d8%b1-%d9%85%d9%81%d8%a7%d8%aa%d9%8a%d8%ad-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84/",
+      "title": "بدء سريان قيود أمريكية على تصدير رقاقات الذكاء الاصطناعي إلى الصين",
+      "url": "https://aitnews.com/2027/01/02/%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%aa%d8%b5%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d9%82%d8%a7%d8%aa-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d9%8a%d9%86/",
       "source": "البوابة التقنية",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2027-01-01T14:22:18.000Z"
+      "published_at": "2027-01-02T12:31:46.000Z"
+    },
+    {
+      "title": "ما هي مجالات الذكاء الاصطناعي",
+      "url": "https://www.arageek.com/l/%d9%85%d8%a7-%d9%87%d9%8a-%d9%85%d8%ac%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T12:30:00.000Z"
+    },
+    {
+      "title": "انقطاع الإنترنت في إيران يتواصل.. والنيابة تحذّر من استخدام «ستارلينك»",
+      "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%86%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%81%d9%8a-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T12:30:35.000Z"
+    },
+    {
+      "title": "اختراق Foxit يتسع: 11 ألف مؤسسة قد تكون إعدادات دخولها مكشوفة",
+      "url": "https://www.arageek.com/tech/%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82-foxit-%d9%8a%d8%aa%d8%b3%d8%b9-11-%d8%a3%d9%84%d9%81-%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d9%82%d8%af-%d8%aa%d9%83%d9%88%d9%86-%d8%a5%d8%b9%d8%af%d8%a7%d8%af%d8%a7",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T12:09:20.000Z"
+    },
+    {
+      "title": "الإمارات تعتمد التعلّم عن بُعد من 4 يناير مع تقييم أسبوعي للوضع",
+      "url": "https://aitnews.com/2027/01/02/%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%85-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d9%8a%d9%86%d8%a7%d9%8a%d8%b1/",
+      "source": "البوابة التقنية",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T12:27:36.000Z"
+    },
+    {
+      "title": "Spider-Man وThe Odyssey يقودان شباك التذاكر البريطاني إلى أفضل عام منذ 2019",
+      "url": "https://www.arageek.com/art/spider-man-%d9%88the-odyssey-%d9%8a%d9%82%d9%88%d8%af%d8%a7%d9%86-%d8%b4%d8%a8%d8%a7%d9%83-%d8%a7%d9%84%d8%aa%d8%b0%d8%a7%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d8%a5",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T12:06:30.000Z"
+    },
+    {
+      "title": "شركة Loongson تعرض معالج 3B6600 لأول مرة وتقارنه بالجيل 15 من Intel",
+      "url": "https://arabhardware.net/news/loongson-3b6600-first-look",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T09:44:21.000Z"
     },
     {
       "title": "هاتف vivo X500 Pro Max يتفوق على OPPO Find X10 Pro Max في اختبار DxOMark",
@@ -236,13 +236,13 @@
       "published_at": "2027-01-01T21:35:26.000Z"
     },
     {
-      "title": "نيويورك تفرض الإبلاغ عن حوادث الذكاء الاصطناعي الحرجة خلال 72 ساعة",
-      "url": "https://aitnews.com/2027/01/01/%d9%86%d9%8a%d9%88%d9%8a%d9%88%d8%b1%d9%83-%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-      "source": "البوابة التقنية",
+      "title": "القيود الأمريكية على تصدير الرقائق تصبح قانونًا دون توقيع ترامب",
+      "url": "https://arabhardware.net/news/us-chip-export-act-becomes-law",
+      "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2027-01-01T14:22:00.000Z"
+      "published_at": "2027-01-02T08:13:59.000Z"
     },
     {
       "title": "هاتف Honor Play 80A Plus يظهر رسمياً ببطارية 7,500mAh وشحن 45W",
@@ -254,13 +254,13 @@
       "published_at": "2027-01-01T21:29:34.000Z"
     },
     {
-      "title": "بكين تتعهّد بالردّ مع بدء قيود أمريكية على استيراد السيارات الصينية وبيعها",
-      "url": "https://aitnews.com/2027/01/01/%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7/",
-      "source": "البوابة التقنية",
+      "title": "كارت RTX 3060 يعود إلى صدارة كروت الشاشة على Steam في ديسمبر",
+      "url": "https://arabhardware.net/news/steam-hardware-survey-december-2026",
+      "source": "عرب هاردوير",
       "cat": "tools",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2027-01-01T14:18:10.000Z"
+      "published_at": "2027-01-02T01:40:10.000Z"
     },
     {
       "title": "سامسونج Galaxy S27 Ultra: موعد الإعلان والسعر المتوقع والمواصفات المسربة (محدّث)",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ]
 }
