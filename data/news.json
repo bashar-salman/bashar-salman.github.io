@@ -1,6 +1,60 @@
 {
-  "generated_at": "2027-01-01T23:06:20.686Z",
+  "generated_at": "2027-01-02T04:24:49.354Z",
   "items": [
+    {
+      "title": "Distribution Release: iDeal OS 2027.01.01",
+      "url": "https://distrowatch.com/13088",
+      "source": "DistroWatch",
+      "cat": "distro",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2027-01-02T04:24:47.320Z"
+    },
+    {
+      "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+      "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+      "source": "Phoronix",
+      "cat": "tools",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2027-01-02T00:25:26.000Z"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "cat": "ai",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2027-01-01T23:58:18.000Z"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "cat": "security",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2027-01-02T01:52:58.000Z"
+    },
+    {
+      "title": "Ocean Design System – January Update",
+      "url": "https://anditosan.wordpress.com/2027/01/02/ocean-design-system-january-update/",
+      "source": "KDE",
+      "cat": "desktop",
+      "lang": "en",
+      "kind": "post",
+      "published_at": "2027-01-02T00:16:29.000Z"
+    },
+    {
+      "title": "Open-Source DMA Cards",
+      "url": "https://hagz0r.github.io/ReverseDMA/",
+      "source": "Hacker News",
+      "cat": "community",
+      "lang": "en",
+      "kind": "story",
+      "published_at": "2027-01-02T03:23:09Z"
+    },
     {
       "title": "Distribution Release: Kali Linux 2026.4",
       "url": "https://distrowatch.com/13087",
@@ -8,7 +62,7 @@
       "cat": "distro",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T23:06:14.775Z"
+      "published_at": "2027-01-02T04:24:47.320Z"
     },
     {
       "title": "llama.cpp b13895",
@@ -38,76 +92,22 @@
       "published_at": "2027-01-01T13:31:39.000Z"
     },
     {
-      "title": "My work in KDE for December 2026",
-      "url": "https://redstrate.com/blog/2026/12/my-work-in-kde-for-december-2026",
+      "title": "This Fortnight in Plasma: Many Performance and UI Improvements",
+      "url": "https://blogs.kde.org/2027/01/02/this-fortnight-in-plasma-many-performance-and-ui-improvements/",
       "source": "KDE",
       "cat": "desktop",
       "lang": "en",
       "kind": "post",
-      "published_at": "2026-12-31T05:00:00.000Z"
+      "published_at": "2027-01-02T00:00:00.000Z"
     },
     {
-      "title": "Show HN: Wianu, an open-source Mac app for streaming services",
-      "url": "https://github.com/timwehrle/wianu",
+      "title": "Open source should be more open in the age of AI",
+      "url": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
       "source": "Hacker News",
       "cat": "community",
       "lang": "en",
       "kind": "story",
-      "published_at": "2027-01-01T22:52:42Z"
-    },
-    {
-      "title": "Distribution Release: iDeal OS 2027.01.01",
-      "url": "https://distrowatch.com/13088",
-      "source": "DistroWatch",
-      "cat": "distro",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2027-01-01T23:06:14.774Z"
-    },
-    {
-      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
-      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
-      "source": "Phoronix",
-      "cat": "tools",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2027-01-01T20:48:16.000Z"
-    },
-    {
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "source": "Simon Willison",
-      "cat": "ai",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-31T23:47:39.000Z"
-    },
-    {
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-      "source": "The Hacker News",
-      "cat": "security",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2027-01-01T11:30:00.000Z"
-    },
-    {
-      "title": "Eggnog Recipe",
-      "url": "https://euroquis.nl/blabla/2026/12/30/eggnog.html",
-      "source": "KDE",
-      "cat": "desktop",
-      "lang": "en",
-      "kind": "post",
-      "published_at": "2026-12-29T23:00:00.000Z"
-    },
-    {
-      "title": "Vorwatch: Security scanner – Open-source, no ads, no telemetry",
-      "url": "https://github.com/Vektor-Memory/Vorwatch",
-      "source": "Hacker News",
-      "cat": "community",
-      "lang": "en",
-      "kind": "story",
-      "published_at": "2027-01-01T21:36:50Z"
+      "published_at": "2027-01-02T00:25:52Z"
     },
     {
       "title": "Optimize Zram Setup For High RAM Systems (>8GB RAM)",
@@ -119,13 +119,13 @@
       "published_at": "2026-12-28T08:00:00.000Z"
     },
     {
-      "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
-      "url": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
+      "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
       "source": "Phoronix",
       "cat": "tools",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T14:58:27.000Z"
+      "published_at": "2027-01-01T20:48:16.000Z"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -137,13 +137,13 @@
       "published_at": "2026-12-31T00:00:00.000Z"
     },
     {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
       "cat": "security",
       "lang": "en",
       "kind": "post",
-      "published_at": "2027-01-01T11:20:28.000Z"
+      "published_at": "2027-01-01T11:30:00.000Z"
     },
     {
       "title": "Bastien Nocera: bluez news 2026",
@@ -164,6 +164,24 @@
       "published_at": "2026-12-24T19:10:55.000Z"
     },
     {
+      "title": "كارت RTX 3060 يعود إلى صدارة كروت الشاشة على Steam في ديسمبر",
+      "url": "https://arabhardware.net/news/steam-hardware-survey-december-2026",
+      "source": "عرب هاردوير",
+      "cat": "tools",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T01:40:10.000Z"
+    },
+    {
+      "title": "618.5 مليار دولار في عام واحد: الذكاء الاصطناعي يستحوذ على 80% من تمويل الشركات الناشئة الأمريكية",
+      "url": "https://www.arageek.com/tech/618-5-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%85-%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86",
+      "source": "أراجيك",
+      "cat": "community",
+      "lang": "ar",
+      "kind": "post",
+      "published_at": "2027-01-02T00:07:36.000Z"
+    },
+    {
       "title": "الهند تلزم واتساب وتيليجرام بربط الحسابات بشريحة الهاتف بدءًا من 1 يناير",
       "url": "https://arabhardware.net/news/india-sim-binding-messaging-apps",
       "source": "عرب هاردوير",
@@ -173,13 +191,13 @@
       "published_at": "2027-01-01T21:27:07.000Z"
     },
     {
-      "title": "فرانشيسكا إيستوود تنشر آخر صورة التقطتها لوالدها كلينت إيستوود وتودعه برسالة مؤثرة",
-      "url": "https://www.arageek.com/art/%d9%81%d8%b1%d8%a7%d9%86%d8%b4%d9%8a%d8%b3%d9%83%d8%a7-%d8%a5%d9%8a%d8%b3%d8%aa%d9%88%d9%88%d8%af-%d8%aa%d9%86%d8%b4%d8%b1-%d8%a2%d8%ae%d8%b1-%d8%b5%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d8%b7",
+      "title": "جنسن هوانغ يتبرع بأسهم Nvidia قيمتها 126 مليون دولار.. وثلثها إلى صندوق مجهول",
+      "url": "https://www.arageek.com/tech/%d8%ac%d9%86%d8%b3%d9%86-%d9%87%d9%88%d8%a7%d9%86%d8%ba-%d9%8a%d8%aa%d8%a8%d8%b1%d8%b9-%d8%a8%d8%a3%d8%b3%d9%87%d9%85-nvidia-%d9%82%d9%8a%d9%85%d8%aa%d9%87%d8%a7-126-%d9%85%d9%84%d9%8a%d9%88%d9%86",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2027-01-01T22:06:33.000Z"
+      "published_at": "2027-01-01T23:07:11.000Z"
     },
     {
       "title": "جوجل ترفع أسعار هواتف Pixel 11 في أمريكا بما يصل إلى 350 دولارًا",
@@ -191,31 +209,13 @@
       "published_at": "2027-01-01T19:56:34.000Z"
     },
     {
-      "title": "كيف يتحول TypeScript 7.1 إلى طبقة تحقق داخل وكلاء البرمجة بالذكاء الاصطناعي",
-      "url": "https://www.arageek.com/edu/%d9%83%d9%8a%d9%81-%d9%8a%d8%aa%d8%ad%d9%88%d9%84-typescript-7-1-%d8%a5%d9%84%d9%89-%d8%b7%d8%a8%d9%82%d8%a9-%d8%aa%d8%ad%d9%82%d9%82-%d8%af%d8%a7%d8%ae%d9%84-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7",
+      "title": "شون والن يستعيد شخصية مطارد العواصف من Twister مع ظهور أعاصير في جنوب كاليفورنيا",
+      "url": "https://www.arageek.com/art/%d8%b4%d9%88%d9%86-%d9%88%d8%a7%d9%84%d9%86-%d9%8a%d8%b3%d8%aa%d8%b9%d9%8a%d8%af-%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9-%d9%85%d8%b7%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d8%b9%d9%88%d8%a7%d8%b5%d9%81-%d9%85%d9%86-t",
       "source": "أراجيك",
       "cat": "community",
       "lang": "ar",
       "kind": "post",
-      "published_at": "2027-01-01T22:06:27.000Z"
-    },
-    {
-      "title": "نيويورك تبدأ تطبيق قانون RAISE لسلامة نماذج الذكاء الاصطناعي",
-      "url": "https://arabhardware.net/news/new-york-raise-act",
-      "source": "عرب هاردوير",
-      "cat": "tools",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T18:36:53.000Z"
-    },
-    {
-      "title": "Gmail يوقف جلب البريد من Yahoo وOutlook هذا الشهر.. كيف تتأكد وما البدائل المتاحة؟",
-      "url": "https://www.arageek.com/tech/gmail-%d9%8a%d9%88%d9%82%d9%81-%d8%ac%d9%84%d8%a8-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%af-%d9%85%d9%86-yahoo-%d9%88outlook-%d9%87%d8%b0%d8%a7-%d8%a7%d9%84%d8%b4%d9%87%d8%b1-%d9%83%d9%8a%d9%81-%d8%aa",
-      "source": "أراجيك",
-      "cat": "community",
-      "lang": "ar",
-      "kind": "post",
-      "published_at": "2027-01-01T22:04:04.000Z"
+      "published_at": "2027-01-01T23:06:53.000Z"
     },
     {
       "title": "اختراق «زابير» يعرّض مفاتيح الوصول للخطر حتى بعد حذف المهام",
@@ -406,7 +406,7 @@
     {
       "id": "Hacker News",
       "ok": true,
-      "count": 4
+      "count": 6
     }
   ]
 }
